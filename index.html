@@ -44,8 +44,8 @@ svg{display:block}
 .pc-hint{font-size:10.5px;color:var(--muted);margin-top:7px;line-height:1.5}
 .main-wrap{flex:1;min-width:0;display:flex;flex-direction:column}
 .topbar{height:62px;flex:0 0 62px;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;padding:0 30px;position:sticky;top:0;z-index:15;gap:14px}
-.crumb{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--muted);white-space:nowrap}.crumb b{color:var(--text);font-size:14.5px;font-weight:750}.crumb svg{width:14px;height:14px;color:var(--faint)}
-.top-actions{display:flex;gap:8px;align-items:center}
+.crumb{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--muted);white-space:nowrap;margin-right:auto;min-width:0}.crumb b{color:var(--text);font-size:14.5px;font-weight:750}.crumb svg{width:14px;height:14px;color:var(--faint)}
+.top-actions{display:flex;gap:8px;align-items:center;flex:0 0 auto}.context-switches{display:flex;gap:8px;align-items:center}.grade-switch:empty{display:none}
 .role-switch,.grade-switch{display:flex;background:var(--surface-2);border:1px solid var(--border);border-radius:9px;padding:3px;gap:2px}
 .role-switch button,.grade-switch button{padding:5px 11px;border-radius:7px;font-size:11.5px;font-weight:700;color:var(--muted);white-space:nowrap}
 .role-switch button.on,.grade-switch button.on{background:#fff;color:var(--primary);box-shadow:0 1px 4px rgba(16,24,40,.1)}
@@ -224,7 +224,7 @@ svg{display:block}
 .toast{background:#1e293b;color:#fff;padding:10px 15px;border-radius:10px;font-size:12px;box-shadow:var(--shadow-lg);animation:pop .2s ease;display:flex;gap:8px;align-items:center}.toast svg{width:15px;height:15px;color:#6ee7b7}
 @media(max-width:1100px){.g4{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(2,1fr)}.province-grid{grid-template-columns:repeat(6,1fr)}}
 @media(max-width:780px){.app{display:block}.sidebar{width:100%;height:auto;position:static;border-right:none;border-bottom:1px solid var(--border)}.brand{padding:12px 15px}.nav{display:flex;overflow-x:auto;padding:7px}.nav-label,.sidebar-foot{display:none}.nav-item{white-space:nowrap;width:auto}
-.topbar{padding:0 14px;height:auto;min-height:54px;flex-wrap:wrap;gap:8px}.role-switch,.grade-switch{display:none}.content{padding:16px 14px 40px}.g2,.g3,.g4{grid-template-columns:1fr}.field-grid{grid-template-columns:repeat(2,1fr)}.q-opts{grid-template-columns:repeat(3,1fr)}.game-shell{grid-template-columns:1fr}.game-panel{position:static}.province-grid{grid-template-columns:repeat(5,1fr)}}
+.topbar{flex:0 0 auto;padding:8px 14px;height:auto;min-height:54px;flex-wrap:wrap;gap:8px}.crumb{flex:1 1 auto;overflow:hidden;margin-right:0}.crumb b{overflow:hidden;text-overflow:ellipsis}.top-actions{gap:6px}.icon-btn{width:40px;height:40px}.context-switches{order:3;flex:1 1 100%;display:grid;grid-template-columns:1fr;gap:6px}.context-switches .role-switch{order:1}.context-switches .grade-switch{order:2}.context-switches .role-switch,.context-switches .grade-switch{display:flex;width:100%;gap:3px;padding:3px}.context-switches .grade-switch:empty{display:none}.context-switches button{flex:1;min-width:0;min-height:40px;padding:7px 8px;font-size:11.5px}.content{padding:16px 14px 40px}.g2,.g3,.g4{grid-template-columns:1fr}.field-grid{grid-template-columns:repeat(2,1fr)}.q-opts{grid-template-columns:repeat(3,1fr)}.game-shell{grid-template-columns:1fr}.game-panel{position:static}.province-grid{grid-template-columns:repeat(5,1fr)}}@media(max-width:420px){.crumb>span:first-child,.crumb>svg{display:none}}
 </style>
 </head>
 <body data-page-node-id="3MwhVku5X3MxoZkhLBKWTL">
@@ -263,9 +263,11 @@ svg{display:block}
   <div data-page-node-id="dRoOojYb5Htk25sOSgnk0j" class="main-wrap">
     <header data-page-node-id="YPB8Vgtfif1pffkM0RpTJW" class="topbar">
       <div data-page-node-id="YwGCS8bvmVxcp3xZcb9T9d" class="crumb"><span data-page-node-id="xPxVA6YFeNNR2gHXe79ZWo"><!--pnid:n2IvUoeD8H4GACSnXE8QPi-->知途工作台</span><svg data-page-node-id="CkjxDSmlM2Z4DtQhuBkuYs"><use data-page-node-id="J3cBRUTYhJgWv9EbLHMtq5" href="#i-chev"/></svg><b data-page-node-id="3OSTKmoawufQ0kJoDYcCJt" id="crumbTitle"><!--pnid:Q2SmmkShNPo9K3XIRUSclq-->总览</b></div>
-      <div data-page-node-id="ZvGsxO7KL1IRxBz8AoVjBA" class="top-actions">
+      <div data-page-node-id="ZvGsxO7KL1IRxBz8AoVjBA" class="context-switches">
         <div data-page-node-id="Na3NmJumVF0La38wy6yy7F" class="grade-switch" id="gradeSwitch"></div>
         <div data-page-node-id="Z3HoMp0cNZsd7S7CTyxS1Q" class="role-switch" id="roleSwitch"><button data-page-node-id="JYz5k5t3kBwYhO2XKc7zms" class="on" data-role="high"><!--pnid:RgMXWENUXCS7i7JE1O7wnR-->高中 · 选专业填志愿</button><button data-page-node-id="eNJrZlT3n1QdgxU0trOj2n" data-role="college"><!--pnid:mfLNZfrmslmas7cBultMhL-->大学 · 职业成长</button></div>
+      </div>
+      <div class="top-actions">
         <button data-page-node-id="37sjPqLVDqAgDrEmGPEawj" class="icon-btn" id="btnManual" title="使用手册"><svg data-page-node-id="xYtuKRuOcwbBHPef2a14W9"><use data-page-node-id="RGspuGvxkr0bvPbRDJZ4nX" href="#i-book"/></svg></button>
         <button data-page-node-id="i7tJOEJ9EoKLAdY1ucDOWJ" class="icon-btn" id="btnExport" title="导出数据"><svg data-page-node-id="2W5BZEr5Rt26iusiWqoStU"><use data-page-node-id="HFTSLrEbic6s1LiBc5VvFo" href="#i-down"/></svg></button>
         <button data-page-node-id="RJnw82ShqkPXwHJwh9MArX" class="icon-btn" id="btnReset" title="清空数据"><svg data-page-node-id="5B3SI8JQ9FZ8cQ1NfM4NYK"><use data-page-node-id="a7QpbPgueCClwqeaBjwTFG" href="#i-reset"/></svg></button>
