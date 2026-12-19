@@ -1,0 +1,2253 @@
+<!DOCTYPE html>
+<html data-page-node-id="u6WrgPTQp7U1JGhDyg8y1n" lang="zh-CN">
+<head data-page-node-id="mLP5bqa08WBRduNVlsxWnk">
+<script data-page-node-id="ewWUjFb0j3xLNLeDJhzFNV" src="/page/page_comm/inject.js"></script>
+<meta data-page-node-id="0mV0gcXzpRmW3W1pM49e7s" charset="UTF-8">
+<meta data-page-node-id="a7hkms6niXbRykHiZWkMYN" content="width=device-width, initial-scale=1.0" name="viewport">
+<title data-page-node-id="ltLuRS8J22CGYxpRBWTa2A" data-pnid-children="ybsJrwbYnMdwlUzJX40Jji">知途 · AI 专业选择与职业体验工作台 2.0</title>
+<style data-page-node-id="FlKyyCKW4KHhFzKkjkqoMt" data-pnid-children="su6U12DVyHajYHHR00uzKi">
+:root{
+  --bg:#f4f6fb;--surface:#fff;--surface-2:#f8fafc;border-color:#e6eaf2;--border:#e6eaf2;--border-2:#d9dfeb;
+  --text:#1e293b;--muted:#64748b;--faint:#94a3b8;
+  --primary:#4f46e5;--primary-2:#6366f1;--primary-soft:#eef2ff;
+  --teal:#0d9488;--teal-soft:#ecfdf5;--amber:#d97706;--amber-soft:#fffbeb;
+  --rose:#e11d48;--rose-soft:#fff1f2;--blue:#0284c7;--blue-soft:#f0f9ff;--violet:#7c3aed;
+  --shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px rgba(16,24,40,.06);
+  --shadow-lg:0 12px 40px rgba(16,24,40,.14);--r:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text);font-size:14px;line-height:1.6;-webkit-font-smoothing:antialiased}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:none;background:none}
+a{color:var(--primary);text-decoration:none}
+svg{display:block}
+::-webkit-scrollbar{width:9px;height:9px}::-webkit-scrollbar-thumb{background:#cbd5e1;border-radius:9px;border:2px solid transparent;background-clip:padding-box}
+.app{display:flex;min-height:100vh}
+.sidebar{width:250px;flex:0 0 250px;background:var(--surface);border-right:1px solid var(--border);display:flex;flex-direction:column;position:sticky;top:0;height:100vh;z-index:20}
+.brand{padding:22px 18px 16px;display:flex;gap:11px;align-items:center;border-bottom:1px solid var(--border)}
+.brand-mark{width:40px;height:40px;border-radius:12px;flex:0 0 40px;background:linear-gradient(135deg,#4f46e5,#7c3aed 55%,#0ea5e9);display:grid;place-items:center;color:#fff;box-shadow:0 6px 16px rgba(79,70,229,.28)}
+.brand-mark svg{width:22px;height:22px}
+.brand-name{font-size:16px;font-weight:800;letter-spacing:.2px;line-height:1.2}.brand-sub{font-size:10.5px;color:var(--muted);margin-top:3px}
+.nav{padding:12px;flex:1;overflow-y:auto}
+.nav-label{font-size:10.5px;color:var(--faint);font-weight:800;letter-spacing:1px;padding:10px 11px 6px}
+.nav-item{width:100%;display:flex;align-items:center;gap:10px;padding:9px 11px;border-radius:9px;color:var(--muted);font-weight:650;font-size:13px;text-align:left;transition:.16s;margin-bottom:2px}
+.nav-item svg{width:17px;height:17px;flex:0 0 17px;stroke-width:1.9}
+.nav-item:hover{background:var(--surface-2);color:var(--text)}
+.nav-item.active{background:var(--primary-soft);color:var(--primary)}
+.nav-item .badge{margin-left:auto;font-size:9.5px;background:var(--border);color:var(--muted);padding:1px 6px;border-radius:20px;font-weight:800}
+.nav-item.active .badge{background:#fff;color:var(--primary)}
+.sidebar-foot{padding:12px;border-top:1px solid var(--border)}
+.progress-card{background:var(--surface-2);border:1px solid var(--border);border-radius:11px;padding:12px}
+.pc-top{display:flex;justify-content:space-between;font-size:11.5px;font-weight:750;margin-bottom:7px}.pc-top span:last-child{color:var(--primary)}
+.bar{height:6px;background:var(--border);border-radius:6px;overflow:hidden}.bar>i{display:block;height:100%;border-radius:6px;background:linear-gradient(90deg,var(--primary),#818cf8);transition:width .4s}
+.pc-hint{font-size:10.5px;color:var(--muted);margin-top:7px;line-height:1.5}
+.main-wrap{flex:1;min-width:0;display:flex;flex-direction:column}
+.topbar{height:62px;flex:0 0 62px;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;padding:0 30px;position:sticky;top:0;z-index:15;gap:14px}
+.crumb{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--muted);white-space:nowrap}.crumb b{color:var(--text);font-size:14.5px;font-weight:750}.crumb svg{width:14px;height:14px;color:var(--faint)}
+.top-actions{display:flex;gap:8px;align-items:center}
+.role-switch,.grade-switch{display:flex;background:var(--surface-2);border:1px solid var(--border);border-radius:9px;padding:3px;gap:2px}
+.role-switch button,.grade-switch button{padding:5px 11px;border-radius:7px;font-size:11.5px;font-weight:700;color:var(--muted);white-space:nowrap}
+.role-switch button.on,.grade-switch button.on{background:#fff;color:var(--primary);box-shadow:0 1px 4px rgba(16,24,40,.1)}
+.icon-btn{width:33px;height:33px;border-radius:9px;border:1px solid var(--border);background:#fff;display:grid;place-items:center;color:var(--muted);transition:.15s}
+.icon-btn:hover{color:var(--primary);border-color:#c7d2fe;background:var(--primary-soft)}.icon-btn svg{width:16px;height:16px}
+.content{padding:26px 30px 60px;max-width:1320px;width:100%;margin:0 auto;flex:1}
+.page-head{margin-bottom:22px}.page-head .eyebrow{font-size:10.5px;font-weight:800;letter-spacing:1.4px;color:var(--primary);margin-bottom:6px}
+.page-head h1{font-size:24px;font-weight:800;letter-spacing:-.4px;line-height:1.3}.page-head p{color:var(--muted);margin-top:6px;max-width:820px;font-size:13px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--r);box-shadow:var(--shadow)}
+.card-pad{padding:19px}.card-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 19px;border-bottom:1px solid var(--border)}
+.card-head h3{font-size:14.5px;font-weight:750;display:flex;align-items:center;gap:8px}.card-head h3 svg{width:17px;height:17px;color:var(--primary)}
+.card-head .sub{font-size:11.5px;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:9px 15px;border-radius:9px;font-size:12.5px;font-weight:700;transition:.15s;border:1px solid transparent}
+.btn svg{width:15px;height:15px}.btn-primary{background:var(--primary);color:#fff;box-shadow:0 4px 12px rgba(79,70,229,.2)}
+.btn-primary:hover{background:#4338ca;transform:translateY(-1px)}.btn-ghost{background:#fff;border-color:var(--border-2);color:var(--muted)}
+.btn-ghost:hover{border-color:var(--primary);color:var(--primary)}.btn-soft{background:var(--primary-soft);color:var(--primary)}
+.btn-sm{padding:6px 11px;font-size:11.5px;border-radius:7px}.btn:disabled{opacity:.5;cursor:not-allowed;transform:none}
+.chip{display:inline-flex;align-items:center;gap:4px;padding:3px 9px;border-radius:20px;font-size:10.5px;font-weight:750;background:var(--surface-2);color:var(--muted);border:1px solid var(--border)}
+.chip.primary{background:var(--primary-soft);color:var(--primary);border-color:#dfe4ff}.chip.teal{background:var(--teal-soft);color:var(--teal);border-color:#c6f2e6}
+.chip.amber{background:var(--amber-soft);color:var(--amber);border-color:#fde9b8}.chip.rose{background:var(--rose-soft);color:var(--rose);border-color:#fecdd3}
+.chip.blue{background:var(--blue-soft);color:var(--blue);border-color:#bae6fd}.chip.violet{background:#f5f3ff;color:var(--violet);border-color:#ddd6fe}
+.grid{display:grid;gap:15px}.g2{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.muted{color:var(--muted)}.tiny{font-size:11px}.sec-title{font-size:14px;font-weight:750;margin-bottom:11px;display:flex;align-items:center;gap:7px}.sec-title svg{width:16px;height:16px;color:var(--primary)}
+.divider{height:1px;background:var(--border);margin:16px 0}.empty{padding:32px;text-align:center;color:var(--muted)}.empty svg{width:34px;height:34px;margin:0 auto 10px;color:var(--faint)}
+.field label{display:block;font-size:11px;color:var(--muted);font-weight:650;margin-bottom:4px}
+.field input,.field select{width:100%;padding:8px 10px;border:1px solid var(--border-2);border-radius:8px;font-size:12.5px;outline:none;background:#fff}
+.field input:focus,.field select:focus{border-color:var(--primary);box-shadow:0 0 0 3px rgba(79,70,229,.1)}
+.hero{background:linear-gradient(120deg,#312e81,#4f46e5 48%,#6d28d9);color:#fff;border-radius:17px;padding:26px 28px;position:relative;overflow:hidden;margin-bottom:18px;box-shadow:0 14px 36px rgba(49,46,129,.22)}
+.hero:after{content:"";position:absolute;width:320px;height:320px;border-radius:50%;right:-90px;top:-140px;background:radial-gradient(circle,rgba(255,255,255,.16),transparent 70%)}
+.hero h2{font-size:22px;font-weight:800;position:relative;z-index:1;letter-spacing:-.3px}.hero p{color:#e0e7ff;max-width:680px;margin-top:7px;font-size:12.5px;position:relative;z-index:1}
+.hero-actions{display:flex;gap:9px;margin-top:16px;position:relative;z-index:1;flex-wrap:wrap}
+.hero-actions .btn-primary{background:#fff;color:var(--primary)}.hero-actions .btn-outline{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.35);color:#fff}
+.stat-card{padding:16px;display:flex;gap:12px;align-items:flex-start}.stat-ico{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;flex:0 0 38px}.stat-ico svg{width:19px;height:19px}
+.stat-val{font-size:21px;font-weight:800;line-height:1.2;letter-spacing:-.4px}.stat-label{font-size:11.5px;color:var(--muted);margin-top:2px}.stat-foot{font-size:10.5px;margin-top:7px;color:var(--faint)}
+.step-item{display:flex;gap:12px;padding:11px 0;border-bottom:1px dashed var(--border)}.step-item:last-child{border-bottom:none}
+.step-num{width:25px;height:25px;border-radius:8px;background:var(--primary-soft);color:var(--primary);font-weight:800;font-size:11px;display:grid;place-items:center;flex:0 0 25px}
+.step-num.done{background:var(--teal-soft);color:var(--teal)}.step-body{flex:1;min-width:0}.step-body b{font-size:12.5px}.step-body p{font-size:11px;color:var(--muted);margin-top:2px}
+.step-tag{font-size:10px;font-weight:750;padding:2px 8px;border-radius:20px;background:var(--surface-2);color:var(--muted);white-space:nowrap;align-self:center}.step-tag.done{background:var(--teal-soft);color:var(--teal)}
+.ai-note{background:linear-gradient(135deg,#f5f3ff,#eff6ff);border:1px solid #dfe4ff;border-radius:11px;padding:14px;font-size:12px;color:#3730a3;line-height:1.8}
+.ai-note b{display:flex;align-items:center;gap:6px;margin-bottom:5px;font-size:12.5px}.ai-note svg{width:15px;height:15px}
+.tabs{display:flex;gap:4px;background:var(--surface-2);border:1px solid var(--border);border-radius:10px;padding:4px;margin-bottom:18px;width:max-content;max-width:100%;overflow-x:auto}
+.tabs button{padding:8px 15px;border-radius:7px;font-size:12.5px;font-weight:700;color:var(--muted);white-space:nowrap}.tabs button.on{background:#fff;color:var(--primary);box-shadow:0 1px 4px rgba(16,24,40,.1)}
+.q-card{padding:17px;margin-bottom:10px}.q-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;gap:8px}.q-head b{font-size:13px}
+.q-dim{font-size:10.5px;color:var(--primary);background:var(--primary-soft);padding:2px 8px;border-radius:20px;font-weight:750;white-space:nowrap}
+.q-opts{display:grid;grid-template-columns:repeat(5,1fr);gap:7px}
+.q-opt{padding:9px 3px;border:1px solid var(--border);border-radius:8px;text-align:center;font-size:11.5px;color:var(--muted);transition:.15s;background:#fff;font-weight:650}
+.q-opt:hover{border-color:#a5b4fc}.q-opt.on{background:var(--primary);border-color:var(--primary);color:#fff;box-shadow:0 3px 10px rgba(79,70,229,.22)}
+.quiz-bar{position:sticky;bottom:14px;z-index:5;margin-top:14px;padding:12px 17px;display:flex;align-items:center;justify-content:space-between;gap:12px;box-shadow:var(--shadow-lg)}
+.radar-wrap{display:flex;gap:16px;align-items:center;flex-wrap:wrap}.radar-wrap svg{flex:0 0 auto;max-width:100%}.legend{display:flex;flex-direction:column;gap:7px}.legend-item{display:flex;align-items:center;gap:7px;font-size:11.5px}.legend-dot{width:10px;height:10px;border-radius:3px;flex:0 0 10px}
+.score-row{display:flex;align-items:center;gap:9px;margin-bottom:8px}.score-row .sr-name{width:78px;font-size:11.5px;font-weight:650;flex:0 0 78px}.score-row .bar{flex:1}.score-row .sr-val{width:26px;text-align:right;font-size:11.5px;font-weight:750;color:var(--primary)}
+.result-hero{padding:16px;background:linear-gradient(135deg,#eef2ff,#f0f9ff);border:1px solid #dfe4ff;border-radius:11px;margin-bottom:14px}
+.result-hero .rh-title{font-size:14.5px;font-weight:800;color:#312e81;display:flex;align-items:center;gap:7px}.result-hero .rh-title svg{width:17px;height:17px}.result-hero p{font-size:12px;color:#4338ca;margin-top:5px;line-height:1.8}
+.filter-bar{display:flex;gap:9px;flex-wrap:wrap;align-items:center;margin-bottom:16px}.search-box{position:relative;flex:1;min-width:190px}
+.search-box svg{position:absolute;left:11px;top:50%;transform:translateY(-50%);width:16px;height:16px;color:var(--faint)}
+.search-box input{width:100%;padding:8px 11px 8px 34px;border:1px solid var(--border-2);border-radius:9px;background:#fff;font-size:12.5px;outline:none}
+.search-box input:focus{border-color:var(--primary)}.filter-chips{display:flex;gap:5px;flex-wrap:wrap}
+.fchip{padding:6px 11px;border-radius:8px;font-size:11.5px;font-weight:700;color:var(--muted);background:#fff;border:1px solid var(--border)}.fchip.on{background:var(--primary);color:#fff;border-color:var(--primary)}
+.major-card{padding:15px;display:flex;flex-direction:column;gap:9px;transition:.18s;cursor:pointer;min-height:150px}
+.major-card:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(16,24,40,.1);border-color:#c7d2fe}
+.mc-top{display:flex;gap:10px;align-items:flex-start}.mc-logo{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;flex:0 0 36px;font-weight:800;font-size:13px;color:#fff}
+.mc-name{font-size:13.5px;font-weight:800}.mc-code{font-size:10px;color:var(--faint);font-family:ui-monospace,monospace;margin-top:1px}
+.mc-desc{font-size:11.5px;color:var(--muted);line-height:1.65;flex:1}.mc-tags{display:flex;gap:4px;flex-wrap:wrap}
+.mc-foot{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--border);padding-top:9px;font-size:10.5px;color:var(--muted)}
+.weight-row{display:flex;align-items:center;gap:10px;margin-bottom:11px}.weight-row .wr-name{width:82px;flex:0 0 82px;font-size:12px;font-weight:650}.weight-row input[type=range]{flex:1;accent-color:var(--primary);height:5px}.weight-row .wr-val{width:30px;text-align:right;font-size:11.5px;font-weight:750;color:var(--primary)}
+.field-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.plan-card{border:1px solid var(--border);border-radius:11px;padding:14px;margin-bottom:10px;background:#fff}
+.plan-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}.plan-head b{font-size:12.5px;display:flex;align-items:center;gap:7px}.plan-dot{width:8px;height:8px;border-radius:50%}
+.cmp-table{width:100%;border-collapse:collapse;font-size:12px}.cmp-table th,.cmp-table td{padding:10px;text-align:left;border-bottom:1px solid var(--border)}
+.cmp-table th{font-size:10.5px;color:var(--muted);font-weight:750;background:var(--surface-2)}.cmp-table td.best{color:var(--teal);font-weight:800}
+.score-big{font-size:18px;font-weight:850;letter-spacing:-.4px}.rank-badge{display:inline-grid;place-items:center;width:21px;height:21px;border-radius:7px;background:var(--primary-soft);color:var(--primary);font-size:10.5px;font-weight:800}
+.situation{padding:17px;background:linear-gradient(135deg,#f8fafc,#f1f5f9);border:1px solid var(--border);border-radius:11px;margin-bottom:14px}
+.situation .st-tag{font-size:10.5px;font-weight:800;color:var(--blue);letter-spacing:.6px;margin-bottom:7px;display:flex;align-items:center;gap:6px}.situation .st-tag svg{width:14px;height:14px}
+.situation p{font-size:13px;line-height:1.85;color:#334155}.situation .st-role{margin-top:10px;font-size:11px;color:var(--muted)}
+.choice{display:flex;gap:11px;padding:12px;border:1px solid var(--border);border-radius:10px;background:#fff;margin-bottom:9px;transition:.15s;text-align:left;width:100%}
+.choice:hover{border-color:#a5b4fc;background:#fafaff}.choice.sel{border-color:var(--primary);background:var(--primary-soft)}
+.choice.correct{border-color:var(--teal);background:var(--teal-soft)}.choice.wrong{border-color:var(--rose);background:var(--rose-soft)}
+.choice-key{width:25px;height:25px;border-radius:8px;background:var(--surface-2);border:1px solid var(--border);display:grid;place-items:center;font-weight:800;font-size:11.5px;flex:0 0 25px;color:var(--muted)}
+.choice.sel .choice-key{background:var(--primary);color:#fff;border-color:var(--primary)}
+.choice-body b{font-size:12.5px;display:block;margin-bottom:2px}.choice-body span{font-size:11px;color:var(--muted);line-height:1.6}
+.feedback{padding:14px;border-radius:11px;margin-top:12px;font-size:12px;line-height:1.8}
+.feedback.good{background:var(--teal-soft);border:1px solid #a7f3d0;color:#065f46}.feedback.mid{background:var(--amber-soft);border:1px solid #fde68a;color:#92400e}.feedback.bad{background:var(--rose-soft);border:1px solid #fecdd3;color:#9f1239}
+.feedback b{display:flex;align-items:center;gap:6px;margin-bottom:4px;font-size:12.5px}.feedback svg{width:15px;height:15px}
+/* 游戏 */
+.game-shell{display:grid;grid-template-columns:250px 1fr;gap:16px;align-items:start}
+.game-panel{padding:16px;position:sticky;top:78px}
+.game-avatar{width:54px;height:54px;border-radius:14px;display:grid;place-items:center;font-size:22px;font-weight:800;color:#fff;margin-bottom:10px}
+.game-name{font-size:15px;font-weight:800}.game-role{font-size:11px;color:var(--muted)}
+.stat-line{margin-top:11px}.stat-line .sl-top{display:flex;justify-content:space-between;font-size:11px;margin-bottom:4px}.stat-line .sl-top b{font-weight:750}.stat-line .sl-top span{color:var(--muted)}
+.stat-bar{height:7px;background:var(--border);border-radius:6px;overflow:hidden}.stat-bar>i{display:block;height:100%;border-radius:6px;transition:width .35s}
+.game-day{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}.game-day b{font-size:13px}
+.event-card{padding:19px;border-radius:13px;background:linear-gradient(135deg,#fff,#f8fafc);border:1px solid var(--border)}
+.event-tag{display:inline-flex;gap:5px;align-items:center;font-size:10.5px;font-weight:800;color:var(--violet);background:#f5f3ff;padding:3px 9px;border-radius:20px;margin-bottom:9px}
+.event-title{font-size:16px;font-weight:800;margin-bottom:7px}.event-text{font-size:12.5px;color:#334155;line-height:1.85}
+.event-options{margin-top:14px}.game-log{max-height:230px;overflow:auto;font-size:11px;color:var(--muted)}.game-log div{padding:5px 0;border-bottom:1px dashed var(--border)}
+.game-log div:last-child{border:none}.achievement{display:inline-flex;gap:5px;align-items:center;font-size:10.5px;font-weight:750;padding:4px 9px;border-radius:20px;background:var(--amber-soft);color:var(--amber);border:1px solid #fde9b8;margin:3px 4px 0 0}
+/* 人物模拟 */
+.sim-stage{position:relative;border-radius:16px;padding:20px;background:linear-gradient(160deg,#eef2ff,#f5f3ff 60%,#f0f9ff);border:1px solid #dfe4ff;overflow:hidden;margin-bottom:14px}
+.sim-stage:before{content:"";position:absolute;right:-40px;top:-40px;width:180px;height:180px;border-radius:50%;background:rgba(99,102,241,.09)}
+.sim-scene{font-size:11px;font-weight:800;color:var(--primary);letter-spacing:.6px;margin-bottom:8px;position:relative;z-index:1}
+.sim-open{font-size:12.5px;color:#4338ca;line-height:1.8;margin-bottom:14px;position:relative;z-index:1}
+.sim-dialogs{display:flex;flex-direction:column;gap:11px;position:relative;z-index:1}
+.sim-msg{display:flex;gap:10px;align-items:flex-start;max-width:88%}
+.sim-msg.me{align-self:flex-end;flex-direction:row-reverse}
+.sim-avatar{width:38px;height:38px;border-radius:11px;flex:0 0 38px;display:grid;place-items:center;color:#fff;font-weight:800;font-size:14px;box-shadow:0 3px 10px rgba(16,24,40,.14)}
+.sim-bubble{background:#fff;border:1px solid var(--border);border-radius:4px 13px 13px 13px;padding:11px 14px;box-shadow:0 2px 8px rgba(16,24,40,.06)}
+.sim-msg.me .sim-bubble{background:var(--primary);color:#fff;border-color:var(--primary);border-radius:13px 4px 13px 13px}
+.sim-name{font-size:10.5px;font-weight:800;color:var(--muted);margin-bottom:3px}.sim-msg.me .sim-name{color:#c7d2fe;text-align:right}
+.sim-text{font-size:12.5px;line-height:1.75}
+.sim-mood{font-size:10.5px;color:var(--violet);margin-top:5px;font-style:italic}
+.sim-cast{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.cast-chip{display:flex;gap:7px;align-items:center;background:#fff;border:1px solid var(--border);border-radius:10px;padding:6px 10px 6px 6px}
+.cast-chip .sim-avatar{width:28px;height:28px;flex-basis:28px;font-size:11px;border-radius:8px}
+.cast-chip b{font-size:11.5px;display:block}.cast-chip span{font-size:10px;color:var(--muted)}
+.sim-reaction{margin-top:12px;padding:11px 13px;border-radius:10px;background:#fff;border:1px solid var(--border);font-size:12px;line-height:1.75;position:relative;z-index:1}
+.sim-reaction b{color:var(--primary)}
+.delta-row{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.delta{font-size:10.5px;font-weight:800;padding:2px 8px;border-radius:20px}
+.delta.up{background:var(--teal-soft);color:var(--teal)}.delta.down{background:var(--rose-soft);color:var(--rose)}
+.sim-progress{display:flex;gap:5px;margin-bottom:14px;align-items:center}
+.sim-day-dot{height:7px;flex:1;border-radius:6px;background:var(--border);transition:.2s}
+.sim-day-dot.done{background:var(--teal)}.sim-day-dot.now{background:var(--primary)}
+/* 阶段测评 */
+.stage-quiz-hero{padding:16px;border-radius:12px;background:linear-gradient(135deg,#eef2ff,#f0f9ff);border:1px solid #dfe4ff;margin-bottom:14px}
+.stage-quiz-hero b{font-size:14px;color:#312e81;display:flex;align-items:center;gap:7px}
+.stage-q{padding:13px;border:1px solid var(--border);border-radius:10px;margin-bottom:9px;background:#fff}
+.stage-q .sq-t{font-size:12.5px;font-weight:700;margin-bottom:8px;line-height:1.6}
+.stage-q .sq-hint{font-size:10.5px;color:var(--muted);margin-bottom:8px}
+.stage-q .sq-opts{display:flex;gap:7px;flex-wrap:wrap}
+.stage-q .sq-opt{padding:6px 12px;border-radius:7px;border:1px solid var(--border);font-size:11.5px;font-weight:700;color:var(--muted)}
+.stage-q .sq-opt.on[data-v="2"]{background:var(--teal);color:#fff;border-color:var(--teal)}
+.stage-q .sq-opt.on[data-v="1"]{background:var(--amber);color:#fff;border-color:var(--amber)}
+.stage-q .sq-opt.on[data-v="0"]{background:var(--rose);color:#fff;border-color:var(--rose)}
+.weak-item{padding:12px;border:1px solid var(--border);border-radius:10px;margin-bottom:8px;background:#fff}
+.weak-item .wi-q{font-size:12px;font-weight:700;margin-bottom:5px}
+.weak-item .wi-tip{font-size:11px;color:var(--muted);line-height:1.7}
+/* 路线图 */
+.roadmap-tabs{display:flex;gap:9px;margin-bottom:16px;flex-wrap:wrap}
+.roadmap-tab{flex:1;min-width:130px;padding:12px;border-radius:11px;border:1px solid var(--border);background:#fff;text-align:left;transition:.15s}
+.roadmap-tab.on{border-color:var(--primary);background:var(--primary-soft);box-shadow:0 4px 14px rgba(79,70,229,.12)}
+.roadmap-tab .rt-n{font-size:10.5px;color:var(--primary);font-weight:800;letter-spacing:.8px}.roadmap-tab .rt-t{font-size:13px;font-weight:800;margin-top:2px}.roadmap-tab .rt-s{font-size:10.5px;color:var(--muted);margin-top:3px}
+.task-item{display:flex;gap:11px;padding:12px;border:1px solid var(--border);border-radius:10px;margin-bottom:9px;background:#fff;cursor:pointer;transition:.15s}
+.task-item:hover{border-color:#a5b4fc}.task-item.done{background:var(--teal-soft);border-color:#a7f3d0}
+.task-check{width:21px;height:21px;border-radius:6px;border:2px solid var(--border-2);flex:0 0 21px;display:grid;place-items:center;margin-top:1px}
+.task-item.done .task-check{background:var(--teal);border-color:var(--teal);color:#fff}.task-check svg{width:13px;height:13px}
+.task-body{flex:1}.task-body b{font-size:12.5px}.task-body p{font-size:11px;color:var(--muted);margin-top:2px}
+.path-node{padding:13px;border-left:3px solid var(--primary);background:var(--surface-2);border-radius:0 10px 10px 0;margin-bottom:10px}
+.path-node b{font-size:12.5px}.path-node p{font-size:11.5px;color:var(--muted);margin-top:4px}
+/* 志愿 */
+.province-grid{display:grid;grid-template-columns:repeat(8,1fr);gap:6px}.province-btn{padding:7px 3px;border-radius:7px;border:1px solid var(--border);background:#fff;font-size:11.5px;font-weight:650;text-align:center;transition:.15s}
+.province-btn:hover{border-color:var(--primary)}.province-btn.on{background:var(--primary);color:#fff;border-color:var(--primary)}
+.subject-btn{padding:7px 13px;border-radius:8px;border:1px solid var(--border);background:#fff;font-size:12px;font-weight:700}
+.subject-btn.on{background:var(--teal);color:#fff;border-color:var(--teal)}
+.tier-band{padding:12px;border-radius:10px;margin-bottom:10px}.tier-band.chong{background:var(--rose-soft);border:1px solid #fecdd3}
+.tier-band.wen{background:var(--teal-soft);border:1px solid #a7f3d0}.tier-band.bao{background:var(--blue-soft);border:1px solid #bae6fd}
+.tier-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}.tier-head b{font-size:12.5px}.tier-head span{font-size:10.5px;color:var(--muted)}
+.risk-item{display:flex;gap:9px;padding:10px;border-radius:9px;background:var(--amber-soft);border:1px solid #fde68a;margin-bottom:8px;font-size:11.5px;color:#92400e}
+.risk-item svg{width:15px;height:15px;flex:0 0 15px;margin-top:2px}
+/* 手册 */
+.manual-sec{margin-bottom:20px}.manual-sec h3{font-size:14px;font-weight:800;margin-bottom:8px;display:flex;align-items:center;gap:7px}
+.manual-sec h3 svg{width:16px;height:16px;color:var(--primary)}.manual-sec p,.manual-sec li{font-size:12.5px;color:#334155;line-height:1.85}
+.manual-sec ol,.manual-sec ul{padding-left:20px;margin-top:6px}.manual-sec li{margin-bottom:5px}
+.kbd{display:inline-block;padding:1px 6px;border-radius:5px;background:var(--surface-2);border:1px solid var(--border);font-size:11px;font-family:ui-monospace,monospace}
+.faq-item{border:1px solid var(--border);border-radius:10px;margin-bottom:8px;overflow:hidden}.faq-q{padding:11px 13px;font-size:12.5px;font-weight:750;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.faq-a{padding:0 13px 12px;font-size:11.5px;color:var(--muted);line-height:1.8}.faq-a.hidden{display:none}
+/* modal/toast */
+.modal-mask{position:fixed;inset:0;background:rgba(15,23,42,.45);z-index:60;display:flex;align-items:center;justify-content:center;padding:20px;backdrop-filter:blur(3px)}
+.modal{background:#fff;border-radius:17px;box-shadow:var(--shadow-lg);width:min(720px,100%);max-height:88vh;overflow:auto;animation:pop .2s ease}
+@keyframes pop{from{transform:translateY(12px) scale(.98);opacity:0}to{transform:none;opacity:1}}
+.modal-head{padding:18px 22px;border-bottom:1px solid var(--border);display:flex;justify-content:space-between;align-items:flex-start;gap:12px;position:sticky;top:0;background:#fff;z-index:1}
+.modal-head h2{font-size:17px;font-weight:800}.modal-head p{font-size:11.5px;color:var(--muted);margin-top:3px}
+.modal-body{padding:20px 22px}.modal-foot{padding:14px 22px;border-top:1px solid var(--border);display:flex;justify-content:flex-end;gap:9px;position:sticky;bottom:0;background:#fff}
+.info-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-bottom:16px}.info-box{background:var(--surface-2);border:1px solid var(--border);border-radius:10px;padding:11px}
+.info-box .ib-l{font-size:10.5px;color:var(--muted)}.info-box .ib-v{font-size:13px;font-weight:800;margin-top:2px}
+.tag-list{display:flex;gap:5px;flex-wrap:wrap}.dot-list{list-style:none;display:flex;flex-direction:column;gap:6px}
+.dot-list li{position:relative;padding-left:15px;font-size:12px;color:#334155;line-height:1.6}.dot-list li:before{content:"";position:absolute;left:2px;top:7px;width:5px;height:5px;border-radius:50%;background:var(--primary)}
+.toast-root{position:fixed;bottom:22px;right:22px;z-index:80;display:flex;flex-direction:column;gap:8px}
+.toast{background:#1e293b;color:#fff;padding:10px 15px;border-radius:10px;font-size:12px;box-shadow:var(--shadow-lg);animation:pop .2s ease;display:flex;gap:8px;align-items:center}.toast svg{width:15px;height:15px;color:#6ee7b7}
+@media(max-width:1100px){.g4{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(2,1fr)}.province-grid{grid-template-columns:repeat(6,1fr)}}
+@media(max-width:780px){.app{display:block}.sidebar{width:100%;height:auto;position:static;border-right:none;border-bottom:1px solid var(--border)}.brand{padding:12px 15px}.nav{display:flex;overflow-x:auto;padding:7px}.nav-label,.sidebar-foot{display:none}.nav-item{white-space:nowrap;width:auto}
+.topbar{padding:0 14px;height:auto;min-height:54px;flex-wrap:wrap;gap:8px}.role-switch,.grade-switch{display:none}.content{padding:16px 14px 40px}.g2,.g3,.g4{grid-template-columns:1fr}.field-grid{grid-template-columns:repeat(2,1fr)}.q-opts{grid-template-columns:repeat(3,1fr)}.game-shell{grid-template-columns:1fr}.game-panel{position:static}.province-grid{grid-template-columns:repeat(5,1fr)}}
+</style>
+</head>
+<body data-page-node-id="3MwhVku5X3MxoZkhLBKWTL">
+<svg data-page-node-id="vUQ9iPUG0vIsJYhsKAXM6A" aria-hidden="true" style="display:none"><defs data-page-node-id="DwbQKiCFLogssquv28EgG4">
+<symbol data-page-node-id="GwZF6gtpU7quSgH73RJqsX" fill="none" id="i-spark" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewBox="0 0 24 24"><path data-page-node-id="L8eXq3v9WD93TMGnKO5FGV" d="M12 3l1.6 5.4L19 10l-5.4 1.6L12 17l-1.6-5.4L5 10l5.4-1.6L12 3z"/><path data-page-node-id="9YewreuTdO9hITfrdXlpiF" d="M19 16l.7 2.3L22 19l-2.3.7L19 22l-.7-2.3L16 19l2.3-.7L19 16z"/></symbol>
+<symbol data-page-node-id="wlFk0sZepFkvvDDkSUecHh" fill="none" id="i-home" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewBox="0 0 24 24"><path data-page-node-id="UEYme17scW6og9iekPMX8V" d="M3 10l9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></symbol>
+<symbol data-page-node-id="x79nshhufKET5z7RM3H6W4" fill="none" id="i-compass" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><circle data-page-node-id="cM7Q8Pexs7oxPi0v0fZe18" cx="12" cy="12" r="9"/><path data-page-node-id="ptNrhRPvmi5TBtjqyE3oaq" d="M15.5 8.5l-2 5-5 2 2-5z"/></symbol>
+<symbol data-page-node-id="obeDDRPfye2LumPToA6cc1" fill="none" id="i-book" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewBox="0 0 24 24"><path data-page-node-id="S8do4SJHsDndH9S7MwNwr9" d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path data-page-node-id="tg7NCI3iVHfvA6awkBXdYZ" d="M4 19a2 2 0 0 1 2-2h13"/></symbol>
+<symbol data-page-node-id="ecd11EsIs8iK9zqeOLMluN" fill="none" id="i-scale" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewBox="0 0 24 24"><path data-page-node-id="fCj3jPmlVnin3GjkYrkBQs" d="M12 3v17M5 7h14M7 7l-3 6h6zM17 7l-3 6h6zM4 20h16"/></symbol>
+<symbol data-page-node-id="cNEiNc1VDw8PlqgzInbSWz" fill="none" id="i-play" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><circle data-page-node-id="hAtRScMNF5dHxzmdlsuVhU" cx="12" cy="12" r="9"/><path data-page-node-id="tuc5o80wx8xjcLByGjfVx5" d="M10 8l6 4-6 4z"/></symbol>
+<symbol data-page-node-id="EIBvjOplZlQnxqkf5GfgsS" fill="none" id="i-bag" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewBox="0 0 24 24"><rect data-page-node-id="ybeLP6UJ3v3Qrwxqaq65aR" height="13" rx="2" width="18" x="3" y="7"/><path data-page-node-id="S7IG3ZqNvHylopqslfOcao" d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18"/></symbol>
+<symbol data-page-node-id="6tpBIdHtNtBXbjwpe9ZkfR" fill="none" id="i-chart" stroke="currentColor" stroke-linecap="round" stroke-width="1.9" viewBox="0 0 24 24"><path data-page-node-id="que2LlD6nmnl0jfhPyLPTJ" d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></symbol>
+<symbol data-page-node-id="Bbc32LdgzBz5RCNhaUtR6P" fill="none" id="i-down" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewBox="0 0 24 24"><path data-page-node-id="xKDzBP5wF1kpCYNy2jvmeu" d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v3h16v-3"/></symbol>
+<symbol data-page-node-id="rMF4kKqOBDxZl0fDG89aIf" fill="none" id="i-reset" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewBox="0 0 24 24"><path data-page-node-id="yJN55K8SDFrh48FUwPSy8z" d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path data-page-node-id="KgLDZfg5TsX408ImRYks4V" d="M3 3v5h5"/></symbol>
+<symbol data-page-node-id="PSCDoWppTEBi82BhWdRnb9" fill="none" id="i-check" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewBox="0 0 24 24"><path data-page-node-id="GhfIcg1wIO3Y8ZpR3Xc9GD" d="M4 12l5 5L20 6"/></symbol>
+<symbol data-page-node-id="ndYntKTGAehEJfapTYQfDZ" fill="none" id="i-plus" stroke="currentColor" stroke-linecap="round" stroke-width="2" viewBox="0 0 24 24"><path data-page-node-id="w6B9HGA5CXJoOi1yximLpz" d="M12 5v14M5 12h14"/></symbol>
+<symbol data-page-node-id="N3u3bBPPzc2Y58StFOpyt6" fill="none" id="i-trash" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewBox="0 0 24 24"><path data-page-node-id="vtD3aq0wQOsyjikt8TP6xH" d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></symbol>
+<symbol data-page-node-id="nyjYgLyfsRiRAJiOHdkmIj" fill="none" id="i-search" stroke="currentColor" stroke-linecap="round" stroke-width="1.9" viewBox="0 0 24 24"><circle data-page-node-id="V1XGK3oXN0blmENuHj9SLk" cx="11" cy="11" r="7"/><path data-page-node-id="ougZwv9oiedHVKpkJOr2Qu" d="M16 16l5 5"/></symbol>
+<symbol data-page-node-id="SOPftEopzMGrVxDbDyGOn7" fill="none" id="i-arrow" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewBox="0 0 24 24"><path data-page-node-id="UHS0Yssp2PUSXFSzd6Qyha" d="M5 12h14m0 0l-6-6m6 6l-6 6"/></symbol>
+<symbol data-page-node-id="DWxJTavpbWjsK7LNbEb5aP" fill="none" id="i-close" stroke="currentColor" stroke-linecap="round" stroke-width="2" viewBox="0 0 24 24"><path data-page-node-id="it9hnmvHnAFrAZTPKkw8y9" d="M6 6l12 12M18 6L6 18"/></symbol>
+<symbol data-page-node-id="cNZJgsnTRngWmGNskUOkGs" fill="none" id="i-info" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewBox="0 0 24 24"><circle data-page-node-id="4zwSZJuO2I0SXltJ7VdVRL" cx="12" cy="12" r="9"/><path data-page-node-id="Nc7zJw66qHoF7XbvSWmEWb" d="M12 11v5M12 8h.01"/></symbol>
+<symbol data-page-node-id="P2LVvsCYIhrjAZRuSUt4Qi" fill="none" id="i-chev" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewBox="0 0 24 24"><path data-page-node-id="od2JhCn7wO7I8es1taAxSa" d="M9 6l6 6-6 6"/></symbol>
+<symbol data-page-node-id="jKq74ZYTxSrvFYX4a2fsNh" fill="none" id="i-target" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><circle data-page-node-id="qtYRPb5a9YvU3fKFtIhfqN" cx="12" cy="12" r="9"/><circle data-page-node-id="Wfl4agezEDshyfNWBv5z3c" cx="12" cy="12" r="5"/><circle data-page-node-id="GLK95Pop2uF8P69fBMEUfC" cx="12" cy="12" fill="currentColor" r="1.5"/></symbol>
+<symbol data-page-node-id="8MrcIE6PTCTtNl4ExEU7Nw" fill="none" id="i-clock" stroke="currentColor" stroke-linecap="round" stroke-width="1.9" viewBox="0 0 24 24"><circle data-page-node-id="cGtvxz1UC2zsPGZDqRENtr" cx="12" cy="12" r="9"/><path data-page-node-id="wJKbHSYvMrD0aX0I6j5lqa" d="M12 7v5l3 2"/></symbol>
+<symbol data-page-node-id="p3tz7BUAISaeGgfhHMbYGH" fill="none" id="i-warn" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewBox="0 0 24 24"><path data-page-node-id="Iox0axNLq4MSGqp8oQcsIO" d="M12 3l9 17H3z"/><path data-page-node-id="eMpZq18kdDtvyTRcQPahBX" d="M12 9v4M12 17h.01"/></symbol>
+<symbol data-page-node-id="58Lt71vI81CKCRBLiqG9nB" fill="none" id="i-map" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewBox="0 0 24 24"><path data-page-node-id="cDLNiwiLzijqvrhaC52DJO" d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3z"/><path data-page-node-id="7z5CLSx1NJyb3QiLwnukgs" d="M9 3v15M15 6v15"/></symbol>
+<symbol data-page-node-id="GNbw6oD1gHXTge6UsxcknT" fill="none" id="i-game" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewBox="0 0 24 24"><rect data-page-node-id="n0vAsoE9fNI8oZ6Nw5kuQF" height="12" rx="4" width="20" x="2" y="7"/><path data-page-node-id="LdiyJRR4n7MCTnOtTyUlYM" d="M7 11v4M5 13h4M16 12h.01M19 15h.01"/></symbol>
+</defs></svg>
+
+<div data-page-node-id="rIDlKDZPeOXQCp3f4xrOCy" class="app">
+  <aside data-page-node-id="DIdiRxvijPAibFVawcsrR4" class="sidebar">
+    <div data-page-node-id="ZTA1IFFLvuf93Q2Nx2e3tC" class="brand"><div data-page-node-id="3KRCBab9ge3WhiDsXGjFvL" class="brand-mark"><svg data-page-node-id="9eBIfvSj3VljXbNoEjLpXe"><use data-page-node-id="TuYrNCtCNNxW6p7ghbjTb9" href="#i-spark"/></svg></div><div data-page-node-id="RCNHxNYzoWqLmt9je97oCu"><div data-page-node-id="vdlaSBdPQtIaqdc9F4Xpb6" class="brand-name"><!--pnid:lebwJHiRjnI2FxJsBK9vxF-->知途 · 工作台</div><div data-page-node-id="OzOOsJuG2MseHBThJByti4" class="brand-sub"><!--pnid:LIr5e3qMXkEO6eBUhtlUbr-->AI × 专业选择与职业体验 2.0</div></div></div>
+    <nav data-page-node-id="TGfdEaASxUpDhAHznDhhMc" class="nav" id="nav"></nav>
+    <div data-page-node-id="KNywiFH3uTo553BJBtkX4f" class="sidebar-foot"><div data-page-node-id="5ojajhYlFMuL5LXGKsmAOf" class="progress-card"><div data-page-node-id="cH0kkuWdUWsv27Z8x8rD6V" class="pc-top"><span data-page-node-id="raBMQZvL8J92UZ9ETaZBGX"><!--pnid:bmGnwKs1NSqB1d4ymgPdyU-->探索进度</span><span data-page-node-id="YmwDi6OJZQkhMsh45duHFW" id="progressNum"><!--pnid:hQBTQFzFKhjKzX1ogQ1u32-->0%</span></div><div data-page-node-id="bwyYMw8IRrO8oCjtbSGweU" class="bar"><i data-page-node-id="GhnC0o0QvJfXpnOT7dwGon" id="progressBar" style="width:0%"></i></div><div data-page-node-id="BhxIBn6xnRHVB3fVneXyV9" class="pc-hint" id="progressHint"><!--pnid:MkXJF6codpDW4JSOq6MwLn-->从自我认知开始</div></div></div>
+  </aside>
+  <div data-page-node-id="dRoOojYb5Htk25sOSgnk0j" class="main-wrap">
+    <header data-page-node-id="YPB8Vgtfif1pffkM0RpTJW" class="topbar">
+      <div data-page-node-id="YwGCS8bvmVxcp3xZcb9T9d" class="crumb"><span data-page-node-id="xPxVA6YFeNNR2gHXe79ZWo"><!--pnid:n2IvUoeD8H4GACSnXE8QPi-->知途工作台</span><svg data-page-node-id="CkjxDSmlM2Z4DtQhuBkuYs"><use data-page-node-id="J3cBRUTYhJgWv9EbLHMtq5" href="#i-chev"/></svg><b data-page-node-id="3OSTKmoawufQ0kJoDYcCJt" id="crumbTitle"><!--pnid:Q2SmmkShNPo9K3XIRUSclq-->总览</b></div>
+      <div data-page-node-id="ZvGsxO7KL1IRxBz8AoVjBA" class="top-actions">
+        <div data-page-node-id="Na3NmJumVF0La38wy6yy7F" class="grade-switch" id="gradeSwitch"></div>
+        <div data-page-node-id="Z3HoMp0cNZsd7S7CTyxS1Q" class="role-switch" id="roleSwitch"><button data-page-node-id="JYz5k5t3kBwYhO2XKc7zms" class="on" data-role="high"><!--pnid:RgMXWENUXCS7i7JE1O7wnR-->高中 · 选专业填志愿</button><button data-page-node-id="eNJrZlT3n1QdgxU0trOj2n" data-role="college"><!--pnid:mfLNZfrmslmas7cBultMhL-->大学 · 职业成长</button></div>
+        <button data-page-node-id="37sjPqLVDqAgDrEmGPEawj" class="icon-btn" id="btnManual" title="使用手册"><svg data-page-node-id="xYtuKRuOcwbBHPef2a14W9"><use data-page-node-id="RGspuGvxkr0bvPbRDJZ4nX" href="#i-book"/></svg></button>
+        <button data-page-node-id="i7tJOEJ9EoKLAdY1ucDOWJ" class="icon-btn" id="btnExport" title="导出数据"><svg data-page-node-id="2W5BZEr5Rt26iusiWqoStU"><use data-page-node-id="HFTSLrEbic6s1LiBc5VvFo" href="#i-down"/></svg></button>
+        <button data-page-node-id="RJnw82ShqkPXwHJwh9MArX" class="icon-btn" id="btnReset" title="清空数据"><svg data-page-node-id="5B3SI8JQ9FZ8cQ1NfM4NYK"><use data-page-node-id="a7QpbPgueCClwqeaBjwTFG" href="#i-reset"/></svg></button>
+      </div>
+    </header>
+    <main data-page-node-id="L6YFSvnCekyzxTZVNOSG6A" class="content" id="view"></main>
+  </div>
+</div>
+<div data-page-node-id="T4Ik2n5S6pYui0ZoEo5nGK" id="modalRoot"></div><div data-page-node-id="bCmZ269tXMkYKmpRXi7JWP" class="toast-root" id="toastRoot"></div>
+
+<script data-page-node-id="pDjHxlJ9sQIvoXZy6muJkw" data-pnid-children="Ys6piqo8kUO7b3QBEPhgfc">
+"use strict";
+const icon=(id,c='')=>`<svg class="${c}"><use href="#i-${id}"/></svg>`;
+const $=s=>document.querySelector(s),$$=s=>Array.from(document.querySelectorAll(s));
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+
+/* ============ 数据层 ============ */
+const RIASEC=[{k:'R',name:'现实型',desc:'动手操作、解决具体问题',color:'#0ea5e9',jobs:'工程师、技术员、建筑师'},
+{k:'I',name:'研究型',desc:'分析推理、探索规律',color:'#8b5cf6',jobs:'研究员、数据分析师、医生'},
+{k:'A',name:'艺术型',desc:'创意表达、审美想象',color:'#ec4899',jobs:'设计师、内容创作者、策划'},
+{k:'S',name:'社会型',desc:'沟通协作、帮助他人',color:'#10b981',jobs:'教师、咨询师、HR'},
+{k:'E',name:'企业型',desc:'组织引领、目标驱动',color:'#f59e0b',jobs:'管理者、销售、创业者'},
+{k:'C',name:'常规型',desc:'规范有序、严谨执行',color:'#3b82f6',jobs:'会计、审计、行政'}];
+const BIG5=[{k:'O',name:'开放性',desc:'好奇、愿意尝试',color:'#8b5cf6'},{k:'C',name:'尽责性',desc:'自律、计划性强',color:'#0d9488'},
+{k:'E',name:'外向性',desc:'热情、喜欢互动',color:'#f59e0b'},{k:'A',name:'宜人性',desc:'合作、善解人意',color:'#ec4899'},
+{k:'N',name:'情绪稳定',desc:'抗压、情绪平稳',color:'#0284c7'}];
+const MBTI_DIM=[{k:'EI',a:'E 外向',b:'I 内向',name:'精力来源',desc:'你从独处还是互动中恢复精力'},
+{k:'SN',a:'S 实感',b:'N 直觉',name:'信息获取',desc:'你更关注具体事实还是可能性'},
+{k:'TF',a:'T 思考',b:'F 情感',name:'决策方式',desc:'你更依赖逻辑原则还是价值与感受'},
+{k:'JP',a:'J 判断',b:'P 知觉',name:'生活态度',desc:'你偏好计划确定还是灵活开放'}];
+const STRENGTHS=[{k:'EX',name:'执行力',color:'#0d9488',desc:'把想法变成结果',themes:['成就导向','责任感','统筹执行']},
+{k:'IN',name:'影响力',color:'#f59e0b',desc:'让别人愿意跟随',themes:['沟通表达','竞争意识','领导意愿']},
+{k:'ST',name:'战略思维',color:'#8b5cf6',desc:'看见别人没看到的',themes:['分析判断','概念思维','学习敏锐']},
+{k:'RE',name:'关系建立',color:'#ec4899',desc:'让人愿意与你同行',themes:['共情倾听','团队凝聚','包容接纳']}];
+
+const QUIZ={
+ holland:[
+  ['R','我喜欢动手拆装或修理东西'],['R','比起坐办公室我更愿意实地操作'],['R','我享受把想法做成实物'],
+  ['I','我喜欢分析数据、追问背后原因'],['I','做数学或逻辑题时我会投入'],['I','我愿意花时间钻研一个原理'],
+  ['A','我经常冒出新点子喜欢表达'],['A','我对设计、写作、艺术类事情有兴趣'],['A','我喜欢自由而非固定的工作方式'],
+  ['S','朋友遇到问题愿意找我聊'],['S','我喜欢在团队里协调和倾听'],['S','帮助别人让我很有成就感'],
+  ['E','我喜欢带队并推动事情落地'],['E','我享受说服别人和达成目标'],['E','我愿意承担有挑战的责任'],
+  ['C','我喜欢清晰的规则和标准流程'],['C','我做计划并严格按步骤执行'],['C','整理、归纳让我感觉舒服']],
+ big5:[
+  ['O','我乐于尝试没接触过的新事物'],['O','我能接受模糊和不确定的情况'],
+  ['C','我会提前规划并按时完成任务'],['C','细节和准确性对我很重要'],
+  ['E','在人群中我往往精力充沛'],['E','我主动认识新朋友并不觉得累'],
+  ['A','我倾向于合作而不是竞争'],['A','我容易体谅他人的处境'],
+  ['N','遇到压力我仍能保持冷静'],['N','受挫后我能较快恢复状态']],
+ mbti:[
+  ['EI','聚会结束后我通常更有精神'],['EI','我喜欢同时和很多人交流'],
+  ['SN','我更相信亲眼所见的具体事实'],['SN','我喜欢把细节串成整体图景'],
+  ['TF','做决定时我先考虑对错与原则'],['TF','做决定时我会顾及他人感受'],
+  ['JP','我习惯提前列好计划'],['JP','我喜欢保持选择的开放性']],
+ strengths:[
+  ['EX','我享受把任务一项项完成'],['EX','答应的事我一定会做到'],
+  ['IN','我愿意主动举手发言或分享'],['IN','我喜欢争取有挑战的目标'],
+  ['ST','我常能发现别人忽略的关联'],['ST','我愿意花时间理解复杂概念'],
+  ['RE','我能敏锐察觉别人的情绪'],['RE','我愿意花时间维系关系']]
+};
+
+/* 专业库：[名称,代码,门类,选科要求,岗位族,一句话简介] */
+const MAJOR_RAW=[
+['哲学','010101','哲学','不限','研究/教育','研究世界观与思想方法，适合继续深造或从教。'],
+['逻辑学','010102','哲学','不限','研究/教育','训练严密推理，常见于法学、AI、教研方向。'],
+['宗教学','010103K','哲学','不限','研究/教育','研究宗教现象与文化，多面向学术与公共文化。'],
+['伦理学','010104T','哲学','不限','研究/教育','研究道德与价值问题，可转向公共政策与教育。'],
+['经济学','020101','经济学','不限','金融/分析','研究资源配置与运行规律，就业面宽。'],
+['经济统计学','020102','经济学','物','数据分析','统计方法＋经济分析，适合数据岗与Research。'],
+['数字经济','020108T','经济学','不限','数据分析','数据要素与数字产业，偏政策与平台经济。'],
+['财政学','020201K','经济学','不限','公共管理','政府财政与预算，公务员与财税系统对口。'],
+['税收学','020202','经济学','不限','金融/财务','税务筹划与征管，事务所与企业财税岗。'],
+['金融学','020301K','经济学','不限','金融','资金市场与机构运作，银行券商基金主流专业。'],
+['金融工程','020302','经济学','物','金融/量化','用数学与编程做金融产品与定价，量化方向。'],
+['保险学','020303','经济学','不限','金融','风险管理与保险产品设计。'],
+['投资学','020304','经济学','不限','金融','资产配置与投资决策。'],
+['金融科技','020309T','经济学','物','金融/技术','技术与金融交叉，银行科技与风控岗。'],
+['国际经济与贸易','020401','经济学','不限','贸易/运营','跨境交易与供应链，外贸与国际商务。'],
+['法学','030101K','法学','不限','法律','法律实务基础，需法考，公检法与律所方向。'],
+['知识产权','030102T','法学','不限','法律','专利商标版权，代理机构与企业法务。'],
+['政治学与行政学','030201','法学','不限','公共管理','政治制度与公共治理，选调与公务员常见。'],
+['社会学','030301','法学','不限','研究/公共管理','研究社会结构与现象，调研与公共服务。'],
+['社会工作','030302','法学','不限','社会服务','助人服务与社区工作，社工证与公益组织。'],
+['民族学','030401','法学','不限','研究/教育','研究民族与文化，学术与文旅方向。'],
+['思想政治教育','030503','法学','不限','教育/公共管理','师范与德育方向，教师编与思政岗。'],
+['治安学','030601K','法学','不限','公安','公安系统对口，需体检与政审。'],
+['侦查学','030602K','法学','不限','公安','刑事侦查方向，公安院校为主。'],
+['教育学','040101','教育学','不限','教育','教育理论与政策，教研与教育管理。'],
+['科学教育','040102','教育学','物','教育','中小学科学教学，师范方向。'],
+['教育技术学','040104','教育学','不限','教育/技术','教育产品与数字化学习，在线教育方向。'],
+['学前教育','040106','教育学','不限','教育','幼儿园教师与早教，需教师资格。'],
+['小学教育','040107','教育学','不限','教育','小学教师，师范类主力专业。'],
+['特殊教育','040108','教育学','不限','教育','特殊儿童教育，特教教师与康复机构。'],
+['体育教育','040201','教育学','不限','教育','体育教师与训练指导。'],
+['运动康复','040207T','教育学','不限','医疗/健康','运动损伤与康复，健身与医疗机构。'],
+['汉语言文学','050101','文学','不限','内容/教育','中文表达与研究，教师、编辑、文案常见。'],
+['汉语言','050102','文学','不限','内容/教育','汉语本体与应用，教学与语言服务。'],
+['汉语国际教育','050103','文学','不限','教育','对外汉语教学，国际教育与文化交流。'],
+['秘书学','050107T','文学','不限','行政/职能','文书与综合事务，行政与办公室岗位。'],
+['英语','050201','文学','不限','教育/贸易','语言能力与跨文化，教育、外贸、翻译。'],
+['商务英语','050261','文学','不限','贸易/运营','商务场景英语，外贸与跨境电商。'],
+['翻译','050262','文学','不限','内容/翻译','口笔译能力，需较高语言水平。'],
+['日语','050207','文学','不限','翻译/日企','日语方向，对日贸易与本地化。'],
+['法语','050204','文学','不限','翻译/外事','法语方向，外事与援外项目较多。'],
+['新闻学','050301','文学','不限','内容/传媒','新闻采写编评，媒体与公关方向。'],
+['广告学','050303','文学','不限','市场/创意','品牌传播与创意，广告公司与市场部。'],
+['传播学','050304','文学','不限','内容/传媒','传播理论与效果，新媒体与舆情。'],
+['网络与新媒体','050306T','文学','不限','内容/运营','内容生产与平台运营，自媒体友好。'],
+['数字出版','050307T','文学','不限','内容/出版','数字内容编辑与出版技术。'],
+['历史学','060101','历史学','不限','教育/研究','历史研究与教学，教师与文博方向。'],
+['世界史','060102','历史学','不限','研究/教育','世界历史研究，学术与外交方向。'],
+['考古学','060103','历史学','不限','文博/研究','田野考古与文物研究，博物馆与考古所。'],
+['文物与博物馆学','060104','历史学','不限','文博','博物馆展陈与文物保护。'],
+['数学与应用数学','070101','理学','物','数据分析/教育','数学基础扎实，金融、算法、教师均可。'],
+['信息与计算科学','070102','理学','物','技术/算法','数学＋计算，算法与数据方向常见跳板。'],
+['物理学','070201','理学','物','研究/技术','基础物理，科研、光电、教师方向。'],
+['应用物理学','070202','理学','物','技术','偏应用物理，半导体与光电行业。'],
+['化学','070301','理学','物化','研发/化工','化学基础，材料、制药、检测方向。'],
+['应用化学','070302','理学','物化','研发/化工','应用导向化学，日化与化工企业。'],
+['生物科学','071001','理学','物化','研究/生物','生命科学基础，读研与生物医药方向。'],
+['生物技术','071002','理学','物化','生物/研发','生物技术应用，疫苗与生物制造。'],
+['心理学','071101','理学','不限','心理/研究','心理科学基础，读研与用户研究方向。'],
+['应用心理学','071102','理学','不限','心理/HR','咨询与测评，HR与企业EAP方向。'],
+['统计学','071201','理学','物','数据分析','统计理论与应用，数据岗核心专业之一。'],
+['数据科学','071203T','理学','物','数据分析','数据建模与分析，交叉学科热门。'],
+['天文学','070401','理学','物','研究','天文研究，科研与科普方向。'],
+['地理科学','070501','理学','不限','规划/教育','地理研究与教学，规划与教师方向。'],
+['地理信息科学','070504','理学','物','技术/规划','GIS空间数据，测绘、规划与互联网地图。'],
+['大气科学','070601','理学','物','研究/气象','气象预报与气候研究。'],
+['海洋科学','070701','理学','物化','研究/海洋','海洋物理与生态，海洋院所方向。'],
+['地质学','070901','理学','物化','资源/工程','地质调查与资源勘探。'],
+['生态学','071004','理学','物化','环保/研究','生态系统与环境保护。'],
+['理论与应用力学','080101','工学','物','工程/研发','力学基础，航空与结构方向。'],
+['机械工程','080201','工学','物','机械/制造','机械设计与制造，制造业刚需。'],
+['机械设计制造及其自动化','080202','工学','物','机械/制造','传统机械主力专业，就业面广。'],
+['智能制造工程','080213T','工学','物','智能制造','智能产线与数字化制造。'],
+['车辆工程','080207','工学','物','汽车/制造','整车与零部件研发。'],
+['新能源汽车工程','080216T','工学','物','汽车/新能源','新能源整车与三电系统。'],
+['材料科学与工程','080401','工学','物化','材料/研发','材料研究与工程应用。'],
+['材料成型及控制工程','080203','工学','物','制造/工艺','成型工艺与模具。'],
+['电气工程及其自动化','080601','工学','物','电力/电气','电网与电气设备，国网热门。'],
+['智能电网信息工程','080602T','工学','物','电力','智能电网与电力系统信息化。'],
+['电子信息工程','080701','工学','物','电子/技术','电子系统与信号处理。'],
+['通信工程','080703','工学','物','通信/技术','通信网络与设备，华为中兴对口。'],
+['微电子科学与工程','080704','工学','物','半导体','芯片设计与制造，国家重点方向。'],
+['集成电路设计与集成系统','080710T','工学','物','半导体','芯片设计，读研优势明显。'],
+['人工智能','080717T','工学','物','算法/AI','机器学习与智能系统，算法岗热门。'],
+['自动化','080801','工学','物','自动化/控制','控制系统与机器人，就业面宽。'],
+['机器人工程','080803T','工学','物','机器人/制造','机器人设计与集成。'],
+['计算机科学与技术','080901','工学','物','技术/算法','计算机基础主力，就业口径最广。'],
+['软件工程','080902','工学','物','技术/开发','软件开发与工程，程序员主流专业。'],
+['网络工程','080903','工学','物','技术/网络','网络架构与运维安全。'],
+['信息安全','080904K','工学','物','安全','攻防与安全工程，刚需方向。'],
+['物联网工程','080905','工学','物','技术/物联网','嵌入式与物联系统。'],
+['数字媒体技术','080906','工学','物','技术/设计','图形图像与游戏开发，技术＋创意。'],
+['数据科学与大数据技术','080910T','工学','物','数据分析','大数据平台与分析。'],
+['网络空间安全','080911TK','工学','物','安全','国家级安全方向，政法与网安部门。'],
+['虚拟现实技术','080916T','工学','物','技术/设计','XR内容与引擎开发。'],
+['区块链工程','080917T','工学','物','技术','分布式账本与智能合约。'],
+['土木工程','081001','工学','物','土木/工程','建筑结构施工，行业周期明显。'],
+['智能建造','081008T','工学','物','土木/技术','建筑数字化与智能施工。'],
+['建筑环境与能源应用工程','081002','工学','物','暖通/工程','暖通空调与建筑节能。'],
+['给排水科学与工程','081003','工学','物','市政/工程','城市水务与给排水系统。'],
+['水利水电工程','081101','工学','物','水利/工程','水电工程与水利设计院。'],
+['测绘工程','081201','工学','物','测绘/数据','测绘与空间数据获取。'],
+['遥感科学与技术','081202','工学','物','遥感/数据','卫星遥感与地理数据。'],
+['化学工程与工艺','081301','工学','物化','化工/研发','化工生产与工艺设计。'],
+['制药工程','081302','工学','物化','制药/研发','药物生产与工艺。'],
+['地质工程','081401','工学','物化','地质/工程','工程地质与勘察。'],
+['采矿工程','081501','工学','物化','矿业','矿山开采与安全。'],
+['石油工程','081502','工学','物化','能源','油气勘探与开采。'],
+['轻化工程','081701','工学','物化','化工/轻工','纺织印染与日化。'],
+['交通运输','081801','工学','物','交通/运营','运输组织与物流。'],
+['交通工程','081802','工学','物','交通/规划','交通规划与道路工程。'],
+['航海技术','081803K','工学','物','航海','远洋船员与航运管理。'],
+['船舶与海洋工程','081901','工学','物','船舶/制造','船舶设计与海洋工程。'],
+['航空航天工程','082001','工学','物','航空/航天','飞行器总体与航天工程。'],
+['飞行器设计与工程','082002','工学','物','航空','飞机设计方向。'],
+['核工程与核技术','082201','工学','物','核能','核电与核技术应用。'],
+['农业机械化及其自动化','082302','工学','物','农业工程','农机设计与智慧农业装备。'],
+['环境工程','082502','工学','物化','环保/工程','污染治理与环境工程。'],
+['环境科学','082503','理学','物化','环保/研究','环境监测与评估。'],
+['生物医学工程','082601','工学','物化','医疗/器械','医疗器械与医学影像，读研优势大。'],
+['食品科学与工程','082701','工学','物化','食品/研发','食品加工与产品研发。'],
+['食品质量与安全','082702','工学','物化','食品/检测','食品安全与质量检测。'],
+['建筑学','082801','工学','物','建筑/设计','建筑设计与规划，需美术基础。'],
+['城乡规划','082802','工学','物','规划','城市与区域规划。'],
+['风景园林','082803','工学','物','景观/设计','园林与景观设计。'],
+['安全工程','082901','工学','物','安全/管理','生产安全与应急管理。'],
+['生物工程','083001','工学','物化','生物/研发','生物制造与工艺。'],
+['刑事科学技术','083101K','工学','物','公安/技术','公安 forensic 技术方向。'],
+['网络安全与执法','083108TK','工学','物','公安/安全','网安执法，公安系统对口。'],
+['农学','090101','农学','物化','农业/研究','作物生产与农业研究。'],
+['园艺','090102','农学','物化','农业/园艺','果蔬花卉栽培与设施园艺。'],
+['植物保护','090103','农学','物化','农业/植保','病虫害防治与农药。'],
+['智慧农业','090112T','农学','物化','农业/技术','农业数字化与智能装备。'],
+['动物科学','090301','农学','物化','畜牧','动物养殖与遗传育种。'],
+['动物医学','090401','农学','物化','兽医/宠物','宠物医疗与兽医方向。'],
+['林学','090501','农学','物化','林业/生态','森林培育与经营。'],
+['园林','090502','农学','物','景观/设计','园林设计与绿化。'],
+['水产养殖学','090601','农学','物化','水产','水产养殖与病害防治。'],
+['草业科学','090701','农学','物化','草业/生态','草地生态与牧草。'],
+['基础医学','100101K','医学','物化','医学/研究','基础医学研究，多为读研路径。'],
+['临床医学','100201K','医学','物化','医疗','临床医生主力专业，学制长需执业医师证。'],
+['麻醉学','100202TK','医学','物化','医疗','临床麻醉方向。'],
+['医学影像学','100203TK','医学','物化','医疗','影像诊断与设备操作。'],
+['口腔医学','100301K','医学','物化','医疗','牙科医生，分数高就业好。'],
+['预防医学','100401K','医学','物化','公卫','疾病预防与公共卫生。'],
+['中医学','100501K','医学','物化','医疗','中医临床，需执业医师证。'],
+['针灸推拿学','100502K','医学','物化','医疗','针灸推拿临床方向。'],
+['中西医临床医学','100601K','医学','物化','医疗','中西医结合临床。'],
+['药学','100701','医学','物化','医药/研发','药物研发与生产，药企与医院药房。'],
+['临床药学','100703TK','医学','物化','医疗/药学','医院临床用药指导。'],
+['中药学','100801','医学','物化','医药','中药研发与质检。'],
+['法医学','101001K','医学','物化','公安/法医','司法鉴定与公安法医。'],
+['医学检验技术','101002K','医学','物化','医疗/检验','临床检验与实验室。'],
+['医学影像技术','101003K','医学','物化','医疗/技术','影像设备与技术操作。'],
+['康复治疗学','101005K','医学','物化','医疗/康复','物理治疗与康复评估。'],
+['护理学','101101K','医学','不限','护理','临床护理，就业稳定男生紧缺。'],
+['智能医学工程','101011T','医学','物','医疗/技术','医疗数据与智能设备。'],
+['管理科学','120101','管理学','物','管理/分析','定量管理与决策分析。'],
+['信息管理与信息系统','120102','管理学','物','技术/管理','IT＋管理，产品与信息化方向。'],
+['工程管理','120103','管理学','物','工程/管理','工程项目与管理。'],
+['工程造价','120105','管理学','物','工程/造价','工程预算与成本控制。'],
+['大数据管理与应用','120107T','管理学','物','数据分析','商业数据分析与管理。'],
+['工商管理','120201K','管理学','不限','管理','管理基础宽泛，需结合实习。'],
+['市场营销','120202','管理学','不限','市场/运营','市场调研与品牌营销。'],
+['会计学','120203K','管理学','不限','财务','财会主力，证书与实习很关键。'],
+['财务管理','120204','管理学','不限','财务','企业资金与财务管理。'],
+['人力资源管理','120206','管理学','不限','HR','招聘培训绩效，企业HR方向。'],
+['审计学','120207','管理学','不限','财务/审计','事务所与内审方向。'],
+['资产评估','120208','管理学','不限','财务/评估','资产价值评估。'],
+['农林经济管理','120301','管理学','不限','农业/管理','农业产业与政策。'],
+['公共事业管理','120401','管理学','不限','公共管理','公共服务与管理。'],
+['行政管理','120402','管理学','不限','行政/公考','政府与组织管理，公考常见。'],
+['劳动与社会保障','120403','管理学','不限','公共管理','社保与劳动关系。'],
+['土地资源管理','120404','管理学','不限','规划/管理','土地规划与不动产管理。'],
+['图书馆学','120501','管理学','不限','信息/管理','信息组织与图书馆服务。'],
+['档案学','120502','管理学','不限','行政/档案','档案管理与文秘方向。'],
+['物流管理','120601','管理学','不限','物流/运营','供应链与仓储运输。'],
+['物流工程','120602','管理学','物','物流/技术','物流系统与技术。'],
+['供应链管理','120604T','管理学','不限','供应链','采购、计划与供应链协同。'],
+['工业工程','120701','管理学','物','制造/管理','效率优化与流程改善。'],
+['质量管理工程','120703T','管理学','物','制造/质量','质量管理体系与检测。'],
+['电子商务','120801','管理学','不限','电商/运营','线上生意全链路，实战性强。'],
+['跨境电子商务','120803T','管理学','不限','跨境电商','海外平台运营与出海。'],
+['旅游管理','120901K','管理学','不限','文旅/运营','文旅产品与服务管理。'],
+['酒店管理','120902','管理学','不限','酒店/服务','酒店运营与高端服务。'],
+['会展经济与管理','120903','管理学','不限','会展/市场','展览会议策划与执行。'],
+['艺术史论','130101','艺术学','不限','艺术/研究','艺术理论与策展方向。'],
+['艺术管理','130102T','艺术学','不限','艺术/管理','文化机构与艺术市场运营。'],
+['音乐表演','130201','艺术学','不限','艺术/表演','音乐演出与教育。'],
+['音乐学','130202','艺术学','不限','艺术/教育','音乐理论与教学。'],
+['舞蹈表演','130204','艺术学','不限','艺术/表演','舞蹈演出方向。'],
+['表演','130301','艺术学','不限','艺术/表演','影视戏剧表演。'],
+['戏剧影视文学','130302','艺术学','不限','内容/编剧','剧本创作与影视策划。'],
+['广播电视编导','130303','艺术学','不限','内容/传媒','影视节目编导。'],
+['播音与主持艺术','130309','艺术学','不限','内容/传媒','出镜主持与表达。'],
+['动画','130310','艺术学','不限','设计/动画','二维三维动画与游戏美术。'],
+['影视摄影与制作','130311T','艺术学','不限','内容/影视','摄影摄像与后期制作。'],
+['美术学','130401','艺术学','不限','艺术/教育','美术创作与教学。'],
+['绘画','130402','艺术学','不限','艺术/创作','纯艺术创作方向。'],
+['中国画','130405T','艺术学','不限','艺术/创作','国画创作与研究。'],
+['书法学','130406T','艺术学','不限','艺术/教育','书法创作与教学。'],
+['艺术设计学','130501','艺术学','不限','设计','设计理论与策划。'],
+['视觉传达设计','130502','艺术学','不限','设计','品牌与平面设计。'],
+['环境设计','130503','艺术学','不限','设计','空间与室内设计。'],
+['产品设计','130504','艺术学','不限','设计','工业产品与用户体验。'],
+['服装与服饰设计','130505','艺术学','不限','设计','服装设计方向。'],
+['数字媒体艺术','130508','艺术学','不限','设计/内容','数字视觉与交互设计。'],
+['艺术与科技','130509T','艺术学','不限','设计/技术','艺术与科技交叉，沉浸式体验。']
+];
+const MAJORS=MAJOR_RAW.map((r,i)=>({id:'m'+i,name:r[0],code:r[1],cat:r[2],subj:r[3],job:r[4],desc:r[5],color:['#4f46e5','#0d9488','#d97706','#db2777','#0284c7','#7c3aed'][i%6]}));
+
+/* ===== 专业详情知识库：按关键词命中，给出课程/岗位/能力/深造/前景 ===== */
+const MAJOR_DETAIL_KB={
+ '计算机':{courses:['程序设计基础(C/Python)','数据结构与算法','操作系统','计算机网络','数据库系统','软件工程'],jobs:['后端/前端开发工程师','算法工程师','测试工程师','技术支持'],skills:['逻辑思维','编程能力','系统设计','持续学习'],grad:'计算机科学与技术、软件工程、人工智能等方向读研；也可直接就业',outlook:'就业面最广的专业之一，但竞争激烈，项目经验与算法能力是关键'},
+ '软件':{courses:['程序设计','数据结构','数据库','软件工程','编译原理','项目管理'],jobs:['软件开发工程师','测试工程师','架构师（资深后）','DevOps'],skills:['编码实现','工程规范','团队协作','问题解决'],grad:'软件工程、计算机方向读研；或进入互联网/传统企业IT部门',outlook:'岗位需求稳定，强调工程能力与实战项目'},
+ '数据':{courses:['概率论与数理统计','数据库原理','数据挖掘','Python/R 数据分析','机器学习基础','数据可视化'],jobs:['数据分析师','数据工程师','商业分析','BI 工程师'],skills:['统计思维','SQL/Python','业务理解','沟通表达'],grad:'统计学、计算机、数据科学方向读研',outlook:'各行业通用，能力强者可转向算法或产品分析'},
+ '人工智能':{courses:['机器学习','深度学习','自然语言处理','计算机视觉','线性代数与概率论','Python 程序设计'],jobs:['算法工程师','AI 产品经理','模型训练工程师','智能系统开发'],skills:['数学基础','编程实现','科研能力','业务落地'],grad:'强烈建议读研，AI 核心算法岗硕士更占优',outlook:'国家战略方向，岗位增长快但门槛高，算法岗竞争激烈'},
+ '机械':{courses:['机械制图','理论力学','材料力学','机械设计','机械制造工艺','自动控制基础'],jobs:['机械设计工程师','工艺工程师','设备工程师','智能制造'],skills:['工程制图','空间想象','问题定位','动手实践'],grad:'机械工程、自动化、车辆方向读研',outlook:'制造业刚需，智能化转型带来新机会，经验越久越值钱'},
+ '电气':{courses:['电路原理','电机学','电力系统分析','自动控制原理','电子技术','高电压技术'],jobs:['电网工程师','电气设计','自动化工程师','设备运维'],skills:['数理基础','系统思维','规范意识','现场适应'],grad:'电气工程、电力系统方向读研，国网/发电集团对口',outlook:'国家电网与各行业电气设备需求稳定，就业质量高'},
+ '电子':{courses:['电路分析','模拟/数字电子技术','信号与系统','通信原理','单片机','PCB 设计'],jobs:['硬件工程师','电子工程师','测试工程师','嵌入式开发'],skills:['电路设计','动手调试','细心严谨','工具使用'],grad:'电子科学与技术、通信工程方向读研',outlook:'半导体与电子信息产业需求旺盛，硬件经验稀缺'},
+ '通信':{courses:['通信原理','数字信号处理','移动通信网络','计算机网络','电磁场与电磁波','信号处理实验'],jobs:['通信工程师','网络优化','射频工程师','运维工程师'],skills:['数理基础','系统思维','实操能力'],grad:'通信工程、信息与信号处理方向读研',outlook:'5G/6G 与通信设备商对口，运营商与互联网都有岗位'},
+ '土木':{courses:['材料力学','结构力学','土力学','混凝土结构设计','施工组织','工程测量'],jobs:['结构工程师','施工管理','造价工程师','监理工程师'],skills:['工程计算','现场管理','责任心','抗压能力'],grad:'土木工程、结构工程方向读研',outlook:'受地产与基建周期影响明显，需关注行业趋势'},
+ '建筑':{courses:['建筑设计基础','建筑历史','建筑结构','建筑物理','城市规划原理','CAD/BIM'],jobs:['建筑师助理','方案设计','景观设计','室内设计'],skills:['空间想象','审美表达','手绘/软件','客户沟通'],grad:'建筑学、城乡规划方向读研',outlook:'需要美术基础与作品集，行业周期性强，顶尖院校优势明显'},
+ '金融':{courses:['微观经济学','宏观经济学','金融市场学','公司金融','投资学','金融风险管理'],jobs:['银行/券商/基金从业者','风控分析师','金融产品经理','投研助理'],skills:['数理基础','数据分析','商业嗅觉','合规意识'],grad:'金融学、经济学方向读研，名校与实习很关键',outlook:'薪资较高但竞争激烈，头部机构偏好名校与实习经历'},
+ '会计':{courses:['基础会计','中级财务会计','成本会计','审计学','税法','财务管理'],jobs:['企业会计','审计助理','税务专员','财务分析'],skills:['细致严谨','规则意识','数据敏感','证书意识'],grad:'会计学、审计方向读研，CPA 含金量高',outlook:'就业稳定，证书与实习决定上升速度'},
+ '法学':{courses:['法理学','宪法学','民法学','刑法学','行政法学','诉讼法学'],jobs:['律师助理','法务专员','公检法公务员','合规专员'],skills:['逻辑思辨','阅读理解','表达写作','抗压能力'],grad:'法学硕士，必须通过法律职业资格考试',outlook:'法考是门槛，通过率与院校背景影响起步'},
+ '教育':{courses:['教育学原理','教育心理学','课程与教学论','教育统计学','班级管理','教育技术'],jobs:['中小学教师','教研员','教育机构','教育行政'],skills:['沟通表达','耐心共情','课堂组织','学习设计'],grad:'教育学、学科教学方向读研，需教师资格证',outlook:'教师编稳定但竞争激烈，公费师范生有优势'},
+ '师范':{courses:['教育学','教育心理学','学科教学论','教育实习','普通话与教师礼仪','班级管理'],jobs:['中小学教师','幼儿教师','教研员'],skills:['表达沟通','耐心','课堂管理','知识传递'],grad:'学科教学、教育学方向读研',outlook:'需教师资格证，公费师范与部属师范院校就业更有保障'},
+ '心理':{courses:['普通心理学','实验心理学','心理测量学','社会心理学','咨询心理学','统计与SPSS'],jobs:['心理咨询师','用户研究员','HR 测评专员','学校心理教师'],skills:['共情倾听','研究设计','沟通表达','情绪稳定'],grad:'强烈建议读研，临床/咨询方向需专业训练与资质',outlook:'专业资质与个案积累是关键，成长周期长'},
+ '医学':{courses:['基础医学课程','临床医学课程','诊断学','内科学/外科学','医学伦理','临床实习'],jobs:['临床医师','全科医生','医学研究员','公卫医师'],skills:['责任心','抗压能力','细致严谨','终身学习'],grad:'需执业医师资格证，规培与深造是长期路径',outlook:'学制长、投入大，但职业稳定、社会价值高'},
+ '临床':{courses:['人体解剖学','生理学','病理学','诊断学','内科学','外科学'],jobs:['临床医师','专科医生','急诊医生'],skills:['医学基础','临床思维','心理素质','沟通能力'],grad:'五年制本科+规培，硕士博士更有竞争力',outlook:'门槛高周期长，需执业医师证，越老越吃香'},
+ '护理':{courses:['基础护理学','内科护理学','外科护理学','健康评估','护理管理','临床实习'],jobs:['临床护士','社区护士','护理管理','健康管理'],skills:['细心耐心','责任心','体力与抗压','沟通共情'],grad:'护理学方向读研或专科护士发展',outlook:'就业稳定，男护士紧缺，需护士执业证'},
+ '经济':{courses:['微观经济学','宏观经济学','计量经济学','统计学','金融学','国际经济学'],jobs:['经济分析','政策研究','金融从业','企业战略'],skills:['数理分析','逻辑推理','政策理解','写作表达'],grad:'经济学方向读研，量化能力越来越重要',outlook:'口径宽泛，需结合实习明确方向'},
+ '管理':{courses:['管理学原理','微观经济学','统计学','市场营销','财务管理','运营管理'],jobs:['管理培训生','运营专员','项目经理','行政/人力'],skills:['组织协调','沟通表达','数据分析','商业理解'],grad:'工商管理、企业管理方向读研',outlook:'专业本身宽泛，竞争力来自实习与专项技能'},
+ '电商':{courses:['电子商务概论','网络营销','消费者行为学','供应链管理','电商平台运营','数据分析'],jobs:['电商运营','用户增长','产品经理(电商)','直播运营'],skills:['生意嗅觉','数据复盘','项目推进','沟通协调'],grad:'管理科学与工程、电子商务方向读研',outlook:'与产业结合紧密，实战经历是核心竞争力'},
+ '设计':{courses:['设计基础','设计史论','视觉传达','交互设计','设计软件','项目实践'],jobs:['视觉设计师','UI/UX 设计师','产品设计师','品牌设计'],skills:['审美能力','创意表达','软件技能','用户理解'],grad:'设计学方向读研，作品集比学历更关键',outlook:'竞争激烈，作品集质量决定起步平台'},
+ '新闻':{courses:['新闻学概论','新闻采访与写作','传播学理论','新闻编辑','新媒体运营','媒介经营'],jobs:['记者编辑','新媒体运营','公关专员','内容策划'],skills:['文字表达','新闻敏感','采访沟通','抗压能力'],grad:'新闻传播学方向读研',outlook:'传统媒体收缩、新媒体扩张，需多项技能复合'},
+ '中文':{courses:['古代汉语','现代汉语','中国古代文学','中国现当代文学','文学理论','写作训练'],jobs:['语文教师','编辑校对','文案策划','公务员'],skills:['阅读理解','文字表达','文化积累','审美能力'],grad:'中国语言文学方向读研',outlook:'就业面广但需明确方向，教师/编辑/公务员是主流'},
+ '英语':{courses:['综合英语','英语听说','英语写作','翻译理论与实践','英美文学','语言学概论'],jobs:['翻译','外贸业务','英语教师','跨境电商'],skills:['语言能力','跨文化沟通','持续练习','表达准确'],grad:'英语语言文学、翻译方向读研',outlook:'纯语言岗竞争大，复合语言+专业更有优势'},
+ '农学':{courses:['植物学','土壤学','植物生理学','作物栽培学','遗传学','农业生态'],jobs:['农业技术员','种子/农资企业','农技推广','农业科研'],skills:['生命科学基础','田间实践','数据记录','耐心'],grad:'作物学、植物保护方向读研',outlook:'智慧农业与乡村振兴带来新机会，深造收益明显'},
+ '环境':{courses:['环境化学','环境微生物学','环境监测','水污染控制','大气污染控制','环境规划'],jobs:['环保工程师','环评工程师','监测分析','环境咨询'],skills:['理科基础','实验能力','法规意识','责任心'],grad:'环境科学与工程方向读研',outlook:'双碳与环保政策驱动，需求稳定'},
+ '材料':{courses:['材料科学基础','材料力学','物理化学','材料表征','金属材料/高分子','材料成型'],jobs:['材料研发工程师','工艺工程师','质检工程师','半导体材料'],skills:['理化基础','实验能力','数据分析','耐心细致'],grad:'材料科学与工程方向读研，读研收益高',outlook:'新能源与半导体材料方向机会多，本科就业偏工艺'},
+ '生物':{courses:['生物化学','分子生物学','细胞生物学','遗传学','微生物学','生物信息学基础'],jobs:['生物医药研发','实验员','质检','生物信息分析'],skills:['实验技能','科研思维','数据记录','耐心'],grad:'强烈建议读研，生物医药与科研方向',outlook:'本科就业偏窄，读研后进入生物医药与科研机构'},
+ '数学':{courses:['数学分析','高等代数','概率论','常微分方程','数值分析','离散数学'],jobs:['数据分析','算法工程师','教师','量化研究'],skills:['抽象思维','逻辑推理','建模能力','耐心钻研'],grad:'数学、统计、计算机方向读研，转码优势大',outlook:'基础学科，转金融/计算机/数据方向选择多'},
+ '物理':{courses:['力学','电磁学','热学','光学','量子力学','数学物理方法'],jobs:['研发工程师','光电/半导体','教师','科研人员'],skills:['数理基础','抽象思维','实验能力','钻研精神'],grad:'物理、光电、材料方向读研',outlook:'基础学科，深造后进入科研与高新技术产业'},
+ '化学':{courses:['无机化学','有机化学','分析化学','物理化学','仪器分析','化学实验'],jobs:['化工/制药工程师','质检分析','研发实验员','教师'],skills:['实验能力','细致严谨','理化基础','安全意识'],grad:'化学、化工、材料方向读研',outlook:'实验技能与研发能力是关键，注意实验安全'},
+ '心理学':{courses:['普通心理学','实验心理学','心理测量学','社会心理学','咨询心理学','统计与SPSS'],jobs:['心理咨询师','用户研究员','HR 测评','学校心理教师'],skills:['共情倾听','研究设计','沟通表达','情绪稳定'],grad:'建议读研，临床/咨询需专业资质',outlook:'资质与个案积累是关键，成长周期长'},
+ '统计':{courses:['概率论','数理统计','回归分析','时间序列','抽样理论','统计软件(R/Python)'],jobs:['数据分析师','统计师','精算/风控','数据科学'],skills:['数理基础','数据敏感','编程能力','业务理解'],grad:'统计学、数据科学方向读研',outlook:'数据时代通用性强，金融/互联网/医药都需要'},
+ '交通':{courses:['交通工程学','道路勘测设计','交通规划','交通流理论','交通信号控制','工程经济'],jobs:['交通规划师','交通工程师','道路设计','交通管理'],skills:['系统思维','数据分析','工程基础','规划能力'],grad:'交通运输工程方向读研',outlook:'智慧城市与综合交通发展带来持续需求'},
+ '水利':{courses:['水力学','水文学','水工建筑物','水利工程规划','工程地质','水资源管理'],jobs:['水利工程师','水文水资源','工程设计','工程管理'],skills:['工程计算','系统思维','现场适应','责任心'],grad:'水利工程方向读研，设计院与水利系统对口',outlook:'国家基建投入稳定，就业面较专'},
+ '食品':{courses:['食品化学','食品微生物学','食品工艺学','食品分析','食品安全','营养学'],jobs:['食品研发','质检工程师','生产管理','营养师'],skills:['理化基础','实验能力','安全意识','规范意识'],grad:'食品科学与工程方向读研',outlook:'食品企业研发与质检需求稳定'},
+ '药学':{courses:['药物化学','药剂学','药理学','药物分析','天然药物化学','药学综合实验'],jobs:['药物研发','药企质检','临床药师','医药代表'],skills:['化学基础','实验能力','细心严谨','法规意识'],grad:'药学方向读研，研发岗偏好硕士',outlook:'医药行业稳定，研发岗门槛高'},
+ '法学':{courses:['法理学','宪法学','民法学','刑法学','行政法学','诉讼法学'],jobs:['律师助理','企业法务','公检法公务员','合规专员'],skills:['逻辑思辨','阅读理解','表达写作','抗压能力'],grad:'法学硕士，必须通过法律职业资格考试',outlook:'法考是门槛，通过率与院校背景影响起步'},
+};
+/* 按专业名与岗位族生成完整详情 */
+function majorDetailInfo(m){
+ const fam=familyOf(m.job);
+ const key=Object.keys(MAJOR_DETAIL_KB).find(k=>k.trim()&&m.name.includes(k))||'';
+ const kb=MAJOR_DETAIL_KB[key]||{};
+ const f=JOB_FAMILIES[fam]||{skills:[],desc:''};
+ const generic={
+  courses:['专业基础课程','核心专业课程','实践/实验课程','通识与人文课程','毕业设计/论文'],
+  jobs:[m.job+'相关岗位','企事业单位专业人才','继续深造'],
+  skills:f.skills.length?f.skills:['专业基础','学习能力','沟通协作','实践动手'],
+  grad:'可在本专业方向继续读研，或进入相关行业就业',
+  outlook:'就业情况取决于行业发展与个人能力，建议结合实习与技能积累'
+ };
+ return{
+  courses:kb.courses||generic.courses,
+  jobs:kb.jobs||generic.jobs,
+  skills:kb.skills||generic.skills,
+  grad:kb.grad||generic.grad,
+  outlook:kb.outlook||generic.outlook,
+  fam,cdf:f
+ };
+}
+
+/* 岗位族 → 虚拟实习角色与情境 */
+const JOB_FAMILIES={
+ '技术/开发':{icon:'⌘',color:'#4f46e5',skills:['专业技能','学习迭代','项目推进','沟通表达'],desc:'把需求变成可运行的产品代码'},
+ '数据分析':{icon:'▤',color:'#0284c7',skills:['数据分析','专业技能','沟通表达','学习迭代'],desc:'用数据回答问题并推动决策'},
+ '算法/AI':{icon:'◇',color:'#7c3aed',skills:['专业技能','数据分析','学习迭代','项目推进'],desc:'建模、训练并落地智能能力'},
+ '运营':{icon:'◎',color:'#0d9488',skills:['项目推进','数据分析','沟通表达','抗压适应'],desc:'让产品和用户之间持续发生正向关系'},
+ '市场/创意':{icon:'✦',color:'#db2777',skills:['创意策划','沟通表达','数据分析','抗压适应'],desc:'把品牌与内容送到对的人面前'},
+ '产品':{icon:'◈',color:'#4f46e5',skills:['项目推进','沟通表达','数据分析','协作共情'],desc:'定义问题、取舍需求、推动落地'},
+ '设计':{icon:'✎',color:'#ec4899',skills:['创意策划','专业技能','协作共情','学习迭代'],desc:'用视觉与交互解决体验问题'},
+ '金融/财务':{icon:'¥',color:'#d97706',skills:['专业技能','数据分析','规则意识','抗压适应'],desc:'管好钱与风险，守住合规底线'},
+ '教育':{icon:'◉',color:'#0d9488',skills:['沟通表达','协作共情','学习迭代','项目推进'],desc:'把知识变成别人能学会的东西'},
+ '法律/公共':{icon:'§',color:'#7c3aed',skills:['规则意识','沟通表达','专业技能','协作共情'],desc:'在规则与程序里维护公平与秩序'},
+ '医疗/健康':{icon:'✚',color:'#e11d48',skills:['专业技能','抗压适应','协作共情','学习迭代'],desc:'以专业与责任守护健康'},
+ '制造/工程':{icon:'⚙',color:'#0284c7',skills:['专业技能','项目推进','抗压适应','数据分析'],desc:'把设计变成可靠稳定的实物'},
+ '管理/职能':{icon:'▦',color:'#4f46e5',skills:['项目推进','沟通表达','协作共情','数据分析'],desc:'让组织与个人高效协同'},
+ '研究':{icon:'⌕',color:'#8b5cf6',skills:['专业技能','学习迭代','数据分析','项目推进'],desc:'在未知里找到可被验证的答案'}
+};
+function familyOf(job){
+  const s=String(job);
+  if(/算法|AI|人工智能/.test(s))return '算法/AI';
+  if(/数据|统计/.test(s))return '数据分析';
+  if(/开发|技术|软件|网络|物联网|安全|半导体|电子|通信|测试/.test(s))return '技术/开发';
+  if(/运营|电商|贸易|物流|供应链|文旅|酒店|会展/.test(s))return '运营';
+  if(/市场|广告|传媒|内容|出版|翻译/.test(s))return '市场/创意';
+  if(/设计|艺术|动画|景观|建筑|表演|影视/.test(s))return '设计';
+  if(/金融|财务|会计|审计|评估|税务/.test(s))return '金融/财务';
+  if(/教育|教师|心理/.test(s))return '教育';
+  if(/法律|公安|公共|行政|文博/.test(s))return '法律/公共';
+  if(/医疗|护理|医药|兽医|康复|健康|检验|法医/.test(s))return '医疗/健康';
+  if(/机械|制造|工程|土木|电力|电气|汽车|材料|化工|农业|环境|测绘|水利|船舶|航空|核能|矿业|食品/.test(s))return '制造/工程';
+  if(/研究|教育$|文博|气象|海洋|地质/.test(s))return '研究';
+  return '管理/职能';
+}
+
+/* 省份与高考模式 */
+const PROVINCES=[
+ ['北京','3+3'],['天津','3+3'],['上海','3+3'],['浙江','3+3'],['山东','3+3'],['海南','3+3'],
+ ['河北','3+1+2'],['辽宁','3+1+2'],['江苏','3+1+2'],['福建','3+1+2'],['湖北','3+1+2'],['湖南','3+1+2'],['广东','3+1+2'],['重庆','3+1+2'],['贵州','3+1+2'],['广西','3+1+2'],['甘肃','3+1+2'],['安徽','3+1+2'],['江西','3+1+2'],['四川','3+1+2'],['云南','3+1+2'],['陕西','3+1+2'],['青海','3+1+2'],['宁夏','3+1+2'],['山西','3+1+2'],['内蒙古','3+1+2'],['河南','3+1+2'],['黑龙江','3+1+2'],['吉林','3+1+2'],['西藏','3+1+2'],['新疆','3+1+2']
+];
+const SUBJECTS_31=['物理','化学','生物','政治','历史','地理','技术']; /* 3+3（浙江7选3，含技术） */
+const SUBJECTS_71=['物理','历史','化学','生物','政治','地理'];        /* 3+1+2（首选物理/历史 + 4选2） */
+
+/* ===== 高校库 =====
+ ratio: 该校普通批最低录取位次大致处于本省同科类考生的前百分之多少（越小越难考）
+ 真实数据请以省考试院与学校招生网为准，此处为按公开资料整理的参考区间。
+*/
+/* ===== 高校库（代表性院校，覆盖本科各层次 + 职业本科 + 高职专科） =====
+ ratio: 该校普通批最低录取位次大致处于本省同科类考生的前百分之多少（越小越难考）
+ 真实数据请以省考试院与学校招生网为准，此处为按公开资料整理的参考区间。
+ 全国共 3167 所高校（本科1365 / 高职专科1554 / 成人248），本库为代表性样本，不含全部院校。
+*/
+const UNIVERSITIES=[
+ {name:'清华大学',tier:'985',city:'北京',ratio:0.0008,strong:'计算机、电子信息、建筑、经管',type:'综合'},
+ {name:'北京大学',tier:'985',city:'北京',ratio:0.001,strong:'基础科学、人文、法学、医学',type:'综合'},
+ {name:'上海交通大学',tier:'985',city:'上海',ratio:0.0022,strong:'船舶、机械、医学、金融',type:'综合'},
+ {name:'复旦大学',tier:'985',city:'上海',ratio:0.0025,strong:'新闻、医学、经济、管理',type:'综合'},
+ {name:'浙江大学',tier:'985',city:'杭州',ratio:0.003,strong:'计算机、农学、医学、工程',type:'综合'},
+ {name:'中国科学技术大学',tier:'985',city:'合肥',ratio:0.0035,strong:'物理、数学、信息、化学',type:'理工'},
+ {name:'南京大学',tier:'985',city:'南京',ratio:0.004,strong:'天文、地质、计算机、文科',type:'综合'},
+ {name:'中国人民大学',tier:'985',city:'北京',ratio:0.0045,strong:'法学、经济、新闻、公共管理',type:'综合'},
+ {name:'北京航空航天大学',tier:'985',city:'北京',ratio:0.006,strong:'航空航天、计算机、自动化',type:'理工'},
+ {name:'同济大学',tier:'985',city:'上海',ratio:0.008,strong:'建筑、土木、交通、设计',type:'理工'},
+ {name:'哈尔滨工业大学',tier:'985',city:'哈尔滨',ratio:0.009,strong:'航天、机械、计算机',type:'理工'},
+ {name:'西安交通大学',tier:'985',city:'西安',ratio:0.01,strong:'电气、机械、能源、管理',type:'综合'},
+ {name:'武汉大学',tier:'985',city:'武汉',ratio:0.011,strong:'法学、测绘、医学、人文',type:'综合'},
+ {name:'华中科技大学',tier:'985',city:'武汉',ratio:0.012,strong:'机械、光电、医学、计算机',type:'理工'},
+ {name:'北京理工大学',tier:'985',city:'北京',ratio:0.013,strong:'兵器、信息、材料',type:'理工'},
+ {name:'东南大学',tier:'985',city:'南京',ratio:0.014,strong:'建筑、电子、交通、生物医学',type:'理工'},
+ {name:'电子科技大学',tier:'985',city:'成都',ratio:0.015,strong:'电子信息、通信、计算机',type:'理工'},
+ {name:'南开大学',tier:'985',city:'天津',ratio:0.016,strong:'化学、经济、历史、管理',type:'综合'},
+ {name:'天津大学',tier:'985',city:'天津',ratio:0.017,strong:'化工、建筑、机械、土木',type:'理工'},
+ {name:'中山大学',tier:'985',city:'广州',ratio:0.018,strong:'医学、管理、人文、生物',type:'综合'},
+ {name:'厦门大学',tier:'985',city:'厦门',ratio:0.019,strong:'经济、会计、海洋、化学',type:'综合'},
+ {name:'四川大学',tier:'985',city:'成都',ratio:0.021,strong:'医学、材料、人文、口腔',type:'综合'},
+ {name:'山东大学',tier:'985',city:'济南',ratio:0.023,strong:'数学、医学、法学、文史',type:'综合'},
+ {name:'中南大学',tier:'985',city:'长沙',ratio:0.025,strong:'材料、冶金、医学、交通',type:'理工'},
+ {name:'吉林大学',tier:'985',city:'长春',ratio:0.028,strong:'车辆、地质、法学、医学',type:'综合'},
+ {name:'大连理工大学',tier:'985',city:'大连',ratio:0.03,strong:'机械、化工、土木、力学',type:'理工'},
+ {name:'华南理工大学',tier:'985',city:'广州',ratio:0.032,strong:'建筑、轻工、食品、信息',type:'理工'},
+ {name:'西北工业大学',tier:'985',city:'西安',ratio:0.034,strong:'航空、航天、航海、材料',type:'理工'},
+ {name:'重庆大学',tier:'985',city:'重庆',ratio:0.037,strong:'机械、电气、建筑、土木',type:'综合'},
+ {name:'湖南大学',tier:'985',city:'长沙',ratio:0.04,strong:'机械、土木、经济、法学',type:'综合'},
+ {name:'中国农业大学',tier:'985',city:'北京',ratio:0.042,strong:'农学、生物、食品、兽医',type:'农林'},
+ {name:'北京师范大学',tier:'985',city:'北京',ratio:0.045,strong:'教育、心理、地理、中文',type:'师范'},
+ {name:'华东师范大学',tier:'985',city:'上海',ratio:0.048,strong:'教育、心理、地理、中文',type:'师范'},
+ {name:'中国海洋大学',tier:'985',city:'青岛',ratio:0.055,strong:'海洋、水产、食品、法学',type:'综合'},
+ {name:'中央民族大学',tier:'985',city:'北京',ratio:0.058,strong:'民族学、社会学、艺术',type:'民族'},
+ {name:'西北农林科技大学',tier:'985',city:'杨凌',ratio:0.065,strong:'农学、林学、水土保持、葡萄种植',type:'农林'},
+ {name:'国防科技大学',tier:'985',city:'长沙',ratio:0.05,strong:'军事、计算机、信息（需政审体检）',type:'军事'},
+ {name:'北京邮电大学',tier:'211',city:'北京',ratio:0.03,strong:'通信、计算机、电子信息',type:'理工'},
+ {name:'西安电子科技大学',tier:'211',city:'西安',ratio:0.038,strong:'电子信息、通信、雷达',type:'理工'},
+ {name:'上海财经大学',tier:'211',city:'上海',ratio:0.02,strong:'金融、会计、经济',type:'财经'},
+ {name:'中央财经大学',tier:'211',city:'北京',ratio:0.022,strong:'金融、会计、财政',type:'财经'},
+ {name:'对外经济贸易大学',tier:'211',city:'北京',ratio:0.025,strong:'国际贸易、外语、金融',type:'财经'},
+ {name:'中国政法大学',tier:'211',city:'北京',ratio:0.026,strong:'法学、政治学',type:'政法'},
+ {name:'北京交通大学',tier:'211',city:'北京',ratio:0.045,strong:'交通、信息、管理',type:'理工'},
+ {name:'北京科技大学',tier:'211',city:'北京',ratio:0.05,strong:'材料、冶金、机械',type:'理工'},
+ {name:'南京航空航天大学',tier:'211',city:'南京',ratio:0.048,strong:'航空航天、机械、自动化',type:'理工'},
+ {name:'南京理工大学',tier:'211',city:'南京',ratio:0.052,strong:'兵器、化工、机械',type:'理工'},
+ {name:'哈尔滨工程大学',tier:'211',city:'哈尔滨',ratio:0.058,strong:'船舶、核能、水声',type:'理工'},
+ {name:'西南交通大学',tier:'211',city:'成都',ratio:0.062,strong:'交通、土木、机械',type:'理工'},
+ {name:'华东理工大学',tier:'211',city:'上海',ratio:0.055,strong:'化工、材料、药学',type:'理工'},
+ {name:'苏州大学',tier:'211',city:'苏州',ratio:0.065,strong:'材料、医学、纺织、法学',type:'综合'},
+ {name:'郑州大学',tier:'211',city:'郑州',ratio:0.07,strong:'医学、材料、法学、化工',type:'综合'},
+ {name:'南昌大学',tier:'211',city:'南昌',ratio:0.075,strong:'食品、医学、材料',type:'综合'},
+ {name:'福州大学',tier:'211',city:'福州',ratio:0.078,strong:'化学、土木、电气',type:'理工'},
+ {name:'合肥工业大学',tier:'211',city:'合肥',ratio:0.072,strong:'机械、车辆、土木、管理',type:'理工'},
+ {name:'中国矿业大学',tier:'211',city:'徐州',ratio:0.076,strong:'矿业、安全、测绘、机械',type:'理工'},
+ {name:'江南大学',tier:'211',city:'无锡',ratio:0.068,strong:'食品、设计、纺织、生物',type:'综合'},
+ {name:'河海大学',tier:'211',city:'南京',ratio:0.066,strong:'水利、土木、环境、交通',type:'理工'},
+ {name:'南京农业大学',tier:'211',city:'南京',ratio:0.08,strong:'农学、植物保护、土地、食品',type:'农林'},
+ {name:'华中师范大学',tier:'211',city:'武汉',ratio:0.07,strong:'教育、心理、政治、中文',type:'师范'},
+ {name:'西南大学',tier:'211',city:'重庆',ratio:0.078,strong:'教育、农学、心理、蚕学',type:'综合'},
+ {name:'陕西师范大学',tier:'211',city:'西安',ratio:0.082,strong:'教育、中文、历史、心理',type:'师范'},
+ {name:'暨南大学',tier:'211',city:'广州',ratio:0.068,strong:'新闻、经济、医学、华侨教育',type:'综合'},
+ {name:'华南师范大学',tier:'211',city:'广州',ratio:0.075,strong:'教育、心理、体育、光学',type:'师范'},
+ {name:'湖南师范大学',tier:'211',city:'长沙',ratio:0.08,strong:'教育、中文、外语、医学',type:'师范'},
+ {name:'东北师范大学',tier:'211',city:'长春',ratio:0.082,strong:'教育、心理、地理、生物',type:'师范'},
+ {name:'云南大学',tier:'211',city:'昆明',ratio:0.086,strong:'民族、生态、历史、生物',type:'综合'},
+ {name:'广西大学',tier:'211',city:'南宁',ratio:0.088,strong:'土木、机械、农学、经济',type:'综合'},
+ {name:'贵州大学',tier:'211',city:'贵阳',ratio:0.092,strong:'机械、材料、农学、计算机',type:'综合'},
+ {name:'海南大学',tier:'211',city:'海口',ratio:0.09,strong:'热带农业、海洋、法学、旅游',type:'综合'},
+ {name:'石河子大学',tier:'211',city:'石河子',ratio:0.105,strong:'农学、医学、水利、化工',type:'综合'},
+ {name:'宁夏大学',tier:'211',city:'银川',ratio:0.1,strong:'农学、草业、化学、民族',type:'综合'},
+ {name:'青海大学',tier:'211',city:'西宁',ratio:0.105,strong:'医学、农牧、水利、地质',type:'综合'},
+ {name:'西藏大学',tier:'211',city:'拉萨',ratio:0.115,strong:'藏学、师范、医学、艺术',type:'综合'},
+ {name:'延边大学',tier:'211',city:'延吉',ratio:0.095,strong:'朝鲜语、医学、师范、民族',type:'综合'},
+ {name:'深圳大学',tier:'双一流',city:'深圳',ratio:0.055,strong:'计算机、建筑、金融、传媒',type:'综合'},
+ {name:'南方科技大学',tier:'双一流',city:'深圳',ratio:0.02,strong:'理科、信息、材料（按综合评价招生）',type:'理工'},
+ {name:'上海大学',tier:'211',city:'上海',ratio:0.068,strong:'材料、机械、影视、美术',type:'综合'},
+ {name:'宁波大学',tier:'双一流',city:'宁波',ratio:0.088,strong:'水产、力学、医学、师范',type:'综合'},
+ {name:'广州大学',tier:'省重点',city:'广州',ratio:0.1,strong:'土木、建筑、师范、经济',type:'综合'},
+ {name:'广东工业大学',tier:'省重点',city:'广州',ratio:0.11,strong:'机械、自动化、设计、计算机',type:'理工'},
+ {name:'浙江工业大学',tier:'省重点',city:'杭州',ratio:0.105,strong:'化工、机械、计算机、药学',type:'理工'},
+ {name:'江苏大学',tier:'省重点',city:'镇江',ratio:0.115,strong:'机械、农业工程、医学、材料',type:'综合'},
+ {name:'河南大学',tier:'双一流',city:'开封',ratio:0.12,strong:'生物、文学、地理、教育',type:'综合'},
+ {name:'燕山大学',tier:'省重点',city:'秦皇岛',ratio:0.125,strong:'机械、材料、电气',type:'理工'},
+ {name:'杭州电子科技大学',tier:'省重点',city:'杭州',ratio:0.095,strong:'电子信息、计算机、会计',type:'理工'},
+ {name:'重庆邮电大学',tier:'省重点',city:'重庆',ratio:0.115,strong:'通信、计算机、自动化',type:'理工'},
+ {name:'南京信息工程大学',tier:'双一流',city:'南京',ratio:0.1,strong:'大气科学、信息、遥感',type:'理工'},
+ {name:'成都信息工程大学',tier:'省重点',city:'成都',ratio:0.135,strong:'大气、电子信息、统计',type:'理工'},
+ {name:'郑州轻工业大学',tier:'省重点',city:'郑州',ratio:0.165,strong:'食品、电气、设计、计算机',type:'理工'},
+ {name:'河南工业大学',tier:'省重点',city:'郑州',ratio:0.17,strong:'食品、机械、土木、信息',type:'理工'},
+ {name:'河南科技大学',tier:'省重点',city:'洛阳',ratio:0.175,strong:'机械、车辆、材料、医学',type:'理工'},
+ {name:'河南理工大学',tier:'省重点',city:'焦作',ratio:0.18,strong:'矿业、安全、测绘、机械',type:'理工'},
+ {name:'山东科技大学',tier:'省重点',city:'青岛',ratio:0.14,strong:'矿业、测绘、机械、计算机',type:'理工'},
+ {name:'青岛大学',tier:'省重点',city:'青岛',ratio:0.13,strong:'医学、纺织、经济、外语',type:'综合'},
+ {name:'济南大学',tier:'省重点',city:'济南',ratio:0.15,strong:'材料、化学、医学、教育',type:'综合'},
+ {name:'浙江理工大学',tier:'省重点',city:'杭州',ratio:0.125,strong:'纺织、服装、机械、设计',type:'理工'},
+ {name:'宁波诺丁汉大学',tier:'中外合作',city:'宁波',ratio:0.09,strong:'商科、工程、人文（中外合作办学）',type:'综合'},
+ {name:'北京师范大学-香港浸会大学联合国际学院',tier:'中外合作',city:'珠海',ratio:0.11,strong:'商科、传媒、理工（中外合作办学）',type:'综合'},
+ {name:'温州肯恩大学',tier:'中外合作',city:'温州',ratio:0.135,strong:'商科、计算机、设计（中外合作办学）',type:'综合'},
+ {name:'深圳职业技术大学',tier:'职业本科',city:'深圳',ratio:0.22,strong:'电子信息、智能制造、设计（职业本科）',type:'理工'},
+ {name:'南京工业职业技术大学',tier:'职业本科',city:'南京',ratio:0.23,strong:'机械、电气、自动化（职业本科）',type:'理工'},
+ {name:'金华职业技术大学',tier:'职业本科',city:'金华',ratio:0.245,strong:'机械制造、电子信息、护理（职业本科）',type:'理工'},
+ {name:'重庆电子科技职业大学',tier:'职业本科',city:'重庆',ratio:0.25,strong:'电子信息、通信、计算机（职业本科）',type:'理工'},
+ {name:'黄河水利职业技术大学',tier:'职业本科',city:'开封',ratio:0.28,strong:'水利、测绘、土木（职业本科）',type:'理工'},
+ {name:'天津中德应用技术大学',tier:'职业本科',city:'天津',ratio:0.24,strong:'机械、自动化、航空（职业本科）',type:'理工'},
+ {name:'深圳信息职业技术学院',tier:'高职专科',city:'深圳',ratio:0.26,strong:'计算机、软件、电子信息（国家双高校）',type:'理工'},
+ {name:'重庆城市管理职业学院',tier:'高职专科',city:'重庆',ratio:0.3,strong:'社会工作、护理、现代服务（国家双高校）',type:'综合'},
+ {name:'天津职业大学',tier:'高职专科',city:'天津',ratio:0.29,strong:'机械、眼视光、酒店管理（国家双高校）',type:'理工'},
+ {name:'南京信息职业技术学院',tier:'高职专科',city:'南京',ratio:0.28,strong:'电子信息、通信、计算机（国家双高校）',type:'理工'},
+ {name:'浙江金融职业学院',tier:'高职专科',city:'杭州',ratio:0.31,strong:'金融、会计、国际贸易（国家双高校）',type:'财经'},
+ {name:'广东轻工职业技术大学',tier:'高职专科',city:'广州',ratio:0.295,strong:'轻工、食品、设计（国家双高校）',type:'理工'},
+ {name:'河南职业技术学院',tier:'高职专科',city:'郑州',ratio:0.34,strong:'机械、汽车、电子（国家双高校）',type:'理工'},
+ {name:'河南工业职业技术学院',tier:'高职专科',city:'南阳',ratio:0.36,strong:'机械、建筑、自动化',type:'理工'},
+ {name:'商丘职业技术学院',tier:'高职专科',city:'商丘',ratio:0.38,strong:'农学、经贸、食品',type:'综合'},
+ {name:'郑州铁路职业技术学院',tier:'高职专科',city:'郑州',ratio:0.32,strong:'铁道交通、机车、护理',type:'理工'},
+ {name:'黄河交通学院',tier:'民办本科',city:'焦作',ratio:0.42,strong:'交通、汽车、土木（民办）',type:'理工'},
+ {name:'郑州科技学院',tier:'民办本科',city:'郑州',ratio:0.4,strong:'机械、电子、计算机（民办）',type:'理工'},
+ {name:'武汉工商学院',tier:'民办本科',city:'武汉',ratio:0.395,strong:'商科、物流、计算机（民办）',type:'综合'},
+ {name:'三亚学院',tier:'民办本科',city:'三亚',ratio:0.43,strong:'管理、旅游、传媒（民办）',type:'综合'},
+ {name:'武汉理工大学',tier:'211',city:'武汉',ratio:0.0121,strong:'材料、交通、汽车、机械',type:'理工'},
+ {name:'中国地质大学(北京)',tier:'211',city:'北京',ratio:0.0234,strong:'地质、资源、珠宝、测绘',type:'理工'},
+ {name:'西北大学',tier:'211',city:'西安',ratio:0.0242,strong:'考古、地质、经济、中文',type:'综合'},
+ {name:'太原理工大学',tier:'211',city:'太原',ratio:0.0257,strong:'化工、矿业、机械、材料',type:'理工'},
+ {name:'中国地质大学(武汉)',tier:'211',city:'武汉',ratio:0.0264,strong:'地质、资源、测绘、环境',type:'理工'},
+ {name:'南京师范大学',tier:'211',city:'南京',ratio:0.0264,strong:'教育、心理、地理、汉语言',type:'师范'},
+ {name:'中国石油大学(华东)',tier:'211',city:'青岛',ratio:0.028,strong:'石油、化工、地质、机械',type:'理工'},
+ {name:'东北大学',tier:'985',city:'沈阳',ratio:0.0288,strong:'冶金、自动化、计算机、材料',type:'理工'},
+ {name:'北京林业大学',tier:'211',city:'北京',ratio:0.0296,strong:'林学、园林、风景园林、生物',type:'农林'},
+ {name:'华北电力大学',tier:'211',city:'保定',ratio:0.0304,strong:'电气、能源动力、自动化',type:'理工'},
+ {name:'安徽大学',tier:'211',city:'合肥',ratio:0.0304,strong:'计算机、电子、汉语言、法学',type:'综合'},
+ {name:'兰州大学',tier:'985',city:'兰州',ratio:0.0312,strong:'化学、大气、草业、物理',type:'综合'},
+ {name:'北京体育大学',tier:'211',city:'北京',ratio:0.0312,strong:'体育教育、运动训练、运动人体',type:'体育'},
+ {name:'大连海事大学',tier:'211',city:'大连',ratio:0.0321,strong:'航海、轮机、交通、法学',type:'理工'},
+ {name:'长安大学',tier:'211',city:'西安',ratio:0.0329,strong:'公路、交通、土木、地质',type:'理工'},
+ {name:'河北工业大学',tier:'211',city:'天津',ratio:0.0356,strong:'电气、材料、化工、机械',type:'理工'},
+ {name:'华中农业大学',tier:'211',city:'武汉',ratio:0.0365,strong:'农学、兽医、食品、生物',type:'农林'},
+ {name:'辽宁大学',tier:'211',city:'沈阳',ratio:0.0382,strong:'经济、法学、汉语言、新闻',type:'综合'},
+ {name:'中国矿业大学(北京)',tier:'211',city:'北京',ratio:0.0392,strong:'矿业、安全、测绘、机械',type:'理工'},
+ {name:'内蒙古大学',tier:'211',city:'呼和浩特',ratio:0.0401,strong:'蒙古学、生物、化学、物理',type:'综合'},
+ {name:'天津医科大学',tier:'211',city:'天津',ratio:0.0421,strong:'临床、口腔、护理、药学',type:'医药'},
+ {name:'北京中医药大学',tier:'211',city:'北京',ratio:0.0494,strong:'中医学、中药学、针灸推拿',type:'医药'},
+ {name:'四川农业大学',tier:'211',city:'雅安',ratio:0.0494,strong:'农学、动物医学、林学、食品',type:'农林'},
+ {name:'东北林业大学',tier:'211',city:'哈尔滨',ratio:0.057,strong:'林学、木材、野生动物、园林',type:'农林'},
+ {name:'新疆大学',tier:'211',city:'乌鲁木齐',ratio:0.057,strong:'数学、化工、计算机、机械',type:'综合'},
+ {name:'河南财经政法大学',tier:'省重点',city:'郑州',ratio:0.074,strong:'会计、金融、法学、经济',type:'财经'},
+ {name:'河南警察学院',tier:'省重点',city:'郑州',ratio:0.0939,strong:'侦查、治安、法学（需政审体测）',type:'政法'},
+ {name:'东北农业大学',tier:'211',city:'哈尔滨',ratio:0.104,strong:'农学、食品、动物医学、农机',type:'农林'},
+ {name:'河南师范大学',tier:'省重点',city:'新乡',ratio:0.1215,strong:'物理、化学、生物、汉语言',type:'师范'},
+ {name:'河南科技学院',tier:'省重点',city:'新乡',ratio:0.1276,strong:'农学、食品、机械、教育',type:'综合'},
+ {name:'河南中医药大学',tier:'省重点',city:'郑州',ratio:0.1306,strong:'中医学、中药学、中西医临床',type:'医药'},
+ {name:'洛阳理工学院',tier:'省重点',city:'洛阳',ratio:0.1398,strong:'材料、机械、电气、土木',type:'理工'},
+ {name:'信阳师范大学',tier:'省重点',city:'信阳',ratio:0.143,strong:'汉语言、数学、英语、教育',type:'师范'},
+ {name:'河南工程学院',tier:'省重点',city:'郑州',ratio:0.1476,strong:'纺织、服装、机械、电气',type:'理工'},
+ {name:'洛阳师范学院',tier:'省重点',city:'洛阳',ratio:0.1523,strong:'汉语言、教育、历史、化学',type:'师范'},
+ {name:'河南工学院',tier:'省重点',city:'新乡',ratio:0.1523,strong:'机械、电气、材料、电缆',type:'理工'},
+ {name:'南阳理工学院',tier:'省重点',city:'南阳',ratio:0.1539,strong:'计算机、机械、土木、中医',type:'理工'},
+ {name:'中原工学院',tier:'省重点',city:'郑州',ratio:0.1602,strong:'纺织、服装、机械、电子',type:'理工'},
+ {name:'许昌学院',tier:'省重点',city:'许昌',ratio:0.165,strong:'电气、机械、化学、教育',type:'理工'},
+ {name:'郑州航空工业管理学院',tier:'省重点',city:'郑州',ratio:0.1715,strong:'会计、审计、航空、机械',type:'综合'},
+ {name:'南阳师范学院',tier:'省重点',city:'南阳',ratio:0.1795,strong:'教育、汉语言、化学、生物',type:'师范'},
+ {name:'郑州工程技术学院',tier:'省重点',city:'郑州',ratio:0.1795,strong:'电子、计算机、机械、食品',type:'理工'},
+ {name:'河南牧业经济学院',tier:'省重点',city:'郑州',ratio:0.1844,strong:'动物医学、食品、畜牧、兽医',type:'财经'},
+ {name:'安阳工学院',tier:'省重点',city:'安阳',ratio:0.1844,strong:'机械、土木、计算机、化工',type:'理工'},
+ {name:'河南财政金融学院',tier:'省重点',city:'郑州',ratio:0.1861,strong:'会计、金融、财政、税收',type:'财经'},
+ {name:'河南医药大学',tier:'省重点',city:'新乡',ratio:0.1893,strong:'临床、护理、药学、医学检验',type:'医药'},
+ {name:'安阳师范学院',tier:'省重点',city:'安阳',ratio:0.1909,strong:'教育、汉语言、历史、计算机',type:'师范'},
+ {name:'周口师范学院',tier:'省重点',city:'周口',ratio:0.1909,strong:'教育、汉语言、数学、生物',type:'师范'},
+ {name:'华北水利水电大学',tier:'省重点',city:'郑州',ratio:0.1909,strong:'水利、水电、土木、地质',type:'理工'},
+ {name:'平顶山学院',tier:'省重点',city:'平顶山',ratio:0.1942,strong:'教育、计算机、电气、化工',type:'综合'},
+ {name:'新乡学院',tier:'省重点',city:'新乡',ratio:0.1942,strong:'教育、机械、计算机、土木',type:'综合'},
+ {name:'河南体育学院',tier:'省重点',city:'郑州',ratio:0.1942,strong:'体育教育、运动训练、社会体育',type:'体育'},
+ {name:'河南农业大学',tier:'省重点',city:'郑州',ratio:0.1958,strong:'农学、动物医学、林学、食品',type:'农林'},
+ {name:'商丘师范学院',tier:'省重点',city:'商丘',ratio:0.1958,strong:'教育、汉语言、数学、生物',type:'师范'},
+ {name:'信阳农林学院',tier:'省重点',city:'信阳',ratio:0.2006,strong:'茶学、农学、林学、食品',type:'农林'},
+ {name:'黄淮学院',tier:'省重点',city:'驻马店',ratio:0.2006,strong:'计算机、电子、土木、教育',type:'综合'},
+ {name:'河南城建学院',tier:'省重点',city:'平顶山',ratio:0.2039,strong:'土木、给排水、建筑、测绘',type:'理工'},
+ {name:'郑州师范学院',tier:'省重点',city:'郑州',ratio:0.2137,strong:'教育、汉语言、数学、特殊教育',type:'师范'},
+ {name:'扬州大学',tier:'省重点',city:'扬州',ratio:0.0653,strong:'兽医学、农学、化学、水利水电',type:'综合'}
+];;;
+/* 省份考生规模系数：用于把"前百分之多少"换算成该省大致位次 */
+/* ===== 真实录取位次库（2025 年，河南）=====
+   志愿推荐只用这里的真实数据；未收录的省份/科类/院校一律跳过，绝不估算。
+   rank：该校普通批最低录取位次（首选物理/历史）；部分为省考试院官方预估区间取上限。
+   数据来源：河南省教育考试院、各校招生网、阳光高考官方口径（2025 年公开录取结果）。
+   结构已预留分省扩展：'河南' 可换其他省名，'物理'/'历史' 可加其他科类。 */
+const ADMISSION={
+ '清华大学':{河南:{物理:108,历史:12}},
+ '复旦大学':{河南:{物理:680,历史:130}},
+ '浙江大学':{河南:{物理:1000,历史:500}},
+ '中国人民大学':{河南:{物理:2000,历史:300}},
+ '华中科技大学':{河南:{物理:3800,历史:1500}},
+ '同济大学':{河南:{物理:4500,历史:540}},
+ '西北工业大学':{河南:{物理:4500,历史:2000}},
+ '武汉大学':{河南:{物理:6000,历史:600}},
+ '厦门大学':{河南:{物理:7500,历史:800}},
+ '华南理工大学':{河南:{物理:7511,历史:1923}},
+ '重庆大学':{河南:{物理:9000,历史:2000}},
+ '湖南大学':{河南:{物理:12353,历史:1240}},
+ '北京科技大学':{河南:{物理:13000,历史:2500}},
+ '深圳大学':{河南:{物理:13942,历史:3338}},
+ '武汉理工大学':{河南:{物理:14500,历史:3645}},
+ '上海大学':{河南:{物理:18242,历史:2375}},
+ '中南大学':{河南:{物理:20000,历史:1300}},
+ '苏州大学':{河南:{物理:24764,历史:2754}},
+ '中国地质大学(北京)':{河南:{物理:28088}},
+ '暨南大学':{河南:{物理:28088}},
+ '四川大学':{河南:{物理:28989}},
+ '西北大学':{河南:{物理:28989}},
+ '江南大学':{河南:{物理:29930,历史:2268}},
+ '东北师范大学':{河南:{物理:29930}},
+ '太原理工大学':{河南:{物理:30812}},
+ '中国地质大学(武汉)':{河南:{物理:31705}},
+ '南京师范大学':{河南:{物理:31705}},
+ '山东大学':{河南:{物理:31705}},
+ '华中师范大学':{河南:{物理:32607,历史:2754}},
+ '西北农林科技大学':{河南:{物理:32607}},
+ '中国石油大学(华东)':{河南:{物理:33569}},
+ '华南师范大学':{河南:{物理:33569}},
+ '东北大学':{河南:{物理:34569}},
+ '北京林业大学':{河南:{物理:35524}},
+ '华北电力大学':{河南:{物理:36486}},
+ '安徽大学':{河南:{物理:36486}},
+ '陕西师范大学':{河南:{物理:36486,历史:2901}},
+ '江苏大学':{河南:{物理:36486,历史:5929}},
+ '兰州大学':{河南:{物理:37473}},
+ '北京体育大学':{河南:{物理:37473}},
+ '广西大学':{河南:{物理:37473}},
+ '大连海事大学':{河南:{物理:38498}},
+ '中国矿业大学':{河南:{物理:39518,历史:4542}},
+ '长安大学':{河南:{物理:39518}},
+ '湖南师范大学':{河南:{物理:40609}},
+ '河北工业大学':{河南:{物理:42712}},
+ '华中农业大学':{河南:{物理:43771}},
+ '南昌大学':{河南:{物理:43771}},
+ '福州大学':{河南:{物理:43771}},
+ '南京农业大学':{河南:{物理:44843}},
+ '西南大学':{河南:{物理:45887}},
+ '辽宁大学':{河南:{物理:45887}},
+ '中国矿业大学(北京)':{河南:{物理:47010}},
+ '内蒙古大学':{河南:{物理:48131}},
+ '贵州大学':{河南:{物理:49305}},
+ '河南大学':{河南:{物理:50521,历史:7978}},
+ '天津医科大学':{河南:{物理:50521}},
+ '宁夏大学':{河南:{物理:50521}},
+ '青海大学':{河南:{物理:52849}},
+ '郑州大学':{河南:{物理:54059,历史:4542}},
+ '杭州电子科技大学':{河南:{物理:55298,历史:7705}},
+ '海南大学':{河南:{物理:56625}},
+ '合肥工业大学':{河南:{物理:59240}},
+ '北京中医药大学':{河南:{物理:59240}},
+ '四川农业大学':{河南:{物理:59240}},
+ '云南大学':{河南:{物理:64425}},
+ '东北林业大学':{河南:{物理:68439}},
+ '新疆大学':{河南:{物理:68439}},
+ '石河子大学':{河南:{物理:71205}},
+ '延边大学':{河南:{物理:74079}},
+ '扬州大学':{河南:{物理:78368,历史:7705}},
+ '河南财经政法大学':{河南:{物理:88775,历史:38488}},
+ '西藏大学':{河南:{物理:106110}},
+ '河南警察学院':{河南:{物理:112668,历史:20115}},
+ '郑州轻工业大学':{河南:{物理:124772,历史:22165}},
+ '东北农业大学':{河南:{物理:124772}},
+ '河南工业大学':{河南:{物理:126477,历史:18650}},
+ '河南师范大学':{河南:{物理:145853,历史:20115}},
+ '河南科技学院':{河南:{物理:153170}},
+ '河南理工大学':{河南:{物理:156750,历史:56017}},
+ '河南中医药大学':{河南:{物理:156750,历史:25933}},
+ '洛阳理工学院':{河南:{物理:167752,历史:35736}},
+ '信阳师范大学':{河南:{物理:171586}},
+ '河南科技大学':{河南:{物理:175267,历史:20619}},
+ '河南工程学院':{河南:{物理:177095,历史:32472}},
+ '洛阳师范学院':{河南:{物理:182751,历史:52074}},
+ '河南工学院':{河南:{物理:182751,历史:42821}},
+ '南阳理工学院':{河南:{物理:184632}},
+ '中原工学院':{河南:{物理:192194}},
+ '许昌学院':{河南:{物理:197957,历史:53588}},
+ '郑州航空工业管理学院':{河南:{物理:205818,历史:26513}},
+ '黄河水利职业技术大学':{河南:{物理:211621}},
+ '南阳师范学院':{河南:{物理:215411,历史:67131}},
+ '郑州工程技术学院':{河南:{物理:215411,历史:48853}},
+ '河南牧业经济学院':{河南:{物理:221305,历史:74511}},
+ '安阳工学院':{河南:{物理:221305,历史:56017}},
+ '河南财政金融学院':{河南:{物理:223265,历史:39207}},
+ '河南医药大学':{河南:{物理:227136,历史:27076}},
+ '安阳师范学院':{河南:{物理:229094,历史:54420}},
+ '周口师范学院':{河南:{物理:229094,历史:56846}},
+ '华北水利水电大学':{河南:{物理:229094,历史:24237}},
+ '平顶山学院':{河南:{物理:232985,历史:52074}},
+ '新乡学院':{河南:{物理:232985,历史:56017}},
+ '河南体育学院':{河南:{物理:232985,历史:47316}},
+ '河南农业大学':{河南:{物理:234918,历史:21636}},
+ '商丘师范学院':{河南:{物理:234918,历史:64473}},
+ '信阳农林学院':{河南:{物理:240777,历史:50447}},
+ '黄淮学院':{河南:{物理:240777,历史:60188}},
+ '河南城建学院':{河南:{物理:244712,历史:42821}},
+ '郑州师范学院':{河南:{物理:256447,历史:42086}}
+};;;
+/* 取某校在指定省·科类的真实录取位次；无数据返回 null */
+function admissionRank(u,province,track){
+ const a=(ADMISSION[u.name]||{})[province];
+ if(!a)return null;
+ const t=(track==='物理'||track==='历史')?track:null; /* 3+3 综合类暂无独立数据 */
+ return t&&a[t]!=null?a[t]:null;
+}
+/* 某省·科类下有真实位次数据的院校数（用于 UI 提示） */
+function admissionCount(province,track){
+ return UNIVERSITIES.filter(u=>admissionRank(u,province,track)!=null).length;
+}
+/* 就业参考分：用客观办学层次打分，替代编造的"就业率百分比" */
+function tierScore(tier){
+ const map={'985':95,'211':90,'双一流':88,'省重点':82,'中外合作':80,'职业本科':70,'高职专科':65,'民办本科':62,'军事':90,'民族':85,'财经':86,'政法':86,'师范':84,'农林':82,'理工':85,'综合':85};
+ return map[tier]||80;
+}
+/* 学费参考值（元/年）：按办学性质取真实区间中值 */
+function tuitionRef(u){
+ const t=u.tier||'';
+ if(/中外合作/.test(t))return 50000;   /* 中外合作 4~10 万 */
+ if(/民办/.test(t))return 22000;        /* 民办本科 1.5~4 万 */
+ if(/职业本科/.test(t))return 10000;    /* 职业本科 0.8~1.5 万 */
+ if(/高职专科/.test(t))return 5500;     /* 公办高职 0.45~0.65 万 */
+ if(u.name==='国防科技大学')return 0;   /* 军校免学费 */
+ return 5500;                           /* 公办本科 0.4~0.8 万 */
+}
+const PROV_SIZE={
+ 河南:1200000,山东:1000000,河北:860000,四川:820000,广东:760000,湖南:700000,安徽:670000,江西:620000,
+ 江苏:610000,湖北:560000,浙江:560000,广西:500000,云南:480000,贵州:470000,福建:440000,陕西:410000,
+ 山西:400000,重庆:370000,辽宁:340000,黑龙江:320000,吉林:280000,甘肃:280000,内蒙古:250000,新疆:230000,
+ 北京:130000,上海:110000,天津:80000,海南:70000,宁夏:60000,青海:50000,西藏:40000
+};
+/* 各省 2025 本科线/特控线（参考，主用于分数换算的锚点） */
+const PROV_LINES={
+ 河南:{物理:{ben:427,te:535},历史:{ben:471,te:552}},
+ 湖南:{物理:{ben:405,te:480},历史:{ben:446,te:521}},
+ 广东:{物理:{ben:436,te:534},历史:{ben:464,te:557}},
+ 山东:{综合:{ben:441,te:521}},浙江:{综合:{ben:490,te:595}},
+ 河北:{物理:{ben:448,te:529},历史:{ben:449,te:539}},
+ 四川:{物理:{ben:463,te:543},历史:{ben:467,te:533}},
+ 江苏:{物理:{ben:463,te:549},历史:{ben:482,te:537}},
+ 湖北:{物理:{ben:426,te:516},历史:{ben:442,te:536}},
+ 安徽:{物理:{ben:461,te:535},历史:{ben:462,te:541}},
+ 北京:{综合:{ben:434,te:519}},上海:{综合:{ben:402,te:505}},天津:{综合:{ben:476,te:562}},
+ 重庆:{物理:{ben:425,te:515},历史:{ben:438,te:533}},
+ 陕西:{物理:{ben:404,te:496},历史:{ben:406,te:497}},
+ 江西:{物理:{ben:429,te:511},历史:{ben:428,te:510}},
+ 福建:{物理:{ben:441,te:534},历史:{ben:450,te:540}},
+ 广西:{物理:{ben:370,te:480},历史:{ben:400,te:510}},
+ 云南:{物理:{ben:420,te:500},历史:{ben:465,te:535}},
+ 贵州:{物理:{ben:380,te:481},历史:{ben:458,te:545}},
+ 山西:{物理:{ben:419,te:507},历史:{ben:443,te:534}},
+ 辽宁:{物理:{ben:429,te:515},历史:{ben:437,te:522}},
+ 黑龙江:{物理:{ben:360,te:475},历史:{ben:405,te:520}},
+ 吉林:{物理:{ben:345,te:480},历史:{ben:385,te:521}},
+ 甘肃:{物理:{ben:374,te:489},历史:{ben:412,te:524}},
+ 内蒙古:{物理:{ben:360,te:471},历史:{ben:418,te:523}},
+ 新疆:{物理:{ben:334,te:440},历史:{ben:365,te:475}},
+ 海南:{综合:{ben:480,te:568}},宁夏:{物理:{ben:371,te:474},历史:{ben:404,te:508}},
+ 青海:{物理:{ben:340,te:450},历史:{ben:382,te:485}},西藏:{物理:{ben:300,te:425},历史:{ben:330,te:450}}
+};
+/* 河南 2025 一分一段真实锚点（物理/历史），其余省份按考生规模缩放估算 */
+const RANK_TABLE={
+ 河南:{
+  物理:[[700,108],[690,416],[680,1146],[670,2579],[660,4874],[650,8281],[640,12870],[630,18923],[620,26385],[610,35524],[600,45887],[590,57947],[580,71205],[570,85847],[560,101279],[550,117829],[540,135096],[530,153170],[520,171586],[510,190228],[500,209695],[490,229094],[480,248687],[470,268081],[460,287531],[450,306451],[440,324967],[430,342982],[420,360436],[410,377411],[400,393449]],
+  历史:[[680,25],[670,88],[660,210],[650,450],[640,874],[630,1547],[620,2608],[610,4141],[600,6178],[590,8903],[580,12319],[570,16333],[560,21123],[550,26513],[540,32472],[530,39207],[520,46591],[510,54420],[500,62743],[490,71710],[480,81280],[470,91159],[460,101647],[450,112544],[440,123858],[430,135570],[420,147595],[410,160052],[400,172763]]
+  },
+ 湖南:{
+  物理:[[689,64],[620,8598],[600,15860],[540,52569],[500,90705],[460,140382],[405,211431]],
+  历史:[[657,63],[590,3479],[500,27038],[450,50905],[446,53081]]
+  }
+};
+/* 分数 → 位次：优先用真实分段表线性插值；否则按本科线/考生规模建估算模型 */
+function scoreToRank(score,province,subject){
+ const sc=clamp(+score||0,0,750);
+ const key=(subject==='历史'||subject==='物理')?subject:'综合';
+ const table=RANK_TABLE[province]&&RANK_TABLE[province][key];
+ if(table&&table.length>=2){
+  const asc=table.slice().sort((a,b)=>a[0]-b[0]);
+  if(sc>=asc[asc.length-1][0])return Math.round(asc[asc.length-1][1]*(asc[asc.length-1][0]/sc)*0.6);
+  if(sc<=asc[0][0])return Math.round(Math.max(1,asc[0][1]*Math.pow(asc[0][0]/Math.max(sc,1),4)));
+  for(let i=0;i<asc.length-1;i++){
+   const [s1,r1]=asc[i],[s2,r2]=asc[i+1];
+   if(sc>=s1&&sc<=s2){const t=(sc-s1)/(s2-s1);return Math.round(r1+(r2-r1)*t);}
+  }
+ }
+ /* 估算模型：以本科线为锚，按超出本科线的相对位置映射到位次 */
+ const line=((PROV_LINES[province]||{})[key]||{ben:430,te:530});
+ const size=PROV_SIZE[province]||600000;
+ const span=Math.max(60,690-line.ben);
+ const over=sc-line.ben;
+ if(over<=0)return Math.round(size*(1-clamp(over/200,-0.3,0)));
+ const p=clamp(over/span,0,1);
+ /* 幂函数：越接近满分位次下降越快 */
+ const rank=Math.max(1,Math.round(size*Math.pow(1-p,3.2)));
+ return rank;
+}
+function rankToScore(rank,province,subject){
+ /* 反查：给定位次估算分数（用于展示对照） */
+ const key=(subject==='历史'||subject==='物理')?subject:'综合';
+ const table=RANK_TABLE[province]&&RANK_TABLE[province][key];
+ if(table){const asc=table.slice().sort((a,b)=>a[1]-b[1]);
+  for(let i=0;i<asc.length-1;i++){const[s1,r1]=asc[i],[s2,r2]=asc[i+1];
+   if(rank>=r1&&rank<=r2){const t=(rank-r1)/(r2-r1);return Math.round(s1+(s2-s1)*t);}}}
+ return null;
+}
+function subjectTrack(){
+ if(S.examMode==='3+3')return '综合';
+ return S.subjects.includes('物理')?'物理':'历史';
+}
+/* 推荐引擎：按位次生成冲锋稳保方案，并给出理由 */
+/* 城市 → 省份映射（院校库只存城市，筛选按省份聚合） */
+const CITY_PROVINCE={"北京":"北京","上海":"上海","天津":"天津","重庆":"重庆","杭州":"浙江","宁波":"浙江","温州":"浙江","金华":"浙江","南京":"江苏","苏州":"江苏","无锡":"江苏","徐州":"江苏","镇江":"江苏","广州":"广东","深圳":"广东","珠海":"广东","武汉":"湖北","长沙":"湖南","成都":"四川","西安":"陕西","杨凌":"陕西","合肥":"安徽","郑州":"河南","开封":"河南","洛阳":"河南","焦作":"河南","南阳":"河南","商丘":"河南","南昌":"江西","福州":"福建","厦门":"福建","青岛":"山东","济南":"山东","秦皇岛":"河北","哈尔滨":"黑龙江","长春":"吉林","延吉":"吉林","大连":"辽宁","昆明":"云南","南宁":"广西","贵阳":"贵州","海口":"海南","三亚":"海南","石河子":"新疆","银川":"宁夏","西宁":"青海","拉萨":"西藏","沈阳":"辽宁","兰州":"甘肃","太原":"山西","保定":"河北","雅安":"四川","呼和浩特":"内蒙古","乌鲁木齐":"新疆","新乡":"河南","信阳":"河南","许昌":"河南","安阳":"河南","周口":"河南","驻马店":"河南","平顶山":"河南","扬州":"江苏"};;;
+function provOf(city){return CITY_PROVINCE[city]||city;}
+/* 院校筛选：按等次/省份/类型过滤高校库 */
+function filteredUniversities(){
+ return UNIVERSITIES.filter(u=>
+  (S.tierFilter==='全部'||u.tier===S.tierFilter)&&
+  (S.provinceFilter==='全部'||provOf(u.city)===S.provinceFilter)&&
+  (S.typeFilter==='全部'||u.type===S.typeFilter));
+}
+/* 推荐引擎：严格按位次筛选，只把"够得着"的学校纳入候选
+   判档标准（学校往年位次 sch / 你的位次 me，ratio = sch / me）：
+     ratio < 0.75 → 冲；0.75 ~ 1.3 → 稳；> 1.3 → 保
+   位次差距过滤：ratio < 0.5（学校靠前超 2 倍，几乎无望）或 > 2.0（靠后超 2 倍，浪费）剔除。
+   冲稳保个数不限：符合条件全部纳入。*/
+function recommendPlans(){
+ const me=Math.max(1,+S.rank||20000);
+ const track=subjectTrack();
+ const isPhysics=S.subjects.includes('物理');
+ const top=topTypes(1)[0],fam=top?metaOf(top.k).name:'';
+ const famKeys={'现实型':['机械','电气','自动化','能源','交通','材料','制造'],'研究型':['计算机','物理','数学','信息','医学','科研'],
+  '艺术型':['设计','建筑','传媒','美术','影视','艺术'],'社会型':['教育','心理','医学','法学','师范','社会工作'],
+  '企业型':['金融','经济','管理','贸易','市场','商科'],'常规型':['会计','法学','统计','信息','财政','审计']}[fam]||[];
+ const favNames=S.favMajors.map(id=>(MAJORS.find(m=>m.id===id)||{}).name).filter(Boolean);
+ const pool=filteredUniversities().map(u=>{
+  const sch=admissionRank(u,S.province,track);
+  if(sch==null)return null;              /* 该校在该省该科类无真实录取位次，跳过（绝不估算） */
+  const ratio=sch/me;
+  if(ratio<0.50)return null;              /* 学校位次比考生靠前 2 倍以上，几乎无望，剔除 */
+  if(ratio>2.0)return null;               /* 学校位次比考生靠后 2 倍以上，浪费志愿，剔除 */
+  const tier=ratio<0.75?'冲':ratio<=1.30?'稳':'保';
+  let fit=0;const reasons=[];
+  const hits=famKeys.filter(k=>u.strong.includes(k));
+  if(hits.length){fit+=hits.length*2;reasons.push(`优势学科「${hits.slice(0,2).join('、')}」契合你的${fam}兴趣`);}
+  if(favNames.some(n=>u.strong.includes(n.slice(0,2)))){fit+=2;reasons.push('该校有你收藏的专业方向');}
+  if(CITY_SCORE[u.city]>=85)fit+=1;
+  if(!isPhysics&&/理工|军事/.test(u.type)){fit-=2;reasons.push('偏理工，历史类报考须核对该校选科要求');}
+  return{u,sch,ratio,tier,fit,reasons};
+ }).filter(Boolean);
+ if(!pool.length)return[];
+ /* 冲稳保个数不限：位次差距在可接受范围内的院校全部纳入，按契合度与位次匹配度排序 */
+ const chosen=pool.slice().sort((a,b)=>b.fit-a.fit||Math.abs(a.ratio-1)-Math.abs(b.ratio-1));
+ return chosen.map(x=>{
+  const m=matchMajorFor(x.u,x.u.tier),gap=me-x.sch;
+  return{
+   id:'p'+Math.random().toString(36).slice(2,8),
+   name:x.tier+' · '+x.u.name,school:x.u.name,major:m.name,rank:String(x.sch),
+   city:x.u.city,rate:tierScore(x.u.tier),
+   cost:tuitionRef(x.u),
+   match:clamp(3+(x.fit>=5?2:x.fit>=2?1:0),1,5),
+   tier:x.tier,reason:buildReason(x,m,gap,me),auto:true
+  };
+ });
+}
+/* 专业匹配：按院校优势 + 兴趣岗位族，给出合理且层次匹配的专业 */
+function matchMajorFor(u,tier){
+ const strong=u.strong.split('、').map(s=>s.trim().replace(/（.*?）/g,''));
+ /* 优先：院校优势学科里能精确对应到专业库的（先精确名，再关键词包含） */
+ for(const k of strong){
+  if(k.length<2)continue;
+  const m=MAJORS.find(x=>x.name===k)||MAJORS.find(x=>x.name.includes(k));
+  if(m)return m;
+ }
+ /* 其次：按院校类型给一个常识性专业 */
+ const byType={
+  '理工':['机械设计制造及其自动化','计算机科学与技术','电气工程及其自动化','电子信息工程'],
+  '综合':['计算机科学与技术','经济学','临床医学','法学'],
+  '财经':['金融学','会计学','国际经济与贸易'],
+  '政法':['法学','政治学与行政学'],
+  '师范':['汉语言文学','数学与应用数学','学前教育'],
+  '农林':['农学','动物医学','食品科学与工程'],
+  '民族':['民族学','社会学','汉语言文学'],
+  '军事':['计算机科学与技术','信息安全'],
+  '中外合作':['国际经济与贸易','金融学','计算机科学与技术'],
+  '职业本科':['智能制造工程','电子信息工程','电子商务'],
+  '高职专科':['电子商务','计算机应用技术','机电一体化技术'],
+  '民办本科':['电子商务','计算机科学与技术','市场营销']
+ };
+ const arr=byType[u.type]||['工商管理','计算机科学与技术'];
+ const m=MAJORS.find(x=>x.name===arr[0]);
+ return m||MAJORS[0];
+}
+function buildReason(x,m,gap,me){
+ const bits=[];
+ const rel=x.ratio<1?`比你的位次靠前 ${Math.abs(gap).toLocaleString()} 名（录取难度更高）`:
+   x.ratio<=1.3?`与你位次接近（相差 ${Math.abs(gap).toLocaleString()} 名）`:
+   `比你位次靠后 ${Math.abs(gap).toLocaleString()} 名（录取更稳）`;
+ bits.push(`该校往年普通批最低位次约 ${x.sch.toLocaleString()}，你的位次约 ${me.toLocaleString()}，${rel}，判为「${x.tier}」档`);
+ bits.push(`${x.u.tier}·${x.u.type}，位于${x.u.city}，优势学科：${x.u.strong}`);
+ bits.push(`推荐专业「${m.name}」对口${m.job}：${m.desc}`);
+ x.reasons.forEach(r=>bits.push(r));
+ bits.push(x.tier==='冲'?'位次高于你，适合放前面冲刺，但要接受被调剂的可能':x.tier==='稳'?'位次与你匹配，作为志愿主体':'位次明显低于你，用于保底，确保不滑档');
+ return bits.join('；');
+}
+
+/* 岗位情境库（按岗位族） */
+const SCENARIOS=[
+ {id:'s1',fam:'运营',role:'电商运营',tag:'客户需求的临时变化',color:'#f59e0b',
+  text:'大促前一天晚上 9 点，客户突然要求把主推款从 A 换成 B，理由是竞品在做 B。但你已按 A 完成了页面、素材和投放计划，团队都在等你的指令。',
+  choices:[
+   {t:'立刻全部改推 B，赶在零点前上线',d:'响应快，但缺少验证，可能打乱全链路',score:2,tags:['抗压适应'],fb:'反应迅速值得肯定，但换品涉及页面、库存、投放、客服话术，需要评估代价。盲改容易造成新的失误。'},
+   {t:'先确认变更原因与库存，给出两套方案让客户选',d:'平衡客户需求与执行风险',score:5,tags:['数据分析','沟通表达'],fb:'优秀。先澄清真实诉求、核对库存与投放可行性，再给决策选项——这是真实职场里最受欢迎的处理方式。'},
+   {t:'告诉客户太晚了，无法更改',d:'守住计划，但可能损伤客户关系',score:1,tags:['规则意识'],fb:'直接拒绝守住了计划，但没解释约束也没提供替代方案。职场里"说明限制＋给出选项"才成熟。'},
+   {t:'按原计划执行，事后在复盘里说明',d:'稳定执行，但忽略客户诉求',score:3,tags:['项目推进'],fb:'执行稳定，但客户诉求被搁置。至少要有一条同步与确认通道，让对方知道你收到了变更。'}]},
+ {id:'s2',fam:'产品',role:'产品经理',tag:'上线前的突发问题',color:'#6366f1',
+  text:'版本上线前 2 小时，测试发现一个偶发的支付失败问题，复现率约 3%。业务方催着上线，因为晚一天会错过活动流量。',
+  choices:[
+   {t:'带问题上线，同时安排人盯着',d:'保住流量窗口，但存在资金与口碑风险',score:2,tags:['抗压适应'],fb:'线上支付问题风险很高，即使盯着也难以及时止损。涉及金钱和信任的底线，不建议赌。'},
+   {t:'延期上线，定位修复后发布，同步业务方',d:'承担延期代价，守住质量底线',score:5,tags:['项目推进','沟通表达'],fb:'正确处理。关键不是"延期"本身，而是第一时间同步业务方、给出新时间点和补救方案。'},
+   {t:'标为已知问题上线，让客服兜底',d:'转移风险给客服，问题仍在',score:1,tags:['风险意识'],fb:'把风险转嫁给客服会让问题扩大，也损害跨团队信任。这类问题应由产品和技术共同承担。'},
+   {t:'等明天再说，今天先不决策',d:'回避决策，错失处理窗口',score:1,tags:['决断力'],fb:'拖延会让问题更复杂，也会让团队失去方向。职场里"不做决定"通常是最差的决定。'}]},
+ {id:'s3',fam:'数据分析',role:'数据分析师',tag:'数据不达预期的复盘',color:'#0d9488',
+  text:'你负责的一场活动 ROI 只有 0.8，低于目标 1.5。老板在周会上问："为什么没达成，下次怎么改？"你手里有一份初步数据。',
+  choices:[
+   {t:'强调客观因素：流量贵、竞品大促',d:'解释外部原因，缺少自我复盘',score:2,tags:['归因能力'],fb:'外部因素真实存在，但如果只讲客观原因，会让人觉得你在甩锅。先讲自己的判断失误，再补充外部影响。'},
+   {t:'拆出各环节数据，定位漏斗断点并给出改进实验',d:'用数据定位问题，提出可验证方案',score:5,tags:['数据分析','学习迭代'],fb:'非常好。把 ROI 拆成流量成本、点击率、转化率、客单价，找到真正断点，再设计下次的可验证改进。'},
+   {t:'主动认错并保证下次一定做好',d:'态度诚恳但缺少方法',score:3,tags:['责任心'],fb:'态度是加分项，但"保证做好"不是方案。要用数据说明哪里出了问题、下次具体改什么。'},
+   {t:'说需要更多预算才能达成',d:'把问题归结为资源投入',score:1,tags:['资源意识'],fb:'资源可能是因素，但先要证明现有资源的效率问题出在哪。直接要预算很难获得支持。'}]},
+ {id:'s4',fam:'管理/职能',role:'项目协作',tag:'团队意见分歧',color:'#db2777',
+  text:'你和另一位同事对方案方向有根本分歧，对方资历更深，会议上态度强硬。团队其他人在观望，项目下周就要启动。',
+  choices:[
+   {t:'会议上据理力争，用数据说服所有人',d:'坚持观点，但可能造成对立',score:3,tags:['沟通表达'],fb:'有数据支撑是好事，但公开强势压过资深同事，容易把方案之争变成关系之争。'},
+   {t:'会后单独沟通，先理解对方顾虑，再找共同点做小范围验证',d:'降低对抗，用事实推进',score:5,tags:['协作共情','项目推进'],fb:'成熟做法。分歧背后往往是不同的风险偏好和信息。私下沟通＋小范围验证，把争论变成可被数据裁决的问题。'},
+   {t:'服从对方，避免冲突',d:'维持关系，但可能埋下执行隐患',score:2,tags:['协作共情'],fb:'短期避免冲突，但如果你真认为方向有问题，一味让步会让项目和你自己承担后果。'},
+   {t:'请老板直接拍板',d:'交给上级决策，回避协调责任',score:2,tags:['规则意识'],fb:'升级决策是选项之一，但没先做功课就把矛盾上交，会被视为缺乏协调能力。至少带着分析和建议去请示。'}]},
+ {id:'s5',fam:'研究',role:'策略咨询',tag:'陌生领域的任务',color:'#7c3aed',
+  text:'领导让你两天后给一个完全没接触过的行业客户做方案。你只有客户官网和一份行业新闻，没人能给你明确指导。',
+  choices:[
+   {t:'先搭框架，抓 3 个关键问题做快速研究，并主动和客户确认重点',d:'结构化拆解＋主动澄清',score:5,tags:['学习迭代','沟通表达'],fb:'最佳答案。陌生任务的核心不是"懂多少"，而是能不能快速结构化、抓重点、主动获取信息。'},
+   {t:'通宵搜集所有资料，做一个信息量很大的方案',d:'努力但可能缺少重点',score:3,tags:['专业技能'],fb:'努力值得肯定，但信息堆砌不等于方案。客户要的是判断和建议，不是资料汇编。'},
+   {t:'坦诚说自己不熟，请领导换人',d:'诚实但没有承担成长机会',score:1,tags:['抗压适应'],fb:'坦诚是好事，但这类任务往往是成长机会。可以说出不确定性，同时给出推进计划。'},
+   {t:'先做粗糙版本交上去，等反馈再改',d:'快速试错但质量偏低',score:3,tags:['行动力'],fb:'快速出稿有价值，但两天时间足够做一次结构化研究。先给出有判断的框架，比粗糙成品更能获得有效反馈。'}]},
+ {id:'s6',fam:'技术/开发',role:'研发工程师',tag:'技术选型的分歧',color:'#0284c7',
+  text:'团队要为一个新模块选技术方案。你倾向更稳妥的成熟方案，但新人同事强烈主张用最新框架，说效率更高。Leader 让你拍板。',
+  choices:[
+   {t:'直接采用成熟方案，避免风险',d:'稳妥但可能压制团队积极性',score:3,tags:['专业技能','规则意识'],fb:'稳妥有道理，但如果没给新人表达和验证的空间，团队成长会受影响。可以让他先做一个小验证。'},
+   {t:'让双方各做一个最小验证，用数据决定',d:'用事实代替争论',score:5,tags:['数据分析','项目推进'],fb:'很好。技术方案之争最适合用 spike（小验证）来裁决，既保留探索又控制风险。'},
+   {t:'听新人的，用新框架',d:'支持创新但风险较高',score:2,tags:['行动力'],fb:'支持创新值得鼓励，但涉及交付底线时，需要明确的验证与回退方案，而不是直接押注。'},
+   {t:'让 Leader 决定，你照做',d:'回避技术判断责任',score:2,tags:['规则意识'],fb:'升级是选项，但作为技术负责人，你需要给出自己的判断依据，而不是把选择题完全交出去。'}]},
+ {id:'s7',fam:'金融/财务',role:'财务分析',tag:'数据口径不一致',color:'#d97706',
+  text:'业务部门报的毛利率是 32%，财务系统算出来是 28%。下周就要给管理层汇报，两个部门都坚持自己是对的。',
+  choices:[
+   {t:'选一个数字上报，注明来源',d:'快速但可能误导决策',score:2,tags:['规则意识'],fb:'管理层需要的是一个可信口径。未经核实就选一个数字，一旦被追问会非常被动。'},
+   {t:'拉齐口径逐项对账，找出差异来源，再统一上报',d:'追根溯源，保证数据可信',score:5,tags:['数据分析','沟通表达'],fb:'专业做法。差异背后往往是收入确认或成本归集口径不同，必须先对账再汇报。'},
+   {t:'两个数字都列上去，让领导自己判断',d:'呈现事实但没给结论',score:3,tags:['数据分析'],fb:'呈现差异是诚实的，但财务的价值是给出判断。要说明哪个口径更准确以及原因。'},
+   {t:'等业务部门改口，先不汇报',d:'被动等待，影响进度',score:1,tags:['项目推进'],fb:'被动等待会让汇报延期。主动组织一次对账会才是解决之道。'}]},
+ {id:'s8',fam:'教育',role:'教师/培训师',tag:'学员不配合',color:'#10b981',
+  text:'你讲的课有学员一直在低头玩手机，还影响了旁边的人。其他学员也在看你的反应，课程还要继续一小时。',
+  choices:[
+   {t:'点名批评，要求立刻收起手机',d:'维护秩序但可能激化对立',score:2,tags:['规则意识'],fb:'当众批评容易让学员产生抵触。可以先用非语言提醒，必要时课后单独沟通。'},
+   {t:'用一个互动问题把注意力拉回来，课后单独了解原因',d:'不打断节奏又照顾个体',score:5,tags:['沟通表达','协作共情'],fb:'很好。公开场合先维护氛围，私下了解真实原因（可能是听不懂或家中有事），这才是教育者的处理方式。'},
+   {t:'假装没看见，继续讲课',d:'避免冲突但秩序持续变差',score:1,tags:['抗压适应'],fb:'回避会让其他学员觉得规则形同虚设，秩序会进一步恶化。'},
+   {t:'停下来等所有人安静再继续',d:'维持秩序但浪费时间',score:3,tags:['项目推进'],fb:'短暂停顿有效，但长时间等待会消耗全场注意力。更好的方式是把他们拉进互动。'}]}
+];
+
+/* 游戏事件库：按岗位族 */
+const GAME_EVENTS={
+ '运营':[
+  {title:'开屏资源位被临时占用',text:'早上 9 点，运营群里通知：首页开屏位今天要给另一个项目让路，而你准备的上新活动就靠这个位置。',tag:'突发',opts:[
+   {t:'立刻争取其他位置并调整素材',e:{energy:-8,ability:5,reputation:3,resource:2},fb:'快速找替代资源，活动没断档。主管觉得你扛得住事。',tag:'应变'},
+   {t:'在群里据理力争，要求按原计划',e:{energy:-4,reputation:-3,resource:1},fb:'争到了位置，但给别人留下了"不好合作"的印象。',tag:'协作'},
+   {t:'接受安排，把素材留到明天',e:{energy:6,ability:-3,reputation:-2},fb:'轻松了一天，但活动节奏被拖慢，数据复盘时不太好看。',tag:'保守'}]},
+  {title:'一条用户评论冲上热搜',text:'你负责的产品被一条差评推上本地热搜，评论区开始跟风。品牌部问你怎么处理。',tag:'危机',opts:[
+   {t:'先核实事实，2 小时内给出官方回应',e:{energy:-12,ability:8,reputation:8,resource:3},fb:'你牵头核实并快速回应，舆情当天降温。这次危机成了你的高光时刻。',tag:'危机处理'},
+   {t:'等品牌部统一口径，先不发声',e:{energy:5,reputation:-5},fb:'等待让回应慢了半拍，评论区已经发酵。',tag:'保守'},
+   {t:'亲自下场和用户辩论',e:{energy:-6,reputation:-8,ability:2},fb:'情绪化回应让事情更热，主管请你以后不要直接回复用户。',tag:'冲动'}]}
+ ],
+ '数据分析':[
+  {title:'老板要看"昨天为什么掉量"',text:'周一早上，老板说 10 分钟后在会议室要看昨天 DAU 下滑的原因。你手里只有一张明细表。',tag:'紧急',opts:[
+   {t:'快速拆维度定位，带 3 个假设进会议室',e:{energy:-10,ability:8,reputation:7},fb:'你用维度拆解找到了渠道异常，老板记住了你的名字。',tag:'拆解'},
+   {t:'说需要半天时间做完整分析',e:{energy:6,reputation:-4},fb:'要求合理但时机不好，老板觉得你不够主动。',tag:'保守'},
+   {t:'凭经验猜一个原因先说',e:{energy:-2,ability:-5,reputation:-6},fb:'猜测被追问时站不住脚，专业形象打了折扣。',tag:'冲动'}]},
+  {title:'业务方不认你的分析结论',text:'你给出"活动拉新质量下降"的结论，业务负责人说"不可能，我们投放明明很精准"。',tag:'协作',opts:[
+   {t:'拿出留存和转化数据，邀请他一起复核口径',e:{energy:-6,ability:6,reputation:5,resource:2},fb:'用数据说话又给了对方面子，最后他承认是渠道口径问题。',tag:'沟通'},
+   {t:'坚持结论，要求他接受',e:{energy:-4,reputation:-5},fb:'结论是对的，但关系僵了，下次拿数据会更难。',tag:'强硬'},
+   {t:'改口说结论不确定',e:{energy:5,ability:-6,reputation:-3},fb:'为了不得罪人放弃判断，长期会失去话语权。',tag:'保守'}]}
+ ],
+ '技术/开发':[
+  {title:'线上告警半夜响起',text:'凌晨 1 点，监控系统报警：核心接口错误率飙到 12%。你是今晚的值班人。',tag:'故障',opts:[
+   {t:'按预案先回滚，再定位根因并写复盘',e:{energy:-15,ability:10,reputation:10,resource:3},fb:'回滚及时，服务 8 分钟恢复。你的故障复盘成了团队模板。',tag:'应急'},
+   {t:'先自己查代码，尝试热修复',e:{energy:-12,ability:4,reputation:-3},fb:'查了 40 分钟才决定回滚，故障时间被拉长。',tag:'犹豫'},
+   {t:'叫醒主管一起处理',e:{energy:-8,reputation:2,resource:-2},fb:'问题解决了，但主管觉得你对预案不熟。',tag:'求助'}]},
+  {title:'技术债还是新功能',text:'迭代会上，你发现老模块的代码已经很难维护，但产品希望在两周内上线两个新功能。',tag:'取舍',opts:[
+   {t:'先还关键技术债，把新功能拆成两期',e:{energy:-8,ability:7,reputation:4,resource:-1},fb:'质量稳住了，交付稍慢但团队认可你的判断。',tag:'取舍'},
+   {t:'先赶功能，技术债以后再说',e:{energy:-10,ability:-3,reputation:2},fb:'功能上线了，但埋下的坑下个迭代会集中爆发。',tag:'短期'},
+   {t:'全部推倒重写',e:{energy:-18,ability:3,reputation:-8,resource:-3},fb:'重写周期远超预期，项目险些延期。',tag:'激进'}]}
+ ],
+ '产品':[
+  {title:'老板加了一个"小需求"',text:'评审会刚结束，老板说："顺便加个导出功能吧，应该很简单。"你知道这涉及权限和格式兼容。',tag:'范围',opts:[
+   {t:'拆解工作量，说明影响并给出排期选项',e:{energy:-7,ability:6,reputation:6},fb:'你把"小需求"变成有依据的排期讨论，老板接受了分两期。',tag:'管理'},
+   {t:'直接答应，加班做出来',e:{energy:-16,reputation:3,ability:2},fb:'做出来了，但团队跟着加班，大家对你又敬又怕。',tag:'硬扛'},
+   {t:'说做不了，需求不合理',e:{energy:4,reputation:-7},fb:'拒绝了需求却没给替代方案，老板觉得你不够配合。',tag:'直接'}]},
+  {title:'用户访谈颠覆了你的假设',text:'你做了三周的方案，访谈 5 个用户后发现他们真正的需求和你想的完全不一样。',tag:'认知',opts:[
+   {t:'承认假设错了，快速调整方向并同步团队',e:{energy:-9,ability:9,reputation:6},fb:'转身够快，团队保住了三周的沉淀，用户也认可新方向。',tag:'迭代'},
+   {t:'选择性忽略，按原方案继续',e:{energy:-3,ability:-8,reputation:-4},fb:'上线后数据证明用户没买账，返工成本更高。',tag:'固执'},
+   {t:'把访谈结论汇报上去，让团队重新决策',e:{energy:-4,ability:4,reputation:3},fb:'诚实同步是好的，但作为 PM 你应该先带一版调整方案。',tag:'汇报'}]}
+ ],
+ '市场/创意':[
+  {title:'客户嫌第一版方案"不够年轻"',text:'你熬了两晚做的品牌方案，客户只看了一眼就说"感觉不够年轻，再想想"。',tag:'反馈',opts:[
+   {t:'追问"年轻"具体指什么，要到 3 个参考案例',e:{energy:-6,ability:8,reputation:6},fb:'你把模糊反馈变成可执行方向，第二版一次通过。',tag:'澄清'},
+   {t:'连夜改三版，凭感觉碰运气',e:{energy:-18,ability:2,reputation:1},fb:'改到第三版客户还是说"差点意思"，白熬了几个通宵。',tag:'盲改'},
+   {t:'坚持自己的专业判断，和客户争论',e:{energy:-4,reputation:-6,ability:2},fb:'观点未必错，但客户体验很差，合作变得紧张。',tag:'强硬'}]},
+  {title:'投放素材突然被平台拒审',text:'活动明天上线，主视觉素材被平台判定"违规"拒审，换素材至少要一天。',tag:'突发',opts:[
+   {t:'拆解拒审原因，改文案重试并准备备选素材',e:{energy:-10,ability:7,reputation:5},fb:'两小时内过审，活动按时上线。你把拒审原因整理成了检查清单。',tag:'应变'},
+   {t:'申诉等待平台回复',e:{energy:5,reputation:-4},fb:'申诉流程走了一天，活动错过黄金时段。',tag:'等待'},
+   {t:'换一个完全无关的素材先上',e:{energy:-5,ability:-4,reputation:-3},fb:'过了审但点击率很差，效果打折。',tag:'妥协'}]}
+ ],
+ '设计':[
+  {title:'开发说你的设计"做不出来"',text:'评审时开发说你的交互效果实现成本太高，建议砍掉。但这是方案的核心体验。',tag:'协作',opts:[
+   {t:'问清技术约束，一起找折中方案并做原型验证',e:{energy:-8,ability:8,reputation:6,resource:2},fb:'你理解了约束，开发也看到了体验价值，最后找到了低成本实现。',tag:'协作'},
+   {t:'坚持设计稿，要求开发想办法',e:{energy:-3,reputation:-6},fb:'开发勉强接了，但实现质量一般，双方都不满意。',tag:'强硬'},
+   {t:'直接砍掉效果，听开发的',e:{energy:6,ability:-6,reputation:-2},fb:'交付顺利但产品失去亮点，你有点后悔。',tag:'退让'}]},
+  {title:'用户说"不好看但说不上哪里不对"',text:'可用性测试里用户普遍说界面"看着别扭"，但没人能指出具体问题。',tag:' Research',opts:[
+   {t:'做眼动/点击热区复盘，找具体元素逐个验证',e:{energy:-9,ability:9,reputation:5},fb:'你发现是对比度和间距问题，改完后再测试好评明显上升。',tag:'验证'},
+   {t:'凭审美大改一版',e:{energy:-12,ability:1,reputation:-2},fb:'改完了还是"说不上哪不对"，问题没定位到。',tag:'盲改'},
+   {t:'认为用户不懂设计，忽略反馈',e:{energy:5,ability:-7,reputation:-5},fb:'数据后来证明转化率确实受影响。',tag:'固执'}]}
+ ],
+ '金融/财务':[
+  {title:'发现一笔可疑报销',text:'审核时发现一笔金额异常的报销单，对方是部门里很有资历的同事，催着你快点过。',tag:'合规',opts:[
+   {t:'按规定退回并说明原因，保留记录',e:{energy:-7,ability:7,reputation:6},fb:'你守住了底线，主管知道后很认可你的原则性。',tag:'原则'},
+   {t:'睁一只眼闭一只眼放过去',e:{energy:6,reputation:-8,ability:-4},fb:'后来审计查出来，你作为审核人被连带问责。',tag:'违规'},
+   {t:'私下提醒对方，让他自己撤回',e:{energy:-4,reputation:3,ability:3},fb:'问题解决了，但程序上不够规范，客人情味但留了隐患。',tag:'折中'}]},
+  {title:'月底关账时间不够',text:'离月结截止还有半天，还有三家子公司的账没对完，往常都需要两天。',tag:'效率',opts:[
+   {t:'按重要性排序，先完成影响报表的关键项并同步进度',e:{energy:-10,ability:7,reputation:5},fb:'按时关账，主管对你的应急能力印象很深。',tag:'优先级'},
+   {t:'全部慢慢对，宁可延期',e:{energy:-4,reputation:-6},fb:'报表延了一天，影响了管理层决策节奏。',tag:'保守'},
+   {t:'随便填数先交，后面再调',e:{energy:8,ability:-10,reputation:-10},fb:'这是财务大忌，被复核发现后非常被动。',tag:'违规'}]}
+ ],
+ '教育':[
+  {title:'公开课上有学生提出尖锐问题',text:'公开课进行时，一个学生问了一个你没准备过的问题，全场都在等你的回答。',tag:'现场',opts:[
+   {t:'坦诚说需要查证，把它变成课后探究任务',e:{energy:-4,ability:6,reputation:6},fb:'你处理得诚实又专业，教研组长说这是最好的一次公开课。',tag:'坦诚'},
+   {t:'硬着头皮编一个答案',e:{energy:-6,ability:-8,reputation:-7},fb:'后来被发现说法有误，公信力受影响。',tag:'硬撑'},
+   {t:'说这个问题超纲，拒绝回答',e:{energy:5,reputation:-5},fb:'学生有些失望，课堂氛围也冷了下来。',tag:'回避'}]},
+  {title:'家长质疑你的教学方式',text:'一位家长在群里公开质疑你"讲课太慢、孩子学不到东西"，其他家长开始附和。',tag:'沟通',opts:[
+   {t:'私下联系家长了解诉求，公开回应教学安排与依据',e:{energy:-8,ability:5,reputation:6,resource:2},fb:'你既安抚了个体也澄清了整体，家长们理解了教学节奏。',tag:'沟通'},
+   {t:'在群里直接反驳家长',e:{energy:-3,reputation:-8},fb:'争论升级，其他家长也站到了对立面。',tag:'对抗'},
+   {t:'不回应，让时间冲淡',e:{energy:7,reputation:-4},fb:'质疑持续发酵，后来校长找你谈话。',tag:'回避'}]}
+ ],
+ '法律/公共':[
+  {title:'当事人情绪激动地追问结果',text:'一个案子的当事人每天打电话问进展，今天直接冲到办公室，情绪很激动。',tag:'沟通',opts:[
+   {t:'先倾听并复述他的担忧，再说明程序与时间表',e:{energy:-8,ability:6,reputation:7},fb:'对方情绪平复了，也理解了程序需要时间。你记住了这个沟通模板。',tag:'共情'},
+   {t:'用规定条文直接回应，让他耐心等待',e:{energy:-3,reputation:-4},fb:'程序上没错，但对方觉得被敷衍，投诉到了领导那里。',tag:'生硬'},
+   {t:'承诺一个不确定的结果安抚他',e:{energy:4,ability:-8,reputation:-9},fb:'这是执业大忌，后续兑现不了会更难收场。',tag:'违规'}]},
+  {title:'发现流程里有个长期漏洞',text:'你在整理案卷时发现一个流程漏洞，一直没人发现，修复它会增加你本周的工作量。',tag:'责任',opts:[
+   {t:'记录并提出改进建议，主动承担试点',e:{energy:-10,ability:8,reputation:8},fb:'漏洞被补上，你在团队里建立了"靠谱"的名声。',tag:'担当'},
+   {t:'向上汇报但不参与，等别人处理',e:{energy:-2,reputation:2},fb:'汇报了是好事，但没人牵头，问题还挂在那里。',tag:'观望'},
+   {t:'既然一直没人管，就别多事',e:{energy:8,ability:-5,reputation:-3},fb:'风险一直在，哪天出事可能就追到你这里。',tag:'回避'}]}
+ ],
+ '医疗/健康':[
+  {title:'患者质疑你的治疗方案',text:'一位患者拿着网上查到的资料，质疑你开的方案"副作用太大"，情绪有些激动。',tag:'沟通',opts:[
+   {t:'耐心解释依据和风险收益，尊重他的知情选择',e:{energy:-8,ability:6,reputation:7},fb:'患者理解了，也愿意配合。良好的沟通本身就是治疗的一部分。',tag:'共情'},
+   {t:'用专业权威压回去，让他照做',e:{energy:-3,reputation:-7},fb:'他表面服从但还是偷偷停药，依从性反而更差。',tag:'生硬'},
+   {t:'按他要求改方案',e:{energy:5,ability:-8,reputation:-5},fb:'无依据地妥协违反专业原则，风险很大。',tag:'妥协'}]},
+  {title:'连续值班后遇到急诊',text:'你已经连续值了两个夜班，这时急诊送来一位需要紧急处理的患者。',tag:'压力',opts:[
+   {t:'立即启动应急预案，同时请同事支援',e:{energy:-15,ability:8,reputation:8},fb:'处理及时规范，团队配合顺畅。这次经历让你更懂协作的重要性。',tag:'应急'},
+   {t:'硬撑着独自处理',e:{energy:-20,ability:2,reputation:1},fb:'勉强完成了，但疲劳让你在细节上出了小差错。',tag:'硬扛'},
+   {t:'让其他同事接手',e:{energy:5,reputation:-5},fb:'交接耽误了几分钟，同事虽有怨言但还是接了。',tag:'回避'}]}
+ ],
+ '制造/工程':[
+  {title:'产线良率突然下降',text:'你负责的产线今天良率从 96% 掉到 88%，车间主任催你尽快定位，不然要停线。',tag:'故障',opts:[
+   {t:'按 5Why 逐层排查，先锁定最可能工序',e:{energy:-11,ability:9,reputation:7},fb:'两小时内锁定是原料批次问题，避免了停线。你在现场很有存在感。',tag:'排查'},
+   {t:'凭经验直接调参数试试',e:{energy:-6,ability:-4,reputation:-4},fb:'调了几次没效果，反而引入了新变量。',tag:'盲试'},
+   {t:'建议先停线，全面排查',e:{energy:-3,reputation:-3,resource:-4},fb:'停线损失很大，事后证明没必要全停。',tag:'保守'}]},
+  {title:'供应商交期要延迟',text:'关键零件供应商通知交期延后一周，而你的生产计划排得很满。',tag:'供应链',opts:[
+   {t:'同步评估替代供应商与排产调整，给出两套方案',e:{energy:-9,ability:7,reputation:6,resource:3},fb:'你把影响降到最低，主管称赞你"有预案意识"。',tag:'预案'},
+   {t:'催供应商加急，别无他法',e:{energy:-6,reputation:-2},fb:'加急费花了不少，交期只提前了两天。',tag:'单一'},
+   {t:'等对方通知，先按原计划排产',e:{energy:6,ability:-6,reputation:-5},fb:'一周后计划全乱，被动调整代价更大。',tag:'等待'}]}
+ ],
+ '管理/职能':[
+  {title:'两位下属闹矛盾影响到项目',text:'团队里两位骨干因为分工问题闹得很僵，项目进度已经开始受影响。',tag:'管理',opts:[
+   {t:'分别单独沟通，再拉到一起明确分工与共同目标',e:{energy:-10,ability:7,reputation:7,resource:2},fb:'你既照顾了情绪又明确了规则，团队重新回到正轨。',tag:'协调'},
+   {t:'当众批评两人，要求以大局为重',e:{energy:-4,reputation:-6},fb:'表面安静了，但矛盾转入地下，配合更差。',tag:'压制'},
+   {t:'把两人调到不同项目',e:{energy:-5,ability:-2,reputation:-1},fb:'问题暂时消失，但损失了两个熟手的协作默契。',tag:'回避'}]},
+  {title:'上级给的 deadline 明显不合理',text:'上级要求三天内完成一份通常需要两周的跨部门报告。',tag:'向上管理',opts:[
+   {t:'拆解任务，明确哪些能先交、哪些需要延期，带方案请示',e:{energy:-8,ability:7,reputation:7},fb:'上级接受了分阶段交付，你也没有透支团队。',tag:'向上'},
+   {t:'咬牙接下来，带团队加班',e:{energy:-18,reputation:2,ability:2},fb:'交出来了，但团队怨气很重，后续离职风险上升。',tag:'硬扛'},
+   {t:'直接说做不完',e:{energy:5,reputation:-6},fb:'事实如此，但没有方案，上级觉得你不够主动。',tag:'直接'}]}
+ ],
+ '研究':[
+  {title:'实验结果和假设完全相反',text:'你做了三个月的实验，结果与最初假设完全相反，导师/主管希望看到"有意义"的结论。',tag:'科研',opts:[
+   {t:'如实报告，分析反常原因并提出新假设',e:{energy:-8,ability:10,reputation:7},fb:'诚实的阴性结果反而打开了新方向，导师认可你的科学态度。',tag:'诚信'},
+   {t:'换一种口径包装成支持假设',e:{energy:-4,ability:-9,reputation:-8},fb:'这在学术上是大问题，后来被复核发现，代价很大。',tag:'违规'},
+   {t:'瞒着不报，重新开始实验',e:{energy:-16,ability:-3},fb:'浪费了三个月，也没解释为什么重做。',tag:'回避'}]},
+  {title:'论文/报告被审稿人狠批',text:'审稿意见措辞很尖锐，说你的方法"缺乏说服力"。你有点沮丧。',tag:'反馈',opts:[
+   {t:'逐条分类意见，能补实验的补，不能补的写清理由',e:{energy:-12,ability:9,reputation:6},fb:'你按要求修改并补充了论证，第二轮评价明显好转。',tag:'迭代'},
+   {t:'认为审稿人有偏见，直接申诉',e:{energy:-5,reputation:-6},fb:'没有实质改进就申诉，通常不会被接受。',tag:'对抗'},
+   {t:'放弃投稿，换个更容易的期刊',e:{energy:6,ability:-4},fb:'是一种选择，但没有从批评里学到东西。',tag:'逃避'}]}
+ ]
+};
+
+/* ===== NPC 角色库（人物模拟） ===== */
+const NPCS={
+ boss:{name:'林主管',role:'你的直属上级',emoji:'林',color:'#4f46e5',moodWords:{good:'满意地点头',mid:'皱了皱眉',bad:'脸色沉了下来'}},
+ peer:{name:'陈默',role:'同组资深同事',emoji:'陈',color:'#0d9488',moodWords:{good:'笑着拍了拍你肩膀',mid:'欲言又止',bad:'别过脸没说话'}},
+ client:{name:'王总',role:'客户方负责人',emoji:'王',color:'#d97706',moodWords:{good:'露出笑容',mid:'眉头微锁',bad:'明显不高兴'}},
+ junior:{name:'小周',role:'同期实习生',emoji:'周',color:'#db2777',moodWords:{good:'眼睛一亮',mid:'抿了抿嘴',bad:'低下头'}},
+ mentor:{name:'赵老师',role:'带教导师',emoji:'赵',color:'#7c3aed',moodWords:{good:'赞许地看向你们',mid:'沉思片刻',bad:'轻轻叹了口气'}}
+};
+/* 每个岗位族一个 NPC 组合与开场白 */
+const FAM_NPCS={
+ '运营':{lead:'boss',support:'peer',client:'client',scene:'电商运营团队工位区',open:'今天是大促前的最后确认，办公室里键盘声很密。'},
+ '数据分析':{lead:'boss',support:'peer',client:'client',scene:'数据组开放办公区',open:'晨会刚结束，你的主管把一张报表推到你面前。'},
+ '算法/AI':{lead:'mentor',support:'peer',client:'boss',scene:'算法组会议室',open:'白板上还留着昨晚讨论的模型结构图。'},
+ '技术/开发':{lead:'boss',support:'peer',client:'client',scene:'研发部开放工位',open:'屏幕上监控面板的绿点忽然跳成了红色。'},
+ '产品':{lead:'boss',support:'peer',client:'client',scene:'产品评审会议室',open:'评审会刚结束，主管叫住了你。'},
+ '市场/创意':{lead:'boss',support:'peer',client:'client',scene:'市场部创意讨论区',open:'客户的邮件刚到，语气听上去不太满意。'},
+ '设计':{lead:'boss',support:'peer',client:'client',scene:'设计评审现场',open:'开发同学坐在对面，桌上摊着你的设计稿。'},
+ '金融/财务':{lead:'boss',support:'peer',client:'client',scene:'财务部办公区',open:'月底关账的倒计时挂在墙上。'},
+ '教育':{lead:'mentor',support:'peer',client:'client',scene:'教室与教研办公室',open:'下课铃刚响，一位家长在群里发了消息。'},
+ '法律/公共':{lead:'boss',support:'peer',client:'client',scene:'办公室接待区',open:'接待区的沙发上坐着一位情绪激动的来访者。'},
+ '医疗/健康':{lead:'mentor',support:'peer',client:'client',scene:'病区护士站旁',open:'交班刚结束，一位患者拿着资料走过来。'},
+ '制造/工程':{lead:'boss',support:'peer',client:'client',scene:'车间现场办公室',open:'车间的屏幕显示良率曲线正在往下掉。'},
+ '管理/职能':{lead:'boss',support:'peer',client:'client',scene:'项目管理办公室',open:'两位骨干的座位之间气氛有点僵。'},
+ '研究':{lead:'mentor',support:'peer',client:'boss',scene:'实验室与研讨室',open:'实验记录本摊在桌上，数据有点不对劲。'}
+};
+/* 情境事件的人物台词（按事件 tag 决定谁说话） */
+const SIM_LINES={
+ '突发':['情况有变，你先拿个方案出来。','这事得马上处理，客户在等。'],
+ '危机':['用户那边已经炸锅了，说说你的想法。','这个舆情不能再拖，你怎么看？'],
+ '紧急':['十分钟后会议室见，带上你的判断。','现在就要结论，你有几分钟。'],
+ '协作':['我觉得这个方向有问题，你呢？','这事我俩得先对齐一下。'],
+ '故障':['告警响了，你是今天值班。','线上出问题了，先别慌。'],
+ '取舍':['两个方案各有问题，你来定。','资源就这么多，得做个选择。'],
+ '反馈':['客户说方案还不够好，再想想。','这点我不太认同，你再考虑下。'],
+ '合规':['这笔单子催得很急。','按规定，这里要再核一遍。'],
+ '沟通':['我有点担心现在的安排。','你能给我讲讲具体是怎么算的吗？'],
+ '现场':['现在全班的目光都在你身上。','有个问题我想请教一下。'],
+ '科研':['结果和假设完全相反，你准备怎么写？','审稿意见不太友好。'],
+ '管理':['他们俩又闹起来了，你打算怎么办？','这个项目不能再拖了。'],
+ '向上':['三天，能做完吗？','我需要一个明确的时间表。'],
+ '默认':['有件事想跟你确认一下。','这个情况你怎么处理？']
+};
+/* 情境 → NPC 角色映射 */
+function simNpcFor(ev){
+ const t=ev.tag||'';
+ if(/危机|舆情|客户|投诉|反馈|合规/.test(t))return 'client';
+ if(/研究|科研|实验|反馈|现场|沟通/.test(t))return 'mentor';
+ if(/协作|分歧|矛盾|分工/.test(t))return 'peer';
+ return 'boss';
+}
+
+/* ===== 阶段测评题库（大学各年级，测本阶段是否达标） ===== */
+const STAGE_QUIZ={
+ 1:{title:'大一阶段达标测评',sub:'测你是否建立了大学学习地图与方向感',questions:[
+  {q:'你能说出本专业最关键的 5 门课和毕业要求吗？',hint:'培养方案是关键地图',tip:'打印一份培养方案，用荧光笔标出核心课与毕业学分。'},
+  {q:'你了解本校本专业的保研政策与转专业条件吗？',hint:'政策决定可选路径',tip:'找教务或学长要一份保研/转专业文件，重点看绩点与排名要求。'},
+  {q:'你有固定的每周学习复盘习惯吗？',hint:'大一最值钱的是学习方法',tip:'固定每周日 30 分钟复盘：这周学了什么、哪里卡住、下周怎么调。'},
+  {q:'你认识至少一位本专业的高年级学长或老师吗？',hint:'信息差决定起点',tip:'参加一次专业讲座或学生会活动，主动加一位学长联系方式。'},
+  {q:'你能说清英语和计算机未来半年的具体目标吗？',hint:'通用能力越早越好',tip:'把目标量化：如"6 月过四级""学期末能写 100 行 Python"。'},
+  {q:'你做过至少一次职业访谈或行业讲座吗？',hint:'用低成本试错',tip:'找一位目标行业的从业者聊 30 分钟，问清日常工作和入门路径。'}]},
+ 2:{title:'大二阶段达标测评',sub:'测你是否完成了方向收窄与能力沉淀',questions:[
+  {q:'你能说清自己的 1-2 个主攻方向及选择理由吗？',hint:'大二要从"什么都试"变成"主攻一个"',tip:'写一段 200 字说明：为什么选这个方向，依据是什么。'},
+  {q:'你有一个可以展示给别人的项目或作品吗？',hint:'作品比证书更说明问题',tip:'把一门课程设计做深，整理成可分享的文档或页面。'},
+  {q:'你投过至少一份实习简历吗？',hint:'真实反馈校准方向',tip:'哪怕是小公司，先投 3 份，看哪些岗位愿意回复你。'},
+  {q:'你说得出目标岗位的 3 项核心能力吗？',hint:'对标才有努力方向',tip:'找 5 条目标岗位 JD，圈出高频词，就是你要补的能力。'},
+  {q:'你有在维护至少 3 位行业联系人吗？',hint:'机会常在弱关系里',tip:'每月给一位学长/实习同事发条消息，保持适度联系。'},
+  {q:'你对深造还是就业有初步倾向吗？',hint:'大三前要有大致判断',tip:'不确定就列两栏对比：各写 3 个理由，看哪边更站得住。'}]},
+ 3:{title:'大三阶段达标测评',sub:'测你的实践积累与决策准备是否到位',questions:[
+  {q:'你已经确定了毕业去向（保研/考研/就业/出国）吗？',hint:'大三是分岔口',tip:'列一张决策表，写清每个选项的前提、代价与退路。'},
+  {q:'你有至少一段与目标岗位相关的实习经历吗？',hint:'实习是最高价值的信息源',tip:'如果还没有，立刻开始找暑期实习，这是转正率最高的通道。'},
+  {q:'你的简历里有可量化的成果吗？',hint:'数字比形容词有力',tip:'把"参与活动"改成"负责 X 人活动，转化率提升 Y%"。'},
+  {q:'你了解目标企业的校招流程与时间节点吗？',hint:'秋招才是主战场',tip:'列出 10 家目标公司，查清它们的秋招开放时间。'},
+  {q:'你做过至少一次模拟面试吗？',hint:'面试也需要练习',tip:'找同学互相模拟，或用手机录下自己的回答回看。'},
+  {q:'你能说出自己 3 个核心优势及对应事例吗？',hint:'自我认知要能被验证',tip:'每个优势配一个 STAR 故事：情境、任务、行动、结果。'}]},
+ 4:{title:'大四阶段达标测评',sub:'测你是否准备好把积累兑现成结果',questions:[
+  {q:'你的毕业论文或设计已经开题了吗？',hint:'别拖到秋招结束',tip:'本周和导师确认选题，列出三个月时间表。'},
+  {q:'你已经投递了 30 个以上目标岗位吗？',hint:'数量是概率的底座',tip:'分梯度投递：冲刺 20%、匹配 50%、保底 30%。'},
+  {q:'你准备了行为面试的案例库吗？',hint:'高频问题要提前准备',tip:'准备 8 个 STAR 故事，覆盖团队合作、冲突、压力、成长。'},
+  {q:'你有明确的 offer 评估标准吗？',hint:'避免只看起薪',tip:'用发展、成长、城市、薪酬四维打分，每项权重先定好。'},
+  {q:'你了解档案、户口、报到证等毕业手续吗？',hint:'别让手续影响入职',tip:'查一遍学校就业网，把关键时间节点记进日历。'},
+  {q:'你知道入职前还需要补哪些能力吗？',hint:'最后三个月的冲刺方向',tip:'对照知途的能力差距清单，挑出最高优先级的一项开始补。'}]}
+};
+
+/* 大学四年路线 */
+const COLLEGE_PATH={
+ 1:{name:'大一 · 适应与探索',sub:'建立地图，找到方向',color:'#4f46e5',
+  intro:'大一是从"被安排"到"自己走"的过渡年。核心不是卷绩点，而是把大学的资源和规则看明白，同时试出自己真正感兴趣的方向。',
+  tasks:[
+   {id:'g11',t:'吃透专业培养方案',d:'逐门看课程表、毕业要求与保研政策，标出最关键的 5 门课'},
+   {id:'g12',t:'建立学习方法',d:'找到适合自己的笔记与复习节奏，避免期末突击'},
+   {id:'g13',t:'英语/计算机打底',d:'过四级、学会 Excel/SQL 或一门编程语言'},
+   {id:'g14',t:'参加 2 个社团或学生组织',d:'体验不同角色，认识高年级学长学姐'},
+   {id:'g15',t:'做一次职业访谈',d:'找一位目标行业的学长或从业者聊 30 分钟'},
+   {id:'g16',t:'完成知途四套测评',d:'建立自我认知基线，不必当成结论'}],
+  paths:[
+   {t:'学业线',d:'绩点在前 30% 会显著打开保研、交换和实习机会。大一课程通常是基础课，性价比最高。'},
+   {t:'探索线',d:'用社团、讲座、比赛低成本试错。目标不是"简历好看"，而是排除不适合的方向。'},
+   {t:'能力线',d:'英语和数据处理是通用硬通货，越早开始复利越大。'}]},
+ 2:{name:'大二 · 定位与积累',sub:'选定方向，开始沉淀',color:'#0d9488',
+  intro:'大二要做的是收窄：从"什么都想试"变成"主攻一个方向"。这一年的积累会直接决定大三实习的起点。',
+  tasks:[
+   {id:'g21',t:'确定 1–2 个主攻方向',d:'结合测评、课程体验与访谈，锁定目标岗位族'},
+   {id:'g22',t:'拿下 1 个高含金量证书或竞赛',d:'如四级/六级、计算机二级、专业竞赛、大创项目'},
+   {id:'g23',t:'做 1 个可展示的项目',d:'课程设计、开源项目或自媒体作品，能讲清过程'},
+   {id:'g24',t:'开始投递日常实习',d:'哪怕是小公司，先获得真实职场反馈'},
+   {id:'g25',t:'建立作品集雏形',d:'把项目、作业、成果整理成可分享的文档或网页'},
+   {id:'g26',t:'维护 3 位行业联系人',d:'学长、实习同事、老师，保持适度联系'}],
+  paths:[
+   {t:'深造线',d:'如果倾向读研，大二开始关注科研训练、论文与保研加分项。'},
+   {t:'就业线',d:'如果倾向就业，大二暑假的实习是关键分水岭，尽量找与目标岗位相关的。'},
+   {t:'复合线',d:'辅修/双学位要评估性价比；更推荐用项目与证书构建"T 型"能力。'}]},
+ 3:{name:'大三 · 实践与决策',sub:'验证选择，做出取舍',color:'#d97706',
+  intro:'大三是分岔口：考研、保研、就业、出国，通常要在这一年终局定下来。最好的判断依据来自真实实习和成绩排名。',
+  tasks:[
+   {id:'g31',t:'完成 1 段有含金量的实习',d:'尽量与目标岗位一致，争取独立负责一块工作'},
+   {id:'g32',t:'确认保研/考研可行性',d:'查清排名、政策与目标院校，做出明确选择'},
+   {id:'g33',t:'准备秋招简历与作品集',d:'用 STAR 法则重写项目经历，量化成果'},
+   {id:'g34',t:'参加 target 企业的暑期实习',d:'暑期实习是转正率最高的通道'},
+   {id:'g35',t:'完成知途虚拟实习与差距分析',d:'用模拟反馈校准真实实习的感受'},
+   {id:'g36',t:'做出路线决策并记录理由',d:'写下来，秋招动摇时能回看'}],
+  paths:[
+   {t:'保研线',d:'盯紧排名与科研产出，提前联系导师，准备材料与面试。'},
+   {t:'考研线',d:'大三下确定院校与科目，暑期是黄金复习期，别等到大四。'},
+   {t:'就业线',d:'秋招才是主战场，暑期实习是预热。目标清单要分梯度。'},
+   {t:'出国线',d:'语言考试、文书与推荐信都要提前一年布局。'}]},
+ 4:{name:'大四 · 冲刺与落地',sub:'拿到结果，平稳过渡',color:'#db2777',
+  intro:'大四的目标是把前三年的积累兑现成 offer 或录取，同时守住毕业这个底线。节奏快、心态容易被比较打乱，稳住很重要。',
+  tasks:[
+   {id:'g41',t:'完成毕业论文/设计开题',d:'尽早定题，别拖到秋招结束后'},
+   {id:'g42',t:'秋招投递 30+ 目标岗位',d:'分层投递，每周复盘反馈'},
+   {id:'g43',t:'打磨面试能力',d:'准备行为面试案例与专业面试题，做模拟面试'},
+   {id:'g44',t:'春招补录与备选方案',d:'秋招不理想时及时调整策略'},
+   {id:'g45',t:'评估并选择合适的 offer',d:'用发展、成长、城市、薪酬四维打分'},
+   {id:'g46',t:'完成入职前的能力补齐',d:'对照知途差距清单，做最后 3 个月冲刺'}],
+  paths:[
+   {t:'求职线',d:'秋招＞春招＞社招。校招身份只有一次，机会成本最高。'},
+   {t:'升学线',d:'考研复试、调剂与录取确认要盯紧时间节点。'},
+   {t:'过渡线',d:'毕业前完成档案、户口、报到证等手续，别影响入职。'}]}
+};
+
+const SKILLS=['沟通表达','数据分析','项目推进','创意策划','抗压适应','专业技能','协作共情','学习迭代'];
+const SKILL_TIPS={
+ '沟通表达':['每周做一次 3 分钟结构化汇报练习','参加一次跨部门协作并复盘沟通节点'],
+ '数据分析':['学完 SQL 窗口函数并做 1 个真实数据集分析','把一次决策写成数据复盘报告'],
+ '项目推进':['用看板管理一个持续 4 周的项目','练习拆解目标到周任务并主动同步进度'],
+ '创意策划':['每周产出 1 个内容选题并说明依据','拆解 3 个爆款案例的结构与传播点'],
+ '抗压适应':['主动接手一次临时变更并公开复盘','给自己设置 1 个不舒适但有反馈的挑战'],
+ '专业技能':['补齐岗位 JD 中出现频率最高的 3 项硬技能','完成 1 个可放进作品集的完整项目'],
+ '协作共情':['在一次分歧中先复述对方观点再表达自己','找一位同事做 15 分钟访谈并记录'],
+ '学习迭代':['建立每周 1 小时的技能学习固定时段','用费曼法输出一篇学习笔记']
+};
+const ROLE_TARGET={
+ '技术/开发':[2,4,4,2,3,5,3,5],'数据分析':[3,5,3,2,3,4,3,4],'算法/AI':[2,5,3,2,3,5,2,5],
+ '运营':[4,4,5,3,5,3,4,4],'市场/创意':[4,3,3,5,4,3,3,5],'产品':[4,4,5,4,4,3,4,5],
+ '设计':[3,2,3,5,3,5,4,5],'金融/财务':[3,4,3,2,4,5,3,4],'教育':[5,2,3,3,3,4,5,4],
+ '法律/公共':[4,2,3,2,4,5,4,4],'医疗/健康':[4,2,3,2,5,5,5,5],'制造/工程':[3,3,4,2,4,5,3,4],
+ '管理/职能':[4,3,5,2,3,3,5,4],'研究':[3,4,3,2,3,5,3,5]
+};
+
+/* ============ 状态 ============ */
+const DEFAULT={
+ v:2,role:'high',grade:1,
+ quiz:{holland:{},big5:{},mbti:{},strengths:{}},quizDone:false,
+ favMajors:[],selectedMajor:'',
+ province:'河南',examMode:'3+1+2',subjects:['物理','化学','生物'],rank:25000,score:560,
+ tierFilter:'全部',provinceFilter:'全部',typeFilter:'全部',
+ plans:[],
+ weights:{interest:30,admit:25,job:20,city:15,cost:10},compareDone:false,
+ scenarioIdx:0,scenarioAnswers:{},scenarioDone:false,
+ game:{fam:'',day:0,stats:{energy:100,ability:40,reputation:50,resource:30,mood:70},log:[],answers:{},done:false,ending:'',achievements:[]},
+ sim:{day:0,answers:{},dialogues:[],done:false,report:null},
+ gapRole:'数据分析',gapSkills:[2,2,3,2,3,2,3,2],gapDone:false,
+ collegeTasks:{},stageQuiz:{},manualSeen:false
+};
+let S;
+function deepDefault(def,saved){
+ const out=JSON.parse(JSON.stringify(def));
+ if(!saved||typeof saved!=='object'||Array.isArray(saved))return out;
+ Object.keys(out).forEach(k=>{
+  if(saved[k]===undefined||saved[k]===null)return;
+  if(typeof out[k]==='object'&&!Array.isArray(out[k]))out[k]=deepDefault(out[k],saved[k]);
+  else out[k]=saved[k];
+ });
+ return out;
+}
+function load(){
+ try{const raw=localStorage.getItem('zhiTuWorkbenchV2');
+  S=raw?deepDefault(DEFAULT,JSON.parse(raw)):JSON.parse(JSON.stringify(DEFAULT));
+ }catch(e){S=JSON.parse(JSON.stringify(DEFAULT));}
+ /* 兼容旧版残留结构：确保关键字段一定存在 */
+ if(!S.game||typeof S.game!=='object')S.game=JSON.parse(JSON.stringify(DEFAULT.game));
+ S.game=deepDefault(DEFAULT.game,S.game);
+ if(!S.game.answers||typeof S.game.answers!=='object')S.game.answers={};
+ if(!Array.isArray(S.game.log))S.game.log=[];
+ if(!Array.isArray(S.game.achievements))S.game.achievements=[];
+ if(!S.game.stats)S.game.stats=JSON.parse(JSON.stringify(DEFAULT.game.stats));
+ if(!S.sim||typeof S.sim!=='object')S.sim=JSON.parse(JSON.stringify(DEFAULT.sim));
+ S.sim=deepDefault(DEFAULT.sim,S.sim);
+ if(!S.sim.answers||typeof S.sim.answers!=='object')S.sim.answers={};
+ if(!S.quiz)S.quiz=JSON.parse(JSON.stringify(DEFAULT.quiz));
+ ['holland','big5','mbti','strengths'].forEach(k=>{if(!S.quiz[k]||typeof S.quiz[k]!=='object')S.quiz[k]={};});
+ if(!S.weights)S.weights=JSON.parse(JSON.stringify(DEFAULT.weights));
+ if(!Array.isArray(S.plans))S.plans=JSON.parse(JSON.stringify(DEFAULT.plans));
+ if(!Array.isArray(S.subjects))S.subjects=JSON.parse(JSON.stringify(DEFAULT.subjects));
+ if(!S.collegeTasks||typeof S.collegeTasks!=='object')S.collegeTasks={};
+ if(!S.stageQuiz||typeof S.stageQuiz!=='object')S.stageQuiz={};
+}
+function save(){try{localStorage.setItem('zhiTuWorkbenchV2',JSON.stringify(S));}catch(e){}}
+function toast(msg){const el=document.createElement('div');el.className='toast';el.innerHTML=icon('check')+`<span>${esc(msg)}</span>`;$('#toastRoot').appendChild(el);setTimeout(()=>el.remove(),2600);}
+
+function radarSVG(labels,series,size=300){
+ const cx=size/2,cy=size/2+4,r=size/2-52,n=labels.length,max=5;
+ const ang=i=>-Math.PI/2+i*2*Math.PI/n;
+ const pt=(i,v)=>[cx+Math.cos(ang(i))*r*v/max,cy+Math.sin(ang(i))*r*v/max];
+ const poly=vals=>vals.map((v,i)=>pt(i,v).map(x=>x.toFixed(1)).join(',')).join(' ');
+ let out=`<svg viewBox="0 0 ${size} ${size}" width="${size}" height="${size}" role="img">`;
+ for(let ring=1;ring<=max;ring++)out+=`<polygon points="${poly(labels.map(()=>ring))}" fill="${ring===max?'#fbfcff':'none'}" stroke="#e6eaf2" stroke-width="1"/>`;
+ labels.forEach((lb,i)=>{const[x,y]=pt(i,max);out+=`<line x1="${cx}" y1="${cy}" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}" stroke="#e6eaf2" stroke-width="1"/>`;
+  const[lx,ly]=pt(i,max+0.8),anchor=lx<cx-6?'end':(lx>cx+6?'start':'middle');
+  out+=`<text x="${lx.toFixed(1)}" y="${(ly+4).toFixed(1)}" text-anchor="${anchor}" font-size="10.5" fill="#64748b" font-weight="600">${esc(lb)}</text>`;});
+ series.forEach(s=>{out+=`<polygon points="${poly(s.values)}" fill="${s.color}" fill-opacity="0.16" stroke="${s.color}" stroke-width="2" stroke-linejoin="round"/>`;
+  s.values.forEach((v,i)=>{const[x,y]=pt(i,v);out+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="3" fill="#fff" stroke="${s.color}" stroke-width="2"/>`;});});
+ return out+'</svg>';
+}
+function dimScores(set){const g={};QUIZ[set].forEach((q,i)=>{(g[q[0]]=g[q[0]]||[]).push(S.quiz[set][i]||0);});
+ return Object.keys(g).map(k=>{const vals=g[k].filter(v=>v>0);return{k,avg:vals.length?vals.reduce((a,b)=>a+b,0)/vals.length:0,count:vals.length};});}
+function metaOf(k){return RIASEC.find(x=>x.k===k)||BIG5.find(x=>x.k===k)||STRENGTHS.find(x=>x.k===k)||{name:k,color:'#64748b',desc:''};}
+function topTypes(n=3){return dimScores('holland').filter(x=>x.avg>0).sort((a,b)=>b.avg-a.avg).slice(0,n);}
+function answered(set){return QUIZ[set].reduce((a,q,i)=>a+(S.quiz[set][i]?1:0),0);}
+function totalAnswered(){return Object.keys(QUIZ).reduce((a,k)=>a+answered(k),0);}
+function mbtiType(){const d={};['EI','SN','TF','JP'].forEach(k=>{let sum=0,cnt=0;QUIZ.mbti.forEach((q,i)=>{if(q[0]===k&&S.quiz.mbti[i]){sum+=S.quiz.mbti[i];cnt++;}});d[k]=cnt?sum/cnt:3;});
+ return ['EI','SN','TF','JP'].map(k=>{const dim=MBTI_DIM.find(x=>x.k===k);return(d[k]>=3?dim.a:dim.b).split(' ')[0];}).join('');}
+function recMajors(n=4){const tops=topTypes(3).map(x=>x.k);
+ return MAJORS.map(m=>{const hit=m.job?0:0;let sc=0;
+  const fam=familyOf(m.job),map={'现实型':['制造/工程','技术/开发','医疗/健康'],'研究型':['研究','算法/AI','数据分析'],'艺术型':['设计','市场/创意'],'社会型':['教育','医疗/健康','管理/职能'],'企业型':['运营','管理/职能','市场/创意'],'常规型':['金融/财务','法律/公共','数据分析']};
+  tops.forEach((k,idx)=>{if((map[metaOf(k).name]||[]).includes(fam))sc+=4-idx;});
+  if(S.favMajors.includes(m.id))sc+=2;return{m,sc};}).sort((a,b)=>b.sc-a.sc).slice(0,n).map(x=>x.m);}
+function progress(){let done=0;if(S.quizDone)done++;if(S.favMajors.length)done++;if(S.compareDone)done++;
+ if(S.sim.done)done++;if(S.gapDone)done++;
+ if(S.role==='college'){if(stageResultOf(S.grade))done++;const doneCnt=Object.values(S.collegeTasks).reduce((a,arr)=>a+arr.length,0);if(doneCnt>=6)done++;}
+ return Math.round(done/(S.role==='college'?7:5)*100);}
+function updateProgress(){const p=progress();$('#progressNum').textContent=p+'%';$('#progressBar').style.width=p+'%';
+ $('#progressHint').textContent=p===100?'全部模块完成，你的画像已生成':(S.quizDone?'继续探索，完善你的职业画像':'完成测评，解锁完整分析');}
+
+const NAV_HIGH=[
+ {id:'home',name:'工作台总览',icon:'home'},{id:'assessment',name:'天赋与性格测评',icon:'compass',badge:'4'},
+ {id:'majors',name:'专业探索（全学科）',icon:'book',badge:MAJORS.length},{id:'compare',name:'志愿填报与方案对比',icon:'scale'},
+ {id:'sim',name:'职场人物模拟',icon:'game',badge:'NPC'},{id:'gap',name:'能力差距分析',icon:'chart'},
+ {id:'manual',name:'使用手册',icon:'info'}];
+const NAV_COLLEGE=[
+ {id:'home',name:'工作台总览',icon:'home'},{id:'assessment',name:'自我认知测评',icon:'compass',badge:'4'},
+ {id:'roadmap',name:'大学四年路线',icon:'map'},{id:'majors',name:'专业→岗位地图',icon:'book',badge:MAJORS.length},
+ {id:'sim',name:'职场人物模拟',icon:'game',badge:'NPC'},{id:'gap',name:'能力差距分析',icon:'chart'},
+ {id:'manual',name:'使用手册',icon:'info'}];
+let current='home';
+function navList(){return S.role==='high'?NAV_HIGH:NAV_COLLEGE;}
+function renderNav(){const nav=navList();$('#nav').innerHTML=`<div class="nav-label">${S.role==='high'?'高考志愿路径':'职业成长路径'}</div>`+
+ nav.map(n=>`<button class="nav-item ${n.id===current?'active':''}" data-nav="${n.id}">${icon(n.icon)}<span>${n.name}</span>${n.badge?`<span class="badge">${n.badge}</span>`:''}</button>`).join('');}
+function renderGrade(){const g=$('#gradeSwitch');if(S.role!=='college'){g.innerHTML='';return;}
+ g.innerHTML=[1,2,3,4].map(i=>`<button data-grade="${i}" class="${S.grade===i?'on':''}">大${['一','二','三','四'][i-1]}</button>`).join('');}
+function go(id){if(!navList().find(n=>n.id===id))id='home';current=id;renderNav();$('#crumbTitle').textContent=(navList().find(n=>n.id===id)||{}).name||'总览';render();window.scrollTo({top:0,behavior:'smooth'});}
+function render(){const fn={home:renderHome,assessment:renderAssessment,majors:renderMajors,compare:renderCompare,roadmap:renderRoadmap,
+ sim:renderSim,scenario:renderSim,internship:renderSim,gap:renderGap,manual:renderManual}[current]||renderHome;
+ $('#view').innerHTML=fn();if(typeof window['after_'+current]==='function')window['after_'+current]();updateProgress();}
+function openModal({title,sub='',body,foot=''}){$('#modalRoot').innerHTML=`<div class="modal-mask"><div class="modal">
+ <div class="modal-head"><div><h2>${esc(title)}</h2>${sub?`<p>${esc(sub)}</p>`:''}</div><button class="icon-btn" data-act="closeModal">${icon('close')}</button></div>
+ <div class="modal-body">${body}</div>${foot?`<div class="modal-foot">${foot}</div>`:''}</div></div>`;}
+function closeModal(){$('#modalRoot').innerHTML='';}
+
+/* ==================== 首页 ==================== */
+function stageResultOf(g){const q=S.stageQuiz[g];if(!q||!q.answers)return null;
+ const qs=STAGE_QUIZ[g].questions;let score=0;const weak=[];
+ qs.forEach((item,i)=>{const v=q.answers[i];if(v===undefined)return;score+=v;if(v<2)weak.push({i,item,v});});
+ return{score,max:qs.length*2,weak,answered:Object.keys(q.answers).length};}
+function renderHome(){
+ const high=S.role==='high';
+ const recs=high?recMajors(3):[];
+ const stage=stageResultOf(S.grade),path=COLLEGE_PATH[S.grade];
+ const steps=high?[
+  {id:'assessment',t:'完成四套测评',d:'霍兰德兴趣＋大五人格＋MBTI＋盖洛普优势',done:S.quizDone},
+  {id:'majors',t:'探索专业与岗位',d:`浏览 ${MAJORS.length} 个专业，收藏感兴趣的方向`,done:S.favMajors.length>0},
+  {id:'compare',t:'填报与对比志愿',d:'按省份、选科、位次搭冲锋稳保梯度',done:S.compareDone}
+ ]:[
+  {id:'roadmap',t:'完成本年级规划与测评',d:`大${['一','二','三','四'][S.grade-1]}：6 项行动 + 阶段达标测评`,done:(S.collegeTasks[S.grade]||[]).length>=4&&!!stage},
+  {id:'sim',t:'走进职场人物模拟',d:'和 NPC 对话、做决策，看属性与关系如何变化',done:S.sim.done},
+  {id:'gap',t:'生成差距报告',d:'对照目标岗位，明确下一步练什么',done:S.gapDone}
+ ];
+ const stats=high?[
+  {ic:'book',c:'#4f46e5',bg:'#eef2ff',v:MAJORS.length,l:'覆盖本科专业',f:'12 大学科门类'},
+  {ic:'target',c:'#0d9488',bg:'#ecfdf5',v:S.quizDone?'已完成':'待完成',l:'自我认知画像',f:S.quizDone?mbtiType()+' · '+topTypes(1).map(x=>metaOf(x.k).name).join(''):'约 15 分钟，四套测评'},
+  {ic:'scale',c:'#d97706',bg:'#fffbeb',v:S.plans.length,l:'志愿方案',f:S.compareDone?'已完成对比':'待填报'}
+ ]:[
+  {ic:'map',c:'#4f46e5',bg:'#eef2ff',v:'大'+['一','二','三','四'][S.grade-1],l:'当前阶段',f:`路线完成 ${(S.collegeTasks[S.grade]||[]).length}/6`},
+  {ic:'target',c:'#0d9488',bg:'#ecfdf5',v:stage?`${stage.score}/${stage.max}`:'未测评',l:'本阶段达标测评',f:stage?`发现 ${stage.weak.length} 处不足`:'建议先做一次诊断'},
+  {ic:'game',c:'#d97706',bg:'#fffbeb',v:S.sim.done?'已通关':'未开始',l:'职场人物模拟',f:S.game.fam||'选一个岗位进入'}
+ ];
+ return `<div class="hero"><h2>${high?'把专业选择，建立在对真实职业的理解上':'把大学四年，走成一条清晰可验证的成长路线'}</h2>
+  <p>${high?'从四套测评出发，结合 200+ 专业、选科要求与位次数据，让"想象中的未来"和"真实的工作日常"对得上。':'按年级拆解任务与路线，用岗位情境和模拟实习验证方向，再用差距分析把反馈变成下一步行动。'}</p>
+  <div class="hero-actions"><button class="btn btn-primary" data-act="go" data-id="${high?'assessment':'roadmap'}">${icon('arrow')}${high?'开始自我测评':'查看我的路线'}</button>
+  <button class="btn btn-outline" data-act="go" data-id="${high?'compare':'sim'}">${high?'去填志愿':'进入职场模拟'}</button></div></div>
+  <div class="grid g3" style="margin-bottom:16px">${stats.map(s=>`<div class="card stat-card"><div class="stat-ico" style="background:${s.bg};color:${s.c}">${icon(s.ic)}</div>
+   <div><div class="stat-val">${esc(s.v)}</div><div class="stat-label">${esc(s.l)}</div><div class="stat-foot">${esc(s.f)}</div></div></div>`).join('')}</div>
+  <div class="grid g2"><div class="card"><div class="card-head"><h3>${icon('target')}${high?'高考探索路径':'大学成长路径'}</h3><span class="sub">${progress()}% 已完成</span></div>
+   <div class="card-pad" style="padding-top:4px">${steps.map((s,i)=>`<div class="step-item"><div class="step-num ${s.done?'done':''}">${s.done?'✓':i+1}</div>
+    <div class="step-body"><b>${s.t}</b><p>${s.d}</p></div><span class="step-tag ${s.done?'done':''}">${s.done?'已完成':'待探索'}</span></div>`).join('')}</div></div>
+   <div style="display:flex;flex-direction:column;gap:14px"><div class="ai-note"><b>${icon('spark')}AI 给你的当前判断</b><div>${S.quizDone
+    ?`你的兴趣以 <strong>${topTypes(2).map(x=>metaOf(x.k).name).join('、')}</strong> 为主，MBTI 倾向 <b>${mbtiType()}</b>。${high?'建议结合选科与位次，优先了解匹配度高的专业。':'这类倾向通常在需要自主判断与协作推进的岗位上更容易获得成就感。'}`
+    :'还没有你的测评画像。先完成四套测评（约 15 分钟），后面的专业推荐、岗位反馈和差距分析都会更贴合你。'}</div></div>
+   ${high?`<div class="card"><div class="card-head"><h3>${icon('book')}值得先看的专业</h3>
+    <button class="btn btn-soft btn-sm" data-act="go" data-id="majors">查看全部 ${icon('arrow')}</button></div>
+    <div class="card-pad" style="padding-top:4px">${recs.map(m=>`<div class="step-item"><div class="step-num" style="background:${m.color}18;color:${m.color}">${esc(m.name.slice(0,1))}</div>
+      <div class="step-body"><b>${esc(m.name)}</b><p>${esc(m.desc)}</p></div></div>`).join('')}</div></div>`
+   :`<div class="card"><div class="card-head"><h3>${icon('target')}本阶段诊断 · ${esc(path.name.split(' · ')[0])}</h3>
+      <button class="btn btn-soft btn-sm" data-act="go" data-id="roadmap">进入路线 ${icon('arrow')}</button></div>
+     <div class="card-pad" style="padding-top:10px">
+      ${stage?`<div style="display:flex;align-items:baseline;gap:7px;margin-bottom:4px"><b style="font-size:26px;font-weight:850;color:var(--primary);line-height:1">${stage.score}</b><span class="muted tiny">/ ${stage.max} 分 · 已答 ${stage.answered}/6 题</span></div>
+       <div class="bar" style="margin-bottom:12px"><i style="width:${stage.score/stage.max*100}%"></i></div>
+       ${stage.weak.length?`<div class="tiny muted" style="margin-bottom:8px">发现 <b style="color:var(--rose)">${stage.weak.length}</b> 处不足，优先处理：</div>
+        ${stage.weak.slice(0,2).map(w=>`<div class="weak-item" style="padding:9px 11px"><div class="wi-q">${esc(w.item.q)}</div><div class="wi-tip">${esc(w.item.tip)}</div></div>`).join('')}
+        <button class="btn btn-soft btn-sm" style="margin-top:6px" data-act="go" data-id="roadmap">查看全部建议 ${icon('arrow')}</button>`
+       :`<div class="ai-note" style="margin:0"><b>${icon('check')}阶段达标</b><div>六项都已做到，本阶段基础扎实。可以继续推进路线勾选或进入人物模拟。</div></div>`}`
+      :`<div class="ai-note" style="margin:0 0 12px"><b>${icon('info')}还没做阶段测评</b><div>用 6 道题快速诊断你在「${esc(path.name.split(' · ')[1])}」阶段的完成度，系统会自动找出不足并给出具体建议。</div></div>
+        <button class="btn btn-primary btn-sm" data-act="go" data-id="roadmap">去做阶段测评 ${icon('arrow')}</button>`}
+     </div></div>`}</div></div>`;
+}
+window.act_go=el=>go(el.dataset.id);
+
+/* ==================== 测评中心 ==================== */
+let quizTab='holland';
+const QUIZ_TABS=[['holland','霍兰德兴趣','18题'],['big5','大五人格','10题'],['mbti','MBTI 认知风格','8题'],['strengths','盖洛普优势','8题']];
+function renderAssessment(){
+ if(S.quizDone)return assessmentResult();
+ const set=quizTab,list=QUIZ[set];
+ let html=`<div class="page-head"><div class="eyebrow">Step 01 · Self Discovery</div><h1>天赋与性格测评</h1>
+  <p>四套测评看四件不同的事：兴趣看"愿意做什么"，大五看"稳定特质"，MBTI 看"认知风格"，优势看"天赋强项"。综合起来才立体。</p></div>
+  <div class="tabs">${QUIZ_TABS.map(([k,n,c])=>`<button class="${k===set?'on':''}" data-act="quizTab" data-tab="${k}">${n} · ${c}</button>`).join('')}</div>
+  <div class="ai-note" style="margin-bottom:14px"><b>${icon('info')}怎么答才准</b><div>按"你本来的样子"答，不是"理想中的自己"。接近中间分时别急着贴标签。测评是自我探索的参考，不是人生判决。</div></div>
+  <div class="grid g2" style="align-items:start">`;
+ let lastK='';
+ list.forEach((q,i)=>{const meta=metaOf(q[0]);const head=q[0]!==lastK?`<div style="grid-column:1/-1;display:flex;align-items:center;gap:7px;margin:8px 0 0"><span style="width:8px;height:8px;border-radius:3px;background:${meta.color||'#4f46e5'}"></span><b style="font-size:11.5px;color:${meta.color||'#4f46e5'}">${esc(meta.name)} · ${esc(meta.desc||'')}</b></div>`:'';lastK=q[0];
+  html+=head+`<div class="card q-card" style="margin:0"><div class="q-head"><b>${i+1}. ${esc(q[1])}</b><span class="q-dim">${esc(meta.name)}</span></div>
+   <div class="q-opts">${[1,2,3,4,5].map(v=>`<button class="q-opt ${S.quiz[set][i]===v?'on':''}" data-act="setAns" data-set="${set}" data-i="${i}" data-v="${v}">${['很不','不太','一般','比较','非常'][v-1]}</button>`).join('')}</div></div>`;});
+ const curIdx=QUIZ_TABS.findIndex(t=>t[0]===set),prev=QUIZ_TABS[curIdx-1],next=QUIZ_TABS[curIdx+1];
+ html+=`</div><div class="card quiz-bar"><div class="qb-info">已回答 <b>${totalAnswered()}</b> / 44 题 · 当前套件 ${answered(set)}/${list.length}</div>
+  <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end">
+   <button class="btn btn-ghost btn-sm" data-act="resetQuiz">清空重答</button>
+   ${prev?`<button class="btn btn-ghost btn-sm" data-act="quizTab" data-tab="${prev[0]}">↑ 上一套：${prev[1]}</button>`:''}
+   ${next?`<button class="btn btn-soft btn-sm" data-act="quizTab" data-tab="${next[0]}">下一套：${next[1]} ↓</button>`:''}
+   <button class="btn btn-primary" data-act="submitQuiz" ${totalAnswered()<44?'disabled':''}>${icon('spark')}生成我的画像</button></div></div>`;
+ return html;
+}
+function assessmentResult(){
+ const ir=dimScores('holland').sort((a,b)=>b.avg-a.avg),br=dimScores('big5'),sr=dimScores('strengths'),tops=ir.slice(0,3);
+ const mbti=mbtiType(),recs=recMajors(3);
+ const mbtiDesc={INTJ:'独立战略者，擅长构建长期体系',INTP:'逻辑 explorers，喜欢拆解原理',ENTJ:'目标驱动的推动者，善于组织资源',ENTP:'点子型辩论者，擅长发现新可能',
+  INFJ:'理想主义的洞察者，重视意义',INFP:'价值导向的追梦者，重视真实',ENFJ:'富有感染力的引导者，善于激发他人',ENFP:'热情的探索者，善于连接人与 idea',
+  ISTJ:'严谨可靠的执行者，重视规则',ISFJ:'细致负责的守护者，重视责任',ESTJ:'高效的组织者，重视秩序与结果',ESFJ:'热心的协调者，重视和谐',
+  ISTP:'冷静的实操者，擅长解决眼前问题',ISFP:'温和的审美者，重视体验',ESTP:'行动派的应变者，擅长现场决策',ESFP:' lively 的氛围制造者，享受当下'};
+ return `<div class="page-head"><div class="eyebrow">Step 01 · 你的画像</div><h1>测评结果：${esc(mbti)} · ${metaOf(tops[0].k).name}倾向</h1><p>四套测评交叉验证，比任何一个单一标签更可靠。</p></div>
+  <div class="result-hero"><div class="rh-title">${icon('spark')}一句话看懂你</div><p>你的兴趣以 <b>${tops.map(x=>metaOf(x.k).name).join('、')}</b> 为主；认知风格倾向 <b>${esc(mbti)}</b>（${esc(mbtiDesc[mbti]||'具有独特的工作风格')}）；
+  性格上 ${br.slice().sort((a,b)=>b.avg-a.avg).slice(0,2).map(x=>metaOf(x.k).name).join('、')} 突出；天赋优势集中在 <b>${sr.slice().sort((a,b)=>b.avg-a.avg)[0]?metaOf(sr.slice().sort((a,b)=>b.avg-a.avg)[0].k).name:''}</b> 领域。</p></div>
+  <div class="grid g2" style="margin-bottom:16px"><div class="card card-pad"><div class="sec-title">${icon('compass')}霍兰德兴趣结构</div>
+   <div class="radar-wrap">${radarSVG(RIASEC.map(x=>x.name),[{values:ir.map(x=>x.avg),color:'#4f46e5'}],290)}<div class="legend">${ir.map(x=>`<div class="legend-item"><span class="legend-dot" style="background:${metaOf(x.k).color}"></span><span style="width:52px">${metaOf(x.k).name}</span><b>${x.avg.toFixed(1)}</b></div>`).join('')}</div></div></div>
+   <div class="card card-pad"><div class="sec-title">${icon('chart')}大五人格 & 天赋优势</div>
+   <div class="tiny muted" style="margin-bottom:7px">大五人格（稳定性格特质）</div>${br.map(x=>`<div class="score-row"><div class="sr-name">${metaOf(x.k).name}</div><div class="bar"><i style="width:${x.avg/5*100}%;background:${metaOf(x.k).color}"></i></div><div class="sr-val">${x.avg.toFixed(1)}</div></div>`).join('')}
+   <div class="divider"></div><div class="tiny muted" style="margin-bottom:7px">盖洛普优势四领域（天赋强项）</div>${sr.map(x=>`<div class="score-row"><div class="sr-name">${metaOf(x.k).name}</div><div class="bar"><i style="width:${x.avg/5*100}%;background:${metaOf(x.k).color}"></i></div><div class="sr-val">${x.avg.toFixed(1)}</div></div>`).join('')}</div></div>
+  <div class="card"><div class="card-head"><h3>${icon('book')}与你更匹配的专业方向</h3><span class="sub">基于兴趣×岗位族匹配</span></div><div class="card-pad grid g3">
+   ${recs.map(m=>`<div style="border:1px solid var(--border);border-radius:10px;padding:13px"><div style="font-weight:800;font-size:13px">${esc(m.name)}</div>
+    <div class="tiny muted" style="margin:5px 0 9px;line-height:1.6">${esc(m.desc)}</div><div style="display:flex;gap:4px;flex-wrap:wrap"><span class="chip primary">${esc(m.cat)}</span><span class="chip teal">${esc(m.job)}</span></div>
+    <button class="btn btn-soft btn-sm" style="margin-top:10px" data-act="majorDetail" data-id="${m.id}">了解专业 ${icon('arrow')}</button></div>`).join('')}</div></div>
+  <div class="ai-note" style="margin-top:14px"><b>${icon('info')}科学使用提醒</b><div>MBTI 与九型适合当作聊天和反思的起点，不宜作为选专业的唯一依据；霍兰德对职业选择的参考价值更有研究支持。三套工具交叉一致的部分更可信，互相矛盾的部分值得再想想。</div></div>
+  <div style="margin-top:14px;display:flex;gap:8px"><button class="btn btn-ghost" data-act="retakeQuiz">${icon('reset')}重新测评</button>
+   <button class="btn btn-primary" data-act="go" data-id="${S.role==='high'?'majors':'roadmap'}">继续 ${icon('arrow')}</button></div>`;
+}
+window.act_quizTab=el=>{quizTab=el.dataset.tab;render();window.scrollTo({top:0,behavior:'smooth'});};
+window.act_setAns=el=>{S.quiz[el.dataset.set][+el.dataset.i]=+el.dataset.v;save();render();};
+window.act_resetQuiz=()=>{S.quiz={holland:{},big5:{},mbti:{},strengths:{}};save();render();toast('已清空作答');};
+window.act_retakeQuiz=()=>{S.quizDone=false;S.quiz={holland:{},big5:{},mbti:{},strengths:{}};quizTab='holland';save();render();};
+window.act_submitQuiz=()=>{if(totalAnswered()<44){toast('请先完成全部 44 道题');return;}S.quizDone=true;save();render();toast('画像已生成');};
+
+/* ==================== 专业探索 ==================== */
+let majorQuery='',majorCat='全部',majorSubj='全部';
+function renderMajors(){
+ const cats=['全部',...Array.from(new Set(MAJORS.map(m=>m.cat)))];
+ const list=MAJORS.filter(m=>(majorCat==='全部'||m.cat===majorCat)&&(majorSubj==='全部'||m.subj===majorSubj||m.subj==='不限')&&
+  (!majorQuery||[m.name,m.code,m.job,m.desc,m.cat].join(' ').toLowerCase().includes(majorQuery.toLowerCase())));
+ const high=S.role==='high';
+ return `<div class="page-head"><div class="eyebrow">${high?'Step 02':'College → Job'} · Major Explorer</div><h1>${high?'专业探索（全学科）':'专业 → 岗位地图'}</h1>
+  <p>覆盖 ${MAJORS.length} 个本科专业、12 大学科门类。${high?'每个专业都标注选科要求与对口岗位族，点击看详情。':'从你的专业出发，找到能对接的岗位族与实习方向。'}</p></div>
+  <div class="filter-bar"><div class="search-box">${icon('search')}<input id="majorSearch" placeholder="搜索专业、代码、岗位方向…" value="${esc(majorQuery)}"></div>
+   <div class="filter-chips"><button class="fchip ${majorSubj==='全部'?'on':''}" data-act="majorSubj" data-s="全部">全部选科</button>${['不限','物','物化'].map(s=>`<button class="fchip ${majorSubj===s?'on':''}" data-act="majorSubj" data-s="${s}">${s==='物'?'物理':s==='物化'?'物理+化学':'不限'}</button>`).join('')}</div></div>
+  <div class="filter-chips" style="margin-bottom:14px">${cats.map(c=>`<button class="fchip ${majorCat===c?'on':''}" data-act="majorCat" data-c="${esc(c)}">${esc(c)}</button>`).join('')}</div>
+  <div style="margin-bottom:10px;font-size:11.5px;color:var(--muted)">共 <b style="color:var(--text)">${list.length}</b> 个专业 · 已收藏 <b style="color:var(--text)">${S.favMajors.length}</b> 个</div>
+  ${list.length?`<div class="grid g4">${list.map(m=>{const fav=S.favMajors.includes(m.id),fam=familyOf(m.job);
+   return `<div class="card major-card" data-act="majorDetail" data-id="${m.id}"><div class="mc-top"><div class="mc-logo" style="background:${m.color}">${esc(m.name.slice(0,1))}</div>
+    <div><div class="mc-name">${esc(m.name)}</div><div class="mc-code">${m.code} · ${esc(m.cat)}</div></div></div>
+    <div class="mc-desc">${esc(m.desc)}</div><div class="mc-tags"><span class="chip">选科 ${esc(m.subj)}</span><span class="chip teal">${esc(m.job)}</span></div>
+    <div class="mc-foot"><span>${esc(fam)}</span><button class="btn btn-sm ${fav?'btn-soft':'btn-ghost'}" data-act="favMajor" data-id="${m.id}">${fav?'★ 已收藏':'☆ 收藏'}</button></div></div>`;}).join('')}</div>`:'<div class="card empty">没有匹配的专业，换个关键词或筛选条件</div>'}`;
+}
+window.act_majorCat=el=>{majorCat=el.dataset.c;render();};
+window.act_majorSubj=el=>{majorSubj=el.dataset.s;render();};
+window.act_favMajor=(el,e)=>{e.stopPropagation();const id=el.dataset.id;
+ S.favMajors=S.favMajors.includes(id)?S.favMajors.filter(x=>x!==id):[...S.favMajors,id];save();render();toast(S.favMajors.includes(id)?'已收藏':'已取消收藏');};
+window.act_majorDetail=el=>{const m=MAJORS.find(x=>x.id===el.dataset.id);if(!m)return;const d=majorDetailInfo(m),f=d.cdf;
+ openModal({title:m.name,sub:`专业代码 ${m.code} · ${m.cat} · 选科要求：${m.subj==='不限'?'不限':m.subj==='物'?'物理':'物理+化学'}`,
+  body:`<div class="info-grid">
+   <div class="info-box"><div class="ib-l">所属学科门类</div><div class="ib-v">${esc(m.cat)}</div></div>
+   <div class="info-box"><div class="ib-l">对口岗位族</div><div class="ib-v">${esc(m.job)}</div></div>
+   <div class="info-box"><div class="ib-l">对应实习方向</div><div class="ib-v">${esc(d.fam)}</div></div>
+   <div class="info-box"><div class="ib-l">选科要求</div><div class="ib-v">${m.subj==='不限'?'不限选科':m.subj==='物'?'物理':'物理+化学'}</div></div></div>
+   <p style="font-size:12.5px;line-height:1.8;color:#334155;margin-bottom:14px"><b>专业概述：</b>${esc(m.desc)}</p>
+   <div class="sec-title">${icon('book')}核心课程（学什么）</div><div class="tag-list" style="margin-bottom:14px">${d.courses.map(c=>`<span class="chip">${esc(c)}</span>`).join('')}</div>
+   <div class="sec-title">${icon('bag')}主要就业岗位（做什么）</div><ul class="dot-list" style="margin-bottom:14px">${d.jobs.map(j=>`<li>${esc(j)}</li>`).join('')}</ul>
+   <div class="sec-title">${icon('target')}需要的核心能力</div><div class="tag-list" style="margin-bottom:14px">${d.skills.map(s=>`<span class="chip teal">${esc(s)}</span>`).join('')}</div>
+   <div class="sec-title">${icon('map')}深造方向</div><p style="font-size:12px;color:#334155;line-height:1.8;margin-bottom:14px">${esc(d.grad)}</p>
+   <div class="sec-title">${icon('chart')}行业前景</div><div class="ai-note" style="margin-bottom:14px"><div>${esc(d.outlook)}</div></div>
+   <div class="sec-title">${icon('warn')}报考提示</div><ul class="dot-list" style="margin-bottom:14px">
+   <li>选科要求：<b>${m.subj==='不限'?'不限选科':m.subj==='物'?'物理':'物理+化学'}</b>，报考前务必以本省当年招生专业选考要求为准。</li>
+   <li>同一专业在不同院校的培养方向可能差异很大，请看目标院校的培养方案。</li>
+   <li>录取位次每年波动，请以近三年院校专业录取位次为主要参考；热门专业的录取分通常高于学校最低分。</li>
+   <li>可到「职场人物模拟」体验<b>${esc(d.fam)}</b>岗位的日常决策，检验自己是否真的适合。</li></ul>`,
+  foot:`<button class="btn btn-ghost" data-act="closeModal">关闭</button>${S.role==='high'?`<button class="btn btn-primary" data-act="addPlanFromMajor" data-id="${m.id}">加入志愿方案 ${icon('arrow')}</button>`:`<button class="btn btn-primary" data-act="goGame" data-fam="${esc(d.fam)}">去这个岗位实习 ${icon('arrow')}</button>`}`});};
+window.act_addPlanFromMajor=el=>{const m=MAJORS.find(x=>x.id===el.dataset.id);if(!m)return;
+ S.plans.push({id:'p'+Date.now(),name:'方案 '+String.fromCharCode(65+S.plans.length),school:'目标院校',major:m.name,rank:String(Math.round(S.rank*0.95)),city:'杭州',rate:'82',cost:'5500',match:4});
+ S.compareDone=true;save();closeModal();go('compare');toast('已加入志愿方案');};
+window.act_goGame=el=>{const fam=el.dataset.fam;
+ S.game={fam,day:0,stats:{energy:100,ability:40,reputation:50,resource:30,mood:70},log:[],answers:{},done:false,ending:'',achievements:[]};
+ S.sim={day:0,answers:{},dialogues:[],done:false,report:null};S.gapRole=fam;save();closeModal();go('sim');toast('职场人物模拟已开始');};
+window.after_majors=()=>{const inp=$('#majorSearch');if(inp)inp.addEventListener('input',e=>{majorQuery=e.target.value;const pos=e.target.selectionStart;
+ render();const ni=$('#majorSearch');if(ni){ni.focus();try{ni.setSelectionRange(pos,pos);}catch(err){}}});};
+
+/* ==================== 志愿填报 ==================== */
+const WEIGHT_META=[['interest','兴趣匹配'],['admit','录取把握'],['job','就业前景'],['city','城市发展'],['cost','经济成本']];
+const TIER_INFO={
+ '冲':{cls:'chong',label:'冲刺',desc:'往年位次优于你约10%以上，有挑战',chip:'rose'},
+ '稳':{cls:'wen',label:'稳妥',desc:'位次与你的排名接近，录取把握大',chip:'teal'},
+ '保':{cls:'bao',label:'保底',desc:'位次明显低于你，筑牢底线',chip:'blue'}
+};
+const CITY_SCORE={北京:88,上海:90,深圳:88,杭州:90,广州:85,成都:85,南京:84,武汉:80,西安:76,郑州:75,天津:82,重庆:80,苏州:84,青岛:80,长沙:79};
+function planMetrics(p){const r=+(p.rank||20000);
+ const admit=r<=S.rank*0.6?55:r<=S.rank*0.9?78:r<=S.rank*1.15?92:70;
+ const rate=+(p.rate||80),job=clamp(rate,40,100),city=CITY_SCORE[p.city]||75;
+ const cost=+(p.cost||5500)<=6000?95:(+(p.cost||5500)<=12000?80:(+(p.cost||5500)<=30000?55:35)),interest=(+(p.match||3))/5*100;
+ return{interest,admit,job,city,cost};}
+function planScore(p){const m=planMetrics(p),w=S.weights,sum=WEIGHT_META.reduce((a,[k])=>a+(w[k]||0),0)||1;
+ return WEIGHT_META.reduce((a,[k])=>a+m[k]*(w[k]||0),0)/sum;}
+function tierOf(rank){const ratio=rank/S.rank;return ratio<0.9?'冲':ratio<=1.15?'稳':'保';}
+function subjOK(m){return m.subj==='不限'||S.subjects.includes('物理')&&(m.subj==='物'||m.subj==='物化')||S.subjects.includes('物理')&&S.subjects.includes('化学')&&m.subj==='物化';}
+function renderCompare(){
+ const scored=S.plans.map(p=>({p,m:planMetrics(p),score:planScore(p),tier:p.tier||tierOf(+(p.rank||0))})).sort((a,b)=>a.m.admit-b.m.admit);
+ const best={};WEIGHT_META.forEach(([k])=>best[k]=Math.max(...scored.map(x=>x.m[k]),0));
+ const ranked=scored.slice().sort((a,b)=>b.score-a.score),top=ranked[0];
+ const mode=S.examMode;
+ const modes=['3+1+2','3+3'];
+ const subjPool=mode==='3+3'?['物理','历史','化学','生物','政治','地理']:['物理','历史','化学','生物','政治','地理'];
+ return `<div class="page-head"><div class="eyebrow">Step 03 · Gaokao Application</div><h1>志愿填报与方案对比</h1>
+  <p>参考高考志愿填报指南的核心逻辑：以位次为尺、先核对选科门槛、再搭冲锋稳保梯度、谨慎处理调剂。</p></div>
+  <div class="card" style="margin-bottom:16px"><div class="card-head"><h3>${icon('map')}报考基础信息</h3><span class="sub">数据仅作演示，请以省考试院官方发布为准</span></div>
+   <div class="card-pad"><div class="sec-title">选择省份</div><div class="province-grid">${PROVINCES.map(([n,m])=>`<button class="province-btn ${S.province===n?'on':''}" data-act="setProvince" data-p="${n}" data-m="${m}">${n}</button>`).join('')}</div>
+   <div class="divider"></div><div class="grid g3"><div class="field"><label>高考模式</label><select data-input="examMode">${modes.map(m=>`<option value="${m}" ${mode===m?'selected':''}>${m}</option>`).join('')}</select></div>
+    <div class="field"><label>高考分数</label><input type="number" data-input="score" value="${S.score}" placeholder="输入你的分数"></div>
+    <div class="field"><label>全省位次（填报核心依据）</label><input type="number" data-input="rank" value="${S.rank}"></div></div>
+   <div style="display:flex;gap:9px;align-items:center;flex-wrap:wrap;margin-top:10px">
+    <button class="btn btn-primary btn-sm" data-act="scoreToRank">${icon('spark')}用分数换算位次</button>
+    <span class="tiny muted">当前科类：<b style="color:var(--text)">${subjectTrack()}</b>${RANK_TABLE[S.province]&&RANK_TABLE[S.province][subjectTrack()]?' · <span style="color:var(--teal)">该省有真实分段表</span>':' · <span style="color:var(--amber)">按分数线估算</span>'} · <span style="color:var(--teal)">${admissionCount(S.province,subjectTrack())} 所院校有真实位次</span></span>
+   </div>
+   <div class="ai-note" style="margin-top:10px"><b>${icon('info')}分数怎么换算出位次</b><div>高考填志愿真正看的是<b>位次</b>，不是分数——每年试卷难度不同，同一分数对应位次会变。系统优先用真实一分一段表插值（当前仅河南有完整数据），其余省份按本科线估算、<b style="color:var(--rose)">中低分段误差可达数倍，务必用本省考试院官方一分一段表核对后再填报。</b>建议：能查到就<b>直接输入位次</b>。</div></div>
+   <div class="divider"></div><div class="sec-title">选科组合 ${mode==='3+1+2'?'（3+1+2：物理/历史二选一 + 4选2）':'（3+3：7选3）'}</div>
+   <div class="filter-chips" style="margin-bottom:9px">${subjPool.map(s=>`<button class="subject-btn ${S.subjects.includes(s)?'on':''}" data-act="toggleSubject" data-s="${s}">${s}</button>`).join('')}</div>
+   <div class="tiny muted">当前选科：<b style="color:var(--text)">${S.subjects.join(' + ')||'未选择'}</b> · ${mode==='3+1+2'?'首选科目物理/历史只能选一门':'从 7 科中任选 3 门'}</div></div></div>
+  <div class="grid g2" style="margin-bottom:16px;align-items:start"><div class="card"><div class="card-head"><h3>${icon('target')}权重与风险提示</h3></div><div class="card-pad">
+   ${WEIGHT_META.map(([k,n])=>`<div class="weight-row"><div class="wr-name">${n}</div><input type="range" min="0" max="50" step="5" value="${S.weights[k]}" data-input="weight" data-k="${k}"><div class="wr-val" id="wv_${k}">${S.weights[k]}</div></div>`).join('')}
+   <div class="divider"></div><div class="sec-title">${icon('warn')}填报避坑清单</div>
+   <div class="risk-item">${icon('warn')}<div><b>位次比分数可靠</b>：每年试卷难度不同，分数会波动，位次才是稳定标尺。</div></div>
+   <div class="risk-item">${icon('warn')}<div><b>核对选科门槛</b>：工科多要求物理、医学多要求物理+化学，选科不符直接无法投档。</div></div>
+   <div class="risk-item">${icon('warn')}<div><b>服从调剂</b>：院校专业组模式下，组内专业都能接受就勾服从，可大幅降低退档风险。</div></div>
+   <div class="risk-item">${icon('warn')}<div><b>梯度 2:5:3</b>：冲 20%、稳 50%、保 30%，志愿尽量填满，避免滑档。</div></div>
+   <div class="risk-item">${icon('warn')}<div><b>看招生章程</b>：体检、单科、语种、校区、中外合作学费都要逐条核对。</div></div>
+  </div></div>
+  <div class="card"><div class="card-head"><h3>${icon('scale')}AI 填报结论</h3></div><div class="card-pad">
+   ${top?`<div class="result-hero" style="margin-bottom:12px"><div class="rh-title">综合首选：${esc(top.p.name)} · ${esc(top.p.major)}</div><p>综合得分 <b>${top.score.toFixed(1)}</b>，录取把握属「${top.tier}」档。${ranked.length>1?`与次优相差 <b>${(top.score-ranked[1].score).toFixed(1)}</b> 分。`:''}</p></div>`:''}
+   <div class="sec-title">冲稳保梯度（按位次自动分层）</div>
+   ${['冲','稳','保'].map(t=>{const info=TIER_INFO[t],arr=scored.filter(x=>x.tier===t);
+    return `<div class="tier-band ${info.cls}"><div class="tier-head"><b>${info.label}志愿</b><span>${info.desc} · ${arr.length} 个</span></div>
+    <div style="font-size:11.5px">${arr.length?arr.map(x=>`<span class="chip" style="margin:2px 4px 2px 0">${esc(x.p.school)} · ${esc(x.p.major)} (${x.p.rank})</span>`).join(''):'<span class="muted tiny">暂无，建议补充</span>'}</div></div>`;}).join('')}
+   <div class="ai-note" style="margin-top:10px"><b>${icon('info')}数据说明</b><div>院校录取位次来自 2025 年公开录取结果或省考试院官方预估；仅覆盖部分院校、部分省份。「层次参考分」与学费为基于办学性质的参考值，非官方口径。填报前务必以院校招生网与省考试院为准。</div></div>
+  </div></div></div>
+  <div class="card" style="margin-bottom:16px"><div class="card-head"><h3>${icon('scale')}方案参数</h3>
+   <div style="display:flex;gap:7px"><button class="btn btn-primary btn-sm" data-act="autoPlans">${icon('spark')}一键生成志愿</button>
+   <button class="btn btn-soft btn-sm" data-act="addPlan">${icon('plus')}手动添加</button></div></div>
+   <div class="card-pad" style="padding-bottom:10px">
+    <div class="ai-note" style="margin-bottom:12px"><b>${icon('info')}按你的位次与选科生成</b><div>系统从 ${UNIVERSITIES.length} 所代表性高校中，<b>只用有真实录取位次数据的院校</b>（本省·本科类）严格按位次筛选，配出冲稳保梯度。当前真实位次数据主要覆盖<b>河南</b>（${admissionCount('河南','物理')} 所物理类 / ${admissionCount('河南','历史')} 所历史类）；无数据的省份/院校不会出现在推荐里，<b>绝不估算</b>。全国实际有 3167 所高校，本库为代表性样本，务必以省考试院数据核实。</div></div>
+    <div class="sec-title">${icon('target')}筛选院校范围 <span class="tiny muted" style="font-weight:400">（筛选后点一键生成）</span></div>
+    <div style="margin-bottom:8px"><div class="tiny muted" style="margin-bottom:5px">学校等次</div><div class="filter-chips">
+     ${['全部','985','211','双一流','省重点','中外合作','职业本科','高职专科','民办本科'].map(t=>`<button class="fchip ${S.tierFilter===t?'on':''}" data-act="setTierFilter" data-v="${t}">${t}</button>`).join('')}</div></div>
+    <div style="margin-bottom:8px"><div class="tiny muted" style="margin-bottom:5px">省份</div><div class="filter-chips">
+     ${['全部',...Array.from(new Set(UNIVERSITIES.map(u=>provOf(u.city))))].map(c=>`<button class="fchip ${S.provinceFilter===c?'on':''}" data-act="setProvinceFilter" data-v="${esc(c)}">${esc(c)}</button>`).join('')}</div></div>
+    <div><div class="tiny muted" style="margin-bottom:5px">院校类型</div><div class="filter-chips">
+     ${['全部',...Array.from(new Set(UNIVERSITIES.map(u=>u.type)))].map(t=>`<button class="fchip ${S.typeFilter===t?'on':''}" data-act="setTypeFilter" data-v="${t}">${t}</button>`).join('')}</div></div>
+    <div class="tiny muted" style="margin-top:10px">当前筛选：等次 <b style="color:var(--text)">${S.tierFilter}</b> · 省份 <b style="color:var(--text)">${S.provinceFilter}</b> · 类型 <b style="color:var(--text)">${S.typeFilter}</b> · 命中 <b style="color:var(--primary)">${filteredUniversities().length}</b> 所</div>
+   </div><div class="card-pad" style="padding-top:4px">
+   ${S.plans.map((p,i)=>{const dot=['#e11d48','#0d9488','#4f46e5','#d97706','#7c3aed'][i%5],t=p.tier||tierOf(+(p.rank||0)),
+    constOk=subjOK(MAJORS.find(m=>m.name===p.major)||{subj:'不限'});
+    return `<div class="plan-card"><div class="plan-head"><b><span class="plan-dot" style="background:${dot}"></span>${esc(p.name)} <span class="chip ${TIER_INFO[t].chip}">${t}</span> ${constOk?'<span class="chip">选科符合</span>':'<span class="chip rose">选科可能不符</span>'} ${p.auto?'<span class="chip violet">AI 生成</span>':''}</b>
+     <button class="btn btn-ghost btn-sm" data-act="delPlan" data-id="${p.id}">${icon('trash')}删除</button></div>
+    ${p.reason?`<div class="ai-note" style="margin-bottom:12px;padding:10px 12px"><b>${icon('spark')}为什么推荐这所学校和专业</b><div>${p.reason.split('；').map((s,k)=>`<div style="margin-top:3px">${k+1}. ${esc(s)}</div>`).join('')}</div></div>`:''}
+    <div class="field-grid"><div class="field"><label>方案名称</label><input data-input="plan" data-id="${p.id}" data-k="name" value="${esc(p.name)}"></div>
+     <div class="field"><label>院校</label><input data-input="plan" data-id="${p.id}" data-k="school" value="${esc(p.school)}"></div>
+     <div class="field"><label>专业</label><input data-input="plan" data-id="${p.id}" data-k="major" value="${esc(p.major)}"></div>
+     <div class="field"><label>往年录取位次</label><input type="number" data-input="plan" data-id="${p.id}" data-k="rank" value="${esc(p.rank)}"></div>
+     <div class="field"><label>城市</label><input data-input="plan" data-id="${p.id}" data-k="city" value="${esc(p.city)}"></div>
+     <div class="field"><label>层次参考分</label><input type="number" data-input="plan" data-id="${p.id}" data-k="rate" value="${esc(p.rate)}"></div>
+     <div class="field"><label>学费 元/年（约）</label><input type="number" data-input="plan" data-id="${p.id}" data-k="cost" value="${esc(p.cost)}"></div>
+     <div class="field"><label>兴趣匹配 1-5</label><input type="number" min="1" max="5" data-input="plan" data-id="${p.id}" data-k="match" value="${esc(p.match)}"></div></div></div>`;}).join('')||'<div class="empty">还没有方案，点击右上角添加</div>'}</div></div>
+  <div class="card"><div class="card-head"><h3>${icon('chart')}横向对比表</h3><span class="sub">绿色为该项最优</span></div><div style="overflow-x:auto"><table class="cmp-table"><thead><tr><th>维度</th>${scored.map(x=>`<th>${esc(x.p.name)}<div class="tiny muted">${esc(x.p.major)}</div></th>`).join('')}</tr></thead>
+   <tbody>${WEIGHT_META.map(([k,n])=>`<tr><td>${n} <span class="tiny muted">· 权重 ${S.weights[k]}</span></td>${scored.map(x=>`<td class="${x.m[k]===best[k]?'best':''}">${x.m[k].toFixed(0)}</td>`).join('')}</tr>`).join('')}
+   <tr style="background:var(--primary-soft)"><td><b>综合得分</b></td>${ranked.map((x,i)=>`<td><span class="rank-badge">${i+1}</span> <span class="score-big">${x.score.toFixed(1)}</span><div class="bar" style="margin-top:4px"><i style="width:${clamp(x.score,0,100)}%"></i></div></td>`).join('')}</tr></tbody></table></div></div>`;
+}
+window.act_setProvince=el=>{S.province=el.dataset.p;S.examMode=el.dataset.m;save();render();toast(`已切换到${S.province}（${S.examMode}）`);};
+window.act_toggleSubject=el=>{const s=el.dataset.s;
+ if(S.examMode==='3+1+2'&&(s==='物理'||s==='历史'))S.subjects=[s];
+ else{S.subjects=S.subjects.includes(s)?S.subjects.filter(x=>x!==s):[...S.subjects,s];if(S.subjects.length>3)S.subjects.shift();}
+ save();render();};
+window.act_addPlan=()=>{S.plans.push({id:'p'+Date.now(),name:'方案 '+String.fromCharCode(65+S.plans.length),school:'目标院校',major:'待填写专业',rank:String(S.rank),city:'郑州',rate:'82',cost:'5500',match:3});S.compareDone=true;save();render();toast('已添加方案');};
+window.act_setTierFilter=el=>{S.tierFilter=el.dataset.v;save();render();};
+window.act_setProvinceFilter=el=>{S.provinceFilter=el.dataset.v;save();render();};
+window.act_setTypeFilter=el=>{S.typeFilter=el.dataset.v;save();render();};
+window.act_autoPlans=()=>{
+ const plans=recommendPlans();
+ if(!plans.length){toast('当前筛选下无匹配院校，请放宽等次/省份筛选或检查位次');return;}
+ S.plans=plans;S.compareDone=true;save();render();
+ toast(`已生成 ${plans.length} 个志愿方案（冲稳保按位次分层，个数不限）`);
+};
+window.act_scoreToRank=()=>{
+ const sc=+S.score||0;
+ if(sc<=0||sc>750){toast('请输入有效分数（1-750）');return;}
+ const track=subjectTrack(),rank=scoreToRank(sc,S.province,track);
+ S.rank=rank;save();render();
+ const real=!!(RANK_TABLE[S.province]&&RANK_TABLE[S.province][track]);
+ openModal({title:`${sc} 分 → 约 ${rank.toLocaleString()} 名`,sub:`${S.province} · ${track}类 · ${real?'基于 2025 真实一分一段表插值':'基于本科线与考生规模估算'}`,
+  body:`<div class="ai-note"><b>${icon('spark')}换算说明</b><div>${real
+   ?`依据 ${S.province} 2025 年${track}类一分一段表，对相邻分数段做线性插值得到。位次比分数稳定，是填报的核心依据。`
+   :`${S.province}暂无内置真实分段表。系统按 ${S.province} 考生规模与近年本科线建立了估算模型，结果可能有偏差。`}</div></div>
+   <div class="divider"></div>
+   <div class="info-grid"><div class="info-box"><div class="ib-l">你的分数</div><div class="ib-v">${sc} 分</div></div>
+    <div class="info-box"><div class="ib-l">估算位次</div><div class="ib-v">约 ${rank.toLocaleString()} 名</div></div>
+    <div class="info-box"><div class="ib-l">科类</div><div class="ib-v">${track}</div></div>
+    <div class="info-box"><div class="ib-l">本科线（参考）</div><div class="ib-v">${((PROV_LINES[S.province]||{})[track]||{}).ben||'—'} 分</div></div></div>
+   <div class="risk-item" style="margin-top:6px">${icon('warn')}<div><b>一定要核对官方数据</b>：登录本省教育考试院下载最新一分一段表，用真实位次替换估算值，再生成志愿方案。</div></div>`,
+  foot:`<button class="btn btn-ghost" data-act="closeModal">稍后再说</button><button class="btn btn-primary" data-act="autoPlansFromModal">按此位次生成志愿 ${icon('arrow')}</button>`});
+};
+window.act_autoPlansFromModal=()=>{closeModal();window.act_autoPlans();};
+window.act_delPlan=el=>{S.plans=S.plans.filter(p=>p.id!==el.dataset.id);S.compareDone=true;save();render();toast('已删除方案');};
+
+/* ==================== 大学四年路线 + 阶段测评 ==================== */
+let stageMode=false,stageView='quiz';
+function renderStageQuiz(){
+ const sq=STAGE_QUIZ[S.grade],ans=(S.stageQuiz[S.grade]||{}).answers||{};
+ const answered=Object.keys(ans).length;
+ return `<div class="page-head"><div class="eyebrow">Stage Check · Year ${S.grade}</div><h1>${esc(sq.title)}</h1><p>${esc(sq.sub)}。三档作答：做到了 / 部分做到 / 还没做，测评后自动找出不足并给建议。</p></div>
+  <div class="stage-quiz-hero"><b>${icon('target')}大${['一','二','三','四'][S.grade-1]} · ${esc(sq.sub)}</b><div class="tiny" style="color:#4338ca;margin-top:5px">已答 ${answered} / ${sq.questions.length} 题</div></div>
+  ${sq.questions.map((q,i)=>`<div class="stage-q"><div class="sq-t">${i+1}. ${esc(q.q)}</div><div class="sq-hint">${esc(q.hint)}</div>
+   <div class="sq-opts">${[['做到',2],['部分',1],['还没',0]].map(([lab,v])=>`<button class="sq-opt ${ans[i]===v?'on':''}" data-v="${v}" data-act="stageAns" data-i="${i}">${lab}</button>`).join('')}</div></div>`).join('')}
+  <div class="card quiz-bar"><div class="qb-info">根据真实情况作答，结果只用于给你自己提建议</div>
+   <div style="display:flex;gap:8px"><button class="btn btn-ghost btn-sm" data-act="stageCancel">返回路线</button>
+   <button class="btn btn-primary" data-act="stageSubmit" ${answered<sq.questions.length?'disabled':''}>${icon('spark')}生成诊断</button></div></div>`;
+}
+function renderStageReport(){
+ const r=stageResultOf(S.grade),sq=STAGE_QUIZ[S.grade],pct=Math.round(r.score/r.max*100);
+ return `<div class="page-head"><div class="eyebrow">Stage Report · Year ${S.grade}</div><h1>阶段诊断报告</h1><p>基于 ${r.answered}/${sq.questions.length} 题的真实作答，找出本阶段最该补的短板。</p></div>
+  <div class="grid g2" style="margin-bottom:14px"><div class="card card-pad"><div class="sec-title">${icon('chart')}达标程度</div>
+   <div style="display:flex;align-items:baseline;gap:7px"><b style="font-size:34px;font-weight:850;color:var(--primary);line-height:1">${pct}%</b><span class="muted tiny">${r.score}/${r.max} 分</span></div>
+   <div class="bar" style="margin-top:11px"><i style="width:${pct}%"></i></div>
+   <div class="tiny muted" style="margin-top:9px">${pct>=85?'本阶段完成度高，可以把重心放到下一阶段的准备上。':pct>=60?'基础已建立，但有关键项没做到，建议优先补齐下面的不足。':'本阶段还有较多空白，不用焦虑——从最容易的一条开始，先动起来。'}</div></div>
+   <div class="card card-pad"><div class="sec-title">${icon('target')}下一步行动建议</div>
+    ${r.weak.length?r.weak.slice(0,3).map(w=>`<div class="weak-item"><div class="wi-q">${esc(w.item.q)}</div><div class="wi-tip">→ ${esc(w.item.tip)}</div></div>`).join(''):'<div class="ai-note" style="margin:0"><b>全部达标</b><div>六项都已做到，本阶段基础扎实。继续保持。</div></div>'}</div></div>
+  <div class="card"><div class="card-head"><h3>${icon('info')}完整作答回顾</h3><button class="btn btn-ghost btn-sm" data-act="stageRetake">重新测评</button></div>
+   <div class="card-pad">${sq.questions.map((q,i)=>{const v=(S.stageQuiz[S.grade].answers||{})[i];const lab=v===2?'做到':v===1?'部分':'还没';
+    return `<div class="step-item"><div class="step-num" style="background:${v===2?'var(--teal-soft)':v===1?'var(--amber-soft)':'var(--rose-soft)'};color:${v===2?'var(--teal)':v===1?'var(--amber)':'var(--rose)'}">${i+1}</div>
+     <div class="step-body"><b>${esc(q.q)}</b><p>${esc(q.hint)}</p></div><span class="step-tag">${lab}</span></div>`;}).join('')}</div></div>
+  <div style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap"><button class="btn btn-ghost" data-act="stageBack">返回路线</button>
+   <button class="btn btn-primary" data-act="go" data-id="sim">去职场人物模拟 ${icon('arrow')}</button>
+   <button class="btn btn-soft" data-act="go" data-id="gap">看能力差距</button></div>`;
+}
+function renderRoadmap(){
+ if(stageMode){return stageView==='report'?renderStageReport():renderStageQuiz();}
+ const path=COLLEGE_PATH[S.grade],done=S.collegeTasks[S.grade]||[],stage=stageResultOf(S.grade);
+ const stageBadge=stage?`<span class="chip ${stage.weak.length?'amber':'teal'}">测评 ${stage.score}/${stage.max} · ${stage.weak.length} 处待补</span>`:'<span class="chip rose">未做阶段测评</span>';
+ return `<div class="page-head"><div class="eyebrow">College Roadmap · Year ${S.grade}</div><h1>大学四年路线</h1><p>选年级 → 勾选关键行动 → 做阶段测评发现不足 → 把建议变成下一步。进度会同步到总览。</p></div>
+  <div class="roadmap-tabs">${[1,2,3,4].map(i=>{const st=stageResultOf(i),cnt=(S.collegeTasks[i]||[]).length;
+   return `<button class="roadmap-tab ${S.grade===i?'on':''}" data-act="setGrade" data-g="${i}">
+   <div class="rt-n">YEAR ${i}</div><div class="rt-t">大${['一','二','三','四'][i-1]}</div><div class="rt-s">行动 ${cnt}/6 · ${st?`测评 ${st.score}`:'未测评'}</div></button>`;}).join('')}</div>
+  <div class="grid g2" style="align-items:start"><div><div class="card card-pad"><div class="result-hero" style="margin-bottom:14px"><div class="rh-title">${icon('map')}${esc(path.name)}</div><p>${esc(path.intro)}</p></div>
+   <div class="sec-title">${icon('check')}关键行动（${done.length}/6 完成）</div>
+   ${path.tasks.map(t=>`<div class="task-item ${done.includes(t.id)?'done':''}" data-act="toggleTask" data-id="${t.id}">
+    <div class="task-check">${done.includes(t.id)?icon('check'):''}</div><div class="task-body"><b>${esc(t.t)}</b><p>${esc(t.d)}</p></div></div>`).join('')}</div></div>
+   <div style="display:flex;flex-direction:column;gap:14px"><div class="card card-pad"><div class="sec-title">${icon('target')}阶段达标测评 ${stageBadge}</div>
+    <p class="tiny muted" style="margin-bottom:11px">用 6 道题检验本阶段是否到位，系统自动找出不足并给具体建议。</p>
+    <button class="btn btn-primary btn-sm" data-act="stageStart">${stage?'重新测评':'开始阶段测评'} ${icon('arrow')}</button>
+    ${stage?`<div class="divider"></div><div class="tiny muted" style="margin-bottom:6px">上次诊断发现 ${stage.weak.length} 处不足：</div>
+     ${stage.weak.slice(0,2).map(w=>`<div class="weak-item" style="padding:9px 11px"><div class="wi-q">${esc(w.item.q)}</div><div class="wi-tip">→ ${esc(w.item.tip)}</div></div>`).join('')}`:''}</div>
+   <div class="card card-pad"><div class="sec-title">${icon('arrow')}三条主要发展路线</div>
+    ${path.paths.map(p=>`<div class="path-node"><b>${esc(p.t)}</b><p>${esc(p.d)}</p></div>`).join('')}
+    <div class="divider"></div><div class="ai-note"><b>${icon('spark')}AI 提醒</b><div>路线没有标准答案。每学期末回看：哪些行动真的做了？哪些一直没动？没动的原因是不重要还是太难？这比"选哪条路"更能说明问题。</div></div>
+    <div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap"><button class="btn btn-ghost btn-sm" data-act="go" data-id="assessment">重做人格测评</button>
+    <button class="btn btn-ghost btn-sm" data-act="go" data-id="sim">职场人物模拟</button><button class="btn btn-soft btn-sm" data-act="go" data-id="gap">看能力差距</button></div></div></div></div>`;
+}
+window.act_setGrade=el=>{S.grade=+el.dataset.g;stageMode=false;save();renderGrade();render();toast('已切换到大'+['一','二','三','四'][S.grade-1]);};
+window.act_toggleTask=el=>{const id=el.dataset.id,arr=S.collegeTasks[S.grade]||(S.collegeTasks[S.grade]=[]);
+ S.collegeTasks[S.grade]=arr.includes(id)?arr.filter(x=>x!==id):[...arr,id];save();render();};
+window.act_stageStart=()=>{stageMode=true;stageView='quiz';render();window.scrollTo({top:0,behavior:'smooth'});};
+window.act_stageAns=el=>{const g=S.grade,st=S.stageQuiz[g]||(S.stageQuiz[g]={answers:{}});
+ st.answers[+el.dataset.i]=+el.dataset.v;save();render();};
+window.act_stageSubmit=()=>{const sq=STAGE_QUIZ[S.grade],a=(S.stageQuiz[S.grade]||{}).answers||{};
+ if(Object.keys(a).length<sq.questions.length){toast('请先完成全部 6 题');return;}save();stageView='report';render();toast('阶段诊断已生成');};
+window.act_stageRetake=()=>{S.stageQuiz[S.grade]={answers:{}};save();stageMode=true;stageView='quiz';render();};
+window.act_stageCancel=()=>{stageMode=false;render();};
+window.act_stageBack=()=>{stageMode=false;render();};
+
+/* ==================== 职场人物模拟（情境 + 实习融合） ==================== */
+const SIM_DAYS=5;
+function simEvents(fam){
+ const ge=GAME_EVENTS[fam]||GAME_EVENTS['运营'];
+ /* 从岗位族事件与通用情境中挑 5 个，形成连续剧情 */
+ const pool=[];
+ ge.forEach(e=>pool.push({title:e.title,text:e.text,tag:e.tag,opts:e.opts.map(o=>({t:o.t,d:'',score:o.e.ability>=6?5:o.e.ability>=3?3:o.e.ability<0?1:2,e:o.e,fb:o.fb,tags:Object.keys(o.e).map(k=>({energy:'抗压适应',ability:'专业技能',reputation:'沟通表达',resource:'资源意识',mood:'情绪稳定'}[k]))}))}));
+ SCENARIOS.slice(0,3).forEach(s=>pool.push({title:s.tag+'：'+s.role,text:s.text,tag:s.tag,opts:s.choices.map(c=>({t:c.t,d:c.d,score:c.score,e:{ability:c.score>=4?6:c.score>=3?2:-4,reputation:c.score>=4?6:c.score>=3?0:-6,mood:c.score>=4?4:0},fb:c.fb,tags:c.tags}))}));
+ return pool.slice(0,SIM_DAYS);
+}
+function simSceneInfo(){return FAM_NPCS[S.game.fam]||FAM_NPCS['运营'];}
+function renderSim(){
+ const g=S.game;
+ if(!g.fam){
+  return `<div class="page-head"><div class="eyebrow">Career Sim · Life Simulation</div><h1>职场人物模拟</h1>
+   <p>不再只是读文字做题：你会进入一个岗位，和主管、同事、客户对话，每次回应都会改变属性与关系，5 天走向不同结局。情境判断与虚拟实习在这里合并了。</p></div>
+   <div class="card card-pad"><div class="sec-title">${icon('game')}选择要进入的职场</div>
+    <div class="grid g3">${Object.keys(JOB_FAMILIES).map(f=>{const d=JOB_FAMILIES[f],info=FAM_NPCS[f];
+     return `<button class="card major-card" style="text-align:left" data-act="startSim" data-fam="${f}">
+      <div class="mc-top"><div class="mc-logo" style="background:${d.color}">${d.icon}</div><div><div class="mc-name">${f}</div><div class="mc-code">${d.skills.length} 项核心能力</div></div></div>
+      <div class="mc-desc">${esc(d.desc)}</div><div class="mc-tags"><span class="chip">${esc(NPCS[info.lead].name)} 带教</span><span class="chip teal">5 天剧情</span></div>
+      <div class="mc-foot"><span>${esc(info.scene)}</span><span style="color:${d.color}">${icon('arrow')}</span></div></button>`;}).join('')}</div></div>
+   <div class="ai-note" style="margin-top:14px"><b>${icon('info')}这次有什么不同</b><div>每个事件都有 NPC 出场和台词，你要在对话中做选择。选择会即时改变精力/能力/口碑/资源/心情，NPC 也会有不同反应。最后生成带人物反馈的实习报告。</div></div>`;
+ }
+ if(g.done)return simReport();
+ const ev=simEvents(g.fam)[g.day],info=simSceneInfo(),npcKey=simNpcFor(ev),npc=NPCS[npcKey];
+ const lines=SIM_LINES[ev.tag]||SIM_LINES['默认'];
+ const st=[['energy','精力','#e11d48'],['ability','能力','#4f46e5'],['reputation','口碑','#0d9488'],['resource','资源','#d97706'],['mood','心情','#8b5cf6']];
+  const answered=g.answers[g.day],ch=answered!==undefined?ev.opts[answered]:null;
+  let dialogue=`<div class="sim-msg"><div class="sim-avatar" style="background:${npc.color}">${esc(npc.emoji)}</div>
+   <div><div class="sim-name">${esc(npc.name)} · ${esc(npc.role)}</div><div class="sim-bubble"><div class="sim-text">${esc(lines[0])}</div></div></div></div>
+   <div class="sim-msg"><div class="sim-avatar" style="background:${npc.color}">${esc(npc.emoji)}</div>
+   <div><div class="sim-name">${esc(npc.name)}</div><div class="sim-bubble"><div class="sim-text">${esc(ev.text)}</div></div></div></div>`;
+  if(answered!==undefined){
+   const mood=ch.score>=5?'good':ch.score>=3?'mid':'bad';
+  dialogue+=`<div class="sim-msg me"><div class="sim-avatar" style="background:var(--primary)">我</div>
+   <div><div class="sim-name">你的回应</div><div class="sim-bubble"><div class="sim-text">${esc(ch.t)}</div></div></div></div>
+   <div class="sim-msg"><div class="sim-avatar" style="background:${npc.color}">${esc(npc.emoji)}</div>
+   <div><div class="sim-name">${esc(npc.name)}的反应</div><div class="sim-bubble"><div class="sim-text">${esc(ch.fb)}</div><div class="sim-mood">${esc(npc.name)} ${esc(npc.moodWords[mood])}</div></div></div></div>`;
+ }
+ return `<div class="page-head"><div class="eyebrow">Career Sim · Day ${g.day+1}/${SIM_DAYS}</div><h1>${esc(g.fam)} · 人物模拟</h1>
+  <p>场景：${esc(info.scene)} · 你的每一次回应都会被NPC记住，并改变属性。</p></div>
+  <div class="sim-progress">${Array.from({length:SIM_DAYS},(_,i)=>`<span class="sim-day-dot ${i<g.day?'done':i===g.day?'now':''}"></span>`).join('')}<span class="tiny muted" style="margin-left:8px;white-space:nowrap">第 ${g.day+1} 天</span></div>
+  <div class="game-shell"><div class="card game-panel">
+   <div class="game-avatar" style="background:var(--primary)">我</div><div class="game-name">实习生 · 你</div><div class="game-role">${esc(g.fam)} · Day ${g.day+1}</div>
+   ${st.map(([k,n,c])=>`<div class="stat-line"><div class="sl-top"><b>${n}</b><span>${g.stats[k]}</span></div><div class="stat-bar"><i style="width:${clamp(g.stats[k],0,100)}%;background:${c}"></i></div></div>`).join('')}
+   <div class="divider"></div><div class="tiny muted" style="margin-bottom:7px">在场人物</div><div class="sim-cast">
+    ${[npcKey,info.support,info.lead].filter((v,i,a)=>a.indexOf(v)===i).map(k=>{const p=NPCS[k];
+     return `<div class="cast-chip"><div class="sim-avatar" style="background:${p.color}">${esc(p.emoji)}</div><div><b>${esc(p.name)}</b><span>${esc(p.role)}</span></div></div>`;}).join('')}</div>
+   <div class="divider"></div><div class="tiny muted" style="margin-bottom:6px">成就</div><div>${g.achievements.length?g.achievements.map(a=>`<span class="achievement">✦ ${esc(a)}</span>`).join(''):'<span class="tiny muted">暂无</span>'}</div>
+   <div class="divider"></div><div class="sec-title">${icon('clock')}实习日志</div><div class="game-log">${g.log.length?g.log.slice().reverse().map(l=>`<div>${esc(l)}</div>`).join(''):'<div class="muted">还没有记录</div>'}</div></div>
+  <div><div class="sim-stage"><div class="sim-scene">${icon('spark')} DAY ${g.day+1} · ${esc(info.scene)}</div>
+   <div class="sim-open">${esc(info.open)}</div><div class="sim-dialogs">${dialogue}</div>
+   ${answered===undefined?`<div class="event-options" style="margin-top:15px">${ev.opts.map((o,i)=>`<button class="choice" data-act="simAnswer" data-i="${i}"><div class="choice-key">${String.fromCharCode(65+i)}</div><div class="choice-body"><b>${esc(o.t)}</b>${o.d?`<span>${esc(o.d)}</span>`:''}</div></button>`).join('')}</div>`
+   :`<div class="sim-reaction"><b>${icon('spark')}本次选择的影响</b><div style="margin-top:4px">${esc(ch.fb)}</div>
+      <div class="delta-row">${Object.keys(ch.e).map(k=>`<span class="delta ${ch.e[k]>=0?'up':'down'}">${({energy:'精力',ability:'能力',reputation:'口碑',resource:'资源',mood:'心情'}[k])} ${ch.e[k]>=0?'+':''}${ch.e[k]}</span>`).join('')}</div></div>
+      <div style="margin-top:13px;display:flex;justify-content:flex-end"><button class="btn btn-primary" data-act="simNext">${g.day===SIM_DAYS-1?'查看实习报告':'进入下一天'} ${icon('arrow')}</button></div>`}
+  </div></div></div>`;
+}
+function simReport(){const g=S.game,avg=(g.stats.ability+g.stats.reputation+g.stats.resource)/3,info=simSceneInfo();
+ const chatCount=Object.keys(g.answers).length,tags={};
+ simEvents(g.fam).forEach((ev,i)=>{const a=g.answers[i];if(a!==undefined)ev.opts[a].tags.forEach(t=>tags[t]=(tags[t]||0)+1);});
+ const top=Object.entries(tags).sort((a,b)=>b[1]-a[1]).slice(0,5);
+ return `<div class="page-head"><div class="eyebrow">Career Sim · Final Report</div><h1>实习报告：${esc(g.ending)}</h1><p>你在「${esc(info.scene)}」度过了 ${SIM_DAYS} 天，和 ${Object.keys(NPCS).length} 位角色打了交道。这是你的成长画像。</p></div>
+  <div class="grid g2" style="margin-bottom:14px"><div class="card card-pad"><div class="sec-title">${icon('chart')}最终属性与 NPC 印象</div>
+   <div style="display:flex;align-items:baseline;gap:7px"><b style="font-size:32px;font-weight:850;color:var(--primary);line-height:1">${avg.toFixed(0)}</b><span class="muted tiny">综合评级 / 100</span></div>
+   ${[['energy','精力','#e11d48'],['ability','能力','#4f46e5'],['reputation','口碑','#0d9488'],['resource','资源','#d97706'],['mood','心情','#8b5cf6']].map(([k,n,c])=>`<div class="score-row" style="margin-top:7px"><div class="sr-name">${n}</div><div class="bar"><i style="width:${g.stats[k]}%;background:${c}"></i></div><div class="sr-val">${g.stats[k]}</div></div>`).join('')}
+   <div class="divider"></div><div class="sim-cast">${[info.lead,info.support,info.client].map(k=>{const p=NPCS[k],mood=g.stats.reputation>=70?'good':g.stats.reputation>=50?'mid':'bad';
+    return `<div class="cast-chip"><div class="sim-avatar" style="background:${p.color}">${esc(p.emoji)}</div><div><b>${esc(p.name)}</b><span>${esc(p.moodWords[mood])}</span></div></div>`;}).join('')}</div></div>
+   <div class="card card-pad"><div class="sec-title">${icon('spark')}AI 实习评语</div><div class="ai-note" style="border:none;background:transparent;color:inherit"><div style="color:#3730a3">
+    ${g.ending==='体力透支'?'你在关键时刻没有守住精力底线。真实职场里"可持续"比"一次性拼尽"更重要，下次试试更早求助和分工。':
+     g.ending==='优秀实习生'?`你在 ${esc(g.fam)} 岗位上展现了成熟判断：既关注结果，也照顾协作关系，NPC 们对你的评价都很高。这类表现通常对应高转正率。`:
+     g.ending==='顺利通关'?`你完成了 ${esc(g.fam)} 岗位实习，处理过关键事件，也有提升空间。看看日志里哪些选择带来了负面属性。`:
+     '这次实习不太顺利。模拟的价值就是让你在真实代价发生前看到问题。'}
+    <br><br><b>你的高频能力标签</b>：${top.length?top.map(x=>x[0]).join('、'):'暂无'}
+    <br><br><b>下一步</b>：到"能力差距分析"把这次表现和 ${esc(g.fam)} 岗位要求做量化对比。</div></div>
+    <div style="margin-top:12px">${g.achievements.length?g.achievements.map(a=>`<span class="achievement">✦ ${esc(a)}</span>`).join(''):'<span class="tiny muted">本次未解锁成就</span>'}</div></div></div>
+  <div class="card"><div class="card-head"><h3>${icon('clock')}五天对话日志</h3><span class="sub">${chatCount} 次关键回应</span></div><div class="card-pad game-log" style="max-height:none">${g.log.map(l=>`<div>${esc(l)}</div>`).join('')}</div></div>
+  <div style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap"><button class="btn btn-ghost" data-act="simRestart">${icon('reset')}换岗位重来</button>
+   <button class="btn btn-primary" data-act="go" data-id="gap">去做差距分析 ${icon('arrow')}</button></div>`;
+}
+window.act_startSim=el=>{const fam=el.dataset.fam;
+ S.game={fam,day:0,stats:{energy:100,ability:40,reputation:50,resource:30,mood:70},log:[],answers:{},done:false,ending:'',achievements:[]};
+ S.sim={day:0,answers:{},dialogues:[],done:false,report:null};S.gapRole=fam;save();render();toast('欢迎入职，你的第一天开始了');};
+window.act_simAnswer=el=>{const g=S.game,ev=simEvents(g.fam)[g.day],o=ev.opts[+el.dataset.i];
+ Object.keys(o.e).forEach(k=>g.stats[k]=clamp(g.stats[k]+o.e[k],0,100));
+ const npc=NPCS[simNpcFor(ev)],mood=o.score>=5?'满意':o.score>=3?'若有所思':'不太高兴';
+ g.answers[g.day]=+el.dataset.i;g.log.push(`Day ${g.day+1} · 你对${npc.name}说："${o.t}" —— ${npc.name}${mood}。`);
+ if(g.stats.reputation>=75&&!g.achievements.includes('口碑之星'))g.achievements.push('口碑之星');
+ if(g.stats.ability>=75&&!g.achievements.includes('能力飙升'))g.achievements.push('能力飙升');
+ if(g.stats.resource>=60&&!g.achievements.includes('资源高手'))g.achievements.push('资源高手');
+ if(o.score>=5&&!g.achievements.includes('高光时刻'))g.achievements.push('高光时刻');
+ save();render();};
+window.act_simNext=()=>{const g=S.game;g.day++;
+ if(g.stats.energy<=0||g.day>=SIM_DAYS){g.done=true;const avg=(g.stats.ability+g.stats.reputation+g.stats.resource)/3;
+  g.ending=g.stats.energy<=0?'体力透支':avg>=75?'优秀实习生':avg>=58?'顺利通关':'勉强及格';
+  S.sim.done=true;S.sim.report=g.ending;}
+ save();render();if(g.done)toast('实习结束，报告已生成');};
+window.act_simRestart=()=>{S.game.fam='';S.sim={day:0,answers:{},dialogues:[],done:false,report:null};save();render();};
+/* 兼容旧的调用入口 */
+window.act_startGame=window.act_startSim;
+window.act_gameChoice=window.act_simAnswer;
+window.act_restartGame=window.act_simRestart;
+
+/* ==================== 能力差距分析（联动） ==================== */
+function gapResult(target,cur){const gaps=SKILLS.map((s,i)=>({s,i,gap:target[i]-cur[i]})).sort((a,b)=>b.gap-a.gap);
+ return `<div class="card card-pad"><div class="sec-title">${icon('chart')}能力差距清单</div>${gaps.map(g=>`<div class="gap-item" style="display:flex;gap:11px;padding:12px;border:1px solid var(--border);border-radius:10px;margin-bottom:9px">
+  <div style="width:34px;height:34px;border-radius:9px;display:grid;place-items:center;flex:0 0 34px;font-weight:800;font-size:11.5px;background:${g.gap>=3?'var(--rose-soft)':g.gap>=2?'var(--amber-soft)':'var(--teal-soft)'};color:${g.gap>=3?'var(--rose)':g.gap>=2?'var(--amber)':'var(--teal)'}">${g.gap>0?'-'+g.gap:'✓'}</div>
+  <div style="flex:1"><b style="font-size:12.5px">${g.s}</b><p class="tiny muted" style="margin:3px 0 7px">当前 ${cur[g.i]} / 目标 ${target[g.i]} ${g.gap<=0?'· 已达标':'· 建议补齐 '+g.gap+' 级'}</p>
+   <div style="display:flex;gap:5px;flex-wrap:wrap">${SKILL_TIPS[g.s].map(t=>`<span class="gap-act chip">${esc(t)}</span>`).join('')}</div></div></div>`).join('')}</div>`;}
+function blendedSkills(){const base=S.gapSkills.slice(),fam=S.game.fam;
+ if(fam&&S.game.log.length){const evBoost=clamp(Math.round((S.game.stats.ability-40)/12),0,2);base[5]=clamp(base[5]+evBoost,1,5);
+  const repBoost=clamp(Math.round((S.game.stats.reputation-50)/18),0,2);base[0]=clamp(base[0]+repBoost,1,5);}
+ const scEntries=Object.entries(S.scenarioAnswers);if(scEntries.length){const cnt=scEntries.filter(([id,i])=>SCENARIOS.find(x=>x.id===id)?.choices[i]?.score>=5).length;
+  if(cnt>0)base[2]=clamp(base[2]+1,1,5);}
+ return base;}
+function renderGap(){const target=ROLE_TARGET[S.gapRole]||ROLE_TARGET['数据分析'],cur=blendedSkills();
+ const gaps=SKILLS.map((s,i)=>target[i]-cur[i]),biggest=SKILLS[gaps.indexOf(Math.max(...gaps))];
+ return `<div class="page-head"><div class="eyebrow">Step 06 · Skill Gap</div><h1>能力差距分析</h1><p>当前水平综合了你的自评、情境模拟与虚拟实习表现，再与目标岗位要求对标。</p></div>
+ <div class="grid g2" style="align-items:start;margin-bottom:14px"><div class="card"><div class="card-head"><h3>${icon('target')}目标岗位与自评</h3></div><div class="card-pad">
+  <div class="field"><label>目标岗位族</label><select data-input="gapRole">${Object.keys(ROLE_TARGET).map(r=>`<option value="${r}" ${r===S.gapRole?'selected':''}>${r}</option>`).join('')}</select></div>
+  <div class="ai-note" style="margin-top:12px"><b>${icon('info')}数据来源</b><div>${S.game.fam?`已纳入「${esc(S.game.fam)}」虚拟实习表现；`:''}${Object.keys(S.scenarioAnswers).length?`已纳入 ${Object.keys(S.scenarioAnswers).length} 个情境模拟反馈；`:''}其余为你的手动自评。打分口径：1=没接触，3=需协助，5=能独立并指导他人。</div></div>
+  <div class="divider"></div>${SKILLS.map((s,i)=>`<div class="skill-row" style="padding:10px 0;border-bottom:1px dashed var(--border)"><div class="skill-top" style="display:flex;justify-content:space-between;margin-bottom:5px"><b style="font-size:12px">${s}</b><span class="tiny muted">当前 ${S.gapSkills[i]} / 目标 ${target[i]}</span></div>
+   <input type="range" min="1" max="5" step="1" value="${S.gapSkills[i]}" data-input="gapSkill" data-i="${i}" style="width:100%;accent-color:var(--primary)"></div>`).join('')}</div></div>
+  <div style="display:flex;flex-direction:column;gap:14px"><div class="card card-pad"><div class="sec-title">${icon('chart')}现状 vs 岗位要求</div>
+   <div class="radar-wrap">${radarSVG(SKILLS,[{values:cur,color:'#4f46e5'},{values:target,color:'#0d9488'}],300)}<div class="legend"><div class="legend-item"><span class="legend-dot" style="background:#4f46e5"></span>综合当前水平</div><div class="legend-item"><span class="legend-dot" style="background:#0d9488"></span>${esc(S.gapRole)} 要求</div></div></div></div>
+   <div class="ai-note"><b>${icon('spark')}AI 优先级建议</b><div>最大差距在 <b>${biggest}</b>。${gaps.filter(g=>g>=3).length?`有 ${gaps.filter(g=>g>=3).length} 项差距在 3 级以上，建议先集中补 1 项，而不是同时铺开。`:'各项差距较均衡，可按兴趣挑一项做深。'}
+   ${S.role==='high'?'选专业时，也可以对照目标专业的核心能力列，看看哪些差距是专业训练能补上的。':S.grade<=2?'大一大二试错成本低，现在补技能性价比最高。':'大三大四时间紧，优先补与目标岗位直接相关的高权重能力。'}</div></div></div></div>
+ ${gapResult(target,cur)}
+ <div style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap">
+  <button class="btn btn-ghost" data-act="gapReset">${icon('reset')}恢复默认评分</button>
+  <button class="btn btn-primary" data-act="gapFinish">${icon('check')}保存差距报告</button>
+  ${S.gapDone?`<button class="btn btn-soft" data-act="previewGapReport">${icon('book')}查看/导出报告</button>`:''}</div>
+ ${S.gapDone?`<div class="ai-note" style="margin-top:12px"><b>${icon('check')}报告已保存</b><div>你可以把这份报告导出成 HTML 文件，下载后直接在浏览器打开观看或分享。报告含画像、雷达图、8 项差距清单与行动建议。</div></div>`:''}`;
+}
+window.act_gapReset=()=>{S.gapSkills=[2,2,3,2,3,2,3,2];S.gapDone=false;save();render();toast('已恢复默认');};
+
+/* 生成独立可打开的 HTML 差距报告 */
+function buildGapReportHTML(){
+ const target=ROLE_TARGET[S.gapRole]||ROLE_TARGET['数据分析'],cur=blendedSkills();
+ const gaps=SKILLS.map((s,i)=>({s,i,gap:target[i]-cur[i],cur:cur[i],tgt:target[i]})).sort((a,b)=>b.gap-a.gap);
+ const pct=Math.round(cur.reduce((a,b)=>a+b,0)/target.reduce((a,b)=>a+b,0)*100);
+ const date=new Date().toLocaleString('zh-CN');
+ const svg=radarSVG(SKILLS,[{values:cur,color:'#4f46e5'},{values:target,color:'#0d9488'}],340);
+ const rows=gaps.map(g=>`<tr>
+  <td><b>${esc(g.s)}</b></td><td style="text-align:center">${g.cur}</td><td style="text-align:center">${g.tgt}</td>
+  <td><span style="display:inline-block;padding:2px 10px;border-radius:20px;font-weight:700;font-size:12px;background:${g.gap>=3?'#fff1f2':g.gap>=2?'#fffbeb':'#ecfdf5'};color:${g.gap>=3?'#e11d48':g.gap>=2?'#d97706':'#0d9488'}">${g.gap>0?'差 '+g.gap+' 级':'已达标'}</span></td>
+  <td style="font-size:13px;color:#64748b">${SKILL_TIPS[g.s].map(esc).join('；')}</td></tr>`).join('');
+ const identity=S.role==='high'?'高中 · 探索专业':'大学 · 大'+['一','二','三','四'][S.grade-1];
+ const quizLine=S.quizDone?`MBTI ${mbtiType()} · 兴趣倾向 ${topTypes(2).map(x=>metaOf(x.k).name).join('、')}`:'尚未完成测评';
+ const simLine=S.game.fam?`已完成「${esc(S.game.fam)}」岗位模拟 · 结局「${esc(S.game.ending||'进行中')}」`:'尚未完成岗位模拟';
+ return `<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>知途 · 能力差距报告</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#f4f6fb;color:#1e293b;line-height:1.7;padding:32px}
+.wrap{max-width:900px;margin:0 auto}.hero{background:linear-gradient(120deg,#312e81,#4f46e5 55%,#6d28d9);color:#fff;border-radius:16px;padding:28px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:240px;height:240px;border-radius:50%;right:-60px;top:-100px;background:radial-gradient(circle,rgba(255,255,255,.18),transparent 70%)}
+.hero h1{font-size:24px;font-weight:800;position:relative}.hero p{color:#e0e7ff;margin-top:6px;font-size:13px;position:relative}
+.card{background:#fff;border:1px solid #e6eaf2;border-radius:14px;padding:22px;margin-top:18px;box-shadow:0 2px 10px rgba(16,24,40,.05)}
+h2{font-size:16px;font-weight:800;margin-bottom:14px;display:flex;align-items:center;gap:8px}.badge{font-size:11px;background:#eef2ff;color:#4f46e5;padding:3px 10px;border-radius:20px;font-weight:700}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:center}
+.stat{display:flex;align-items:baseline;gap:8px}.stat b{font-size:40px;font-weight:850;color:#4f46e5;line-height:1}.stat span{color:#64748b;font-size:13px}
+.bar{height:8px;background:#e6eaf2;border-radius:8px;overflow:hidden;margin-top:12px}.bar>i{display:block;height:100%;background:linear-gradient(90deg,#4f46e5,#818cf8);border-radius:8px}
+table{width:100%;border-collapse:collapse;font-size:13px;margin-top:8px}th,td{padding:11px 10px;text-align:left;border-bottom:1px solid #e6eaf2;vertical-align:top}th{background:#f8fafc;font-size:12px;color:#64748b}
+.note{background:#f5f3ff;border:1px solid #dfe4ff;border-radius:11px;padding:15px;color:#3730a3;font-size:13px;line-height:1.9}
+.meta{font-size:12px;color:#64748b;margin-top:10px}.footer{text-align:center;color:#94a3b8;font-size:11px;margin:26px 0 8px}
+@media(max-width:700px){.g2{grid-template-columns:1fr}body{padding:16px}table{font-size:11px}}
+</style></head><body><div class="wrap">
+<div class="hero"><h1>知途 · 能力差距报告</h1><p>目标岗位：${esc(S.gapRole)} · 生成于 ${date}</p></div>
+<div class="card"><h2>① 你的画像 <span class="badge">${identity}</span></h2>
+ <div class="meta">兴趣与性格：${esc(quizLine)}<br>职场模拟：${simLine}<br>目标岗位：${esc(S.gapRole)}</div></div>
+<div class="card"><h2>② 能力对标雷达图</h2><div class="g2">
+ <div>${svg}</div>
+ <div><div class="stat"><b>${pct}%</b><span>综合达成度</span></div><div class="bar"><i style="width:${pct}%"></i></div>
+  <div class="note" style="margin-top:16px">雷达图中，<b style="color:#4f46e5">蓝线</b>是你的当前水平，<b style="color:#0d9488">绿线</b>是「${esc(S.gapRole)}」岗位要求。差距越大，越值得优先补齐。</div></div>
+ </div></div>
+<div class="card"><h2>③ 能力差距清单与行动建议</h2>
+ <table><thead><tr><th>能力项</th><th style="text-align:center">当前</th><th style="text-align:center">目标</th><th>差距</th><th>建议行动</th></tr></thead><tbody>${rows}</tbody></table></div>
+<div class="card"><h2>④ 使用提醒</h2><div class="note">本报告综合了你的手动自评、岗位情境模拟表现与虚拟实习的属性变化，是对标参考，不是能力定论。建议先集中补齐 1–2 项差距最大的能力，而不是同时铺开。岗位要求会随行业变化，实际求职请以具体招聘 JD 为准。</div></div>
+<div class="footer">知途 · AI 专业选择与职业体验工作台 · 本报告由你本地生成，不上传任何服务器</div>
+</div></body></html>`;
+}
+window.act_gapFinish=()=>{S.gapDone=true;save();render();toast('差距报告已保存');};
+window.act_downloadGapReport=()=>{
+ const html=buildGapReportHTML();
+ const blob=new Blob([html],{type:'text/html;charset=utf-8'});
+ const a=document.createElement('a');a.href=URL.createObjectURL(blob);
+ a.download=`知途-能力差距报告-${S.gapRole}-${new Date().toISOString().slice(0,10)}.html`;
+ a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);toast('报告已生成，可在浏览器打开');
+};
+window.act_previewGapReport=()=>openModal({title:'能力差距报告预览',sub:'这是可下载报告的样式，点下方按钮可保存为 HTML 文件',
+ body:`<div style="text-align:center;padding:10px"><div style="font-size:13px;color:var(--muted);margin-bottom:14px">报告包含：你的画像、能力对标雷达图、8 项能力差距清单与行动建议、使用提醒。</div>
+  <button class="btn btn-primary" data-act="downloadGapReport">${icon('down')}下载 HTML 报告文件</button></div>`});
+
+/* ==================== 使用手册 ==================== */
+function renderManual(){
+ const faqs=[
+  ['我该从哪个模块开始？','高中身份建议顺序：测评 → 专业探索 → 志愿填报 → 情境模拟 → 虚拟实习 → 差距分析。大学身份建议：先选年级看路线，再做测评与模拟，最后做差距分析。也可以直接从首页的"探索路径"进入。'],
+  ['测评结果能决定我选什么专业吗？','不能。测评是自我探索的参考，不是人生判决。霍兰德兴趣对职业选择的参考价值研究支持较多；MBTI 和九型更适合当作反思起点。四套结果互相一致的部分更可信。'],
+  ['志愿填报的位次和分数怎么用？','位次是核心标尺，分数只作辅助。工作台支持用分数换算位次：河南、湖南用真实一分一段表，其他省份按本科线估算。估算值务必用本省考试院官方一分一段表核对，填志愿时查近三年目标院校专业录取位次。'],
+  ['什么是院校专业组？调剂怎么选？','院校专业组是高校把相近专业打包成一个填报单位。如果组内所有专业你都能接受，建议勾选服从调剂以降低退档风险；若组内有完全不能接受的专业，尽量别填这个组。'],
+  ['选科不符会怎样？','工科多要求物理，医学多要求物理+化学。选科不符合会被直接剔除，视为无效志愿。工具会做基础提示，但最终以本省当年招生专业选考要求为准。'],
+  ['虚拟实习里属性怎么变化？','每个事件选项都会改变精力、能力、口碑、资源、心情。精力归零会提前结束实习。属性越高，结局评级越好。可以多试几次，体验不同岗位与选择。'],
+  ['差距分析里的数据从哪来？','综合了你的手动自评、岗位情境模拟中表现优秀的次数，以及职场人物模拟的能力与口碑变化。切换目标岗位会看到不同的对标要求。保存后可导出自包含的 HTML 报告文件，直接在浏览器打开观看。'],
+  ['数据会上传到服务器吗？','不会。所有数据只保存在你当前浏览器的本地存储里。换浏览器或清理缓存会丢失，建议定期用右上角导出按钮备份 JSON 文件。'],
+  ['这些录取数据和专业信息准确吗？','专业库依据教育部本科专业目录的常见专业整理，录取位次为演示数据。报考请以省教育考试院、阳光高考平台与目标院校招生章程为准。']
+ ];
+ return `<div class="page-head"><div class="eyebrow">User Guide</div><h1>使用手册</h1><p>从零开始，把工作台用在实处。约 5 分钟读完。</p></div>
+ <div class="grid g2" style="align-items:start"><div>
+  <div class="card card-pad manual-sec"><h3>${icon('compass')}一、先选身份</h3><p>右上角可以切换两种身份：</p>
+   <ul><li><b>高中 · 选专业填志愿</b>：面向高中生，重点是认识自我、探索专业、填报志愿。</li>
+   <li><b>大学 · 职业成长</b>：面向大学生，重点是四年路线、岗位体验和能力补齐。切换后可用年级切换器选择大一到大四。</li></ul>
+   <p class="muted tiny">两个身份的数据相互独立保存，切换不会丢失。</p></div>
+  <div class="card card-pad manual-sec"><h3>${icon('map')}二、推荐的完整流程</h3>
+   <p class="tiny muted" style="margin-bottom:8px">高中生：测评 → 专业探索 → 志愿填报 → 职场人物模拟 → 差距分析。大学生：先选年级看路线+做阶段测评 → 测评与模拟 → 差距分析。</p><ol>
+   <li><b>做四套测评</b>（约 15 分钟）：霍兰德兴趣、大五人格、MBTI、盖洛普优势。答完才生成画像。</li>
+   <li><b>逛专业库</b>：200+ 专业可按学科门类、选科要求筛选，点收藏标记感兴趣的。</li>
+   <li><b>填志愿 / 看路线</b>：高中生填省份、选科、分数换算出位次后，可按等次/城市/类型筛选院校，再点「一键生成志愿」严格按位次配出冲锋稳保方案并附理由；大学生按年级勾选关键行动并做阶段达标测评。</li>
+   <li><b>职场人物模拟</b>：情境模拟与虚拟实习已合并。选岗位后和主管、同事、客户对话 5 天，每次回应改变属性与关系。</li>
+   <li><b>看阶段诊断</b>：大学生首页的「本阶段诊断」会显示测评分数和不足建议，切换年级时各自独立保存。</li>
+   <li><b>看差距分析</b>：综合测评、模拟和自评，得到目标岗位的能力差距清单。</li></ol></div>
+  <div class="card card-pad manual-sec"><h3>${icon('info')}三、数据与隐私</h3><p>所有记录保存在浏览器 <span class="kbd">localStorage</span>，不上传服务器。右上角三个按钮分别是：</p>
+   <ul><li><span class="kbd">📥</span> 导出：下载 JSON 备份</li><li><span class="kbd">↺</span> 清空：重置所有数据（不可撤销）</li><li><span class="kbd">📖</span> 手册：回到本页</li></ul></div>
+ </div><div>
+  <div class="card card-pad manual-sec"><h3>${icon('warn')}四、关键概念速查</h3>
+   <ul><li><b>位次</b>：你在全省考生中的排名，比分数稳定，是志愿填报的核心依据。</li>
+   <li><b>一分一段表</b>：省考试院发布的"分数对应人数"表，用来把分数换算成位次。</li>
+   <li><b>冲稳保</b>：按往年录取位次与你位次的关系分层，建议比例约 2:5:3。</li>
+   <li><b>院校专业组</b>：高校把相近专业打包的填报单位，需注意组内是否有你排斥的专业。</li>
+   <li><b>RIASEC</b>：霍兰德职业兴趣六型——现实、研究、艺术、社会、企业、常规。</li>
+   <li><b>大五人格</b>：开放性、尽责性、外向性、宜人性、神经质，学术证据最强的性格模型。</li>
+   <li><b>盖洛普优势</b>：执行力、影响力、战略思维、关系建立四大天赋领域。</li></ul></div>
+  <div class="card card-pad manual-sec"><h3>${icon('spark')}五、常见问题</h3>
+   ${faqs.map(([q,a],i)=>`<div class="faq-item"><div class="faq-q" data-act="toggleFaq" data-i="${i}"><span>${esc(q)}</span>${icon('chev')}</div><div class="faq-a hidden" data-faq="${i}">${esc(a)}</div></div>`).join('')}</div>
+  <div class="ai-note"><b>${icon('info')}最后一句</b><div>工具能帮你把信息组织清楚，但不能替你做决定。真正让选择变可靠的，是你去做、去验证、去复盘。祝你在知途上走得明白。</div></div>
+ </div></div>`;
+}
+window.act_toggleFaq=el=>{const a=document.querySelector(`[data-faq="${el.dataset.i}"]`);if(a)a.classList.toggle('hidden');};
+
+/* ==================== 输入事件委托 ==================== */
+document.addEventListener('input',e=>{const t=e.target.closest('[data-input]');if(!t)return;const k=t.dataset.input;
+ if(k==='rank'){S.rank=+t.value||1;S.compareDone=true;save();clearTimeout(window.__cmpT);window.__cmpT=setTimeout(()=>{render();const el=$('[data-input="rank"]');if(el){el.focus();const v=el.value;el.value='';el.value=v;}},320);return;}
+ if(k==='score'){S.score=+t.value||0;save();return;}
+ if(k==='examMode'){S.examMode=t.value;save();render();return;}
+ if(k==='weight'){S.weights[t.dataset.k]=+t.value;const lab=$('#wv_'+t.dataset.k);if(lab)lab.textContent=t.value;S.compareDone=true;save();clearTimeout(window.__wT);window.__wT=setTimeout(()=>{render();const el=document.querySelector(`[data-input="weight"][data-k="${t.dataset.k}"]`);if(el)el.focus();},260);return;}
+ if(k==='plan'){const p=S.plans.find(x=>x.id===t.dataset.id);if(p){p[t.dataset.k]=t.value;S.compareDone=true;save();clearTimeout(window.__pT);window.__pT=setTimeout(()=>{const a=document.activeElement,key=(a&&a.dataset&&a.dataset.k)||t.dataset.k,id=(a&&a.dataset&&a.dataset.id)||t.dataset.id;render();const el=document.querySelector(`[data-input="plan"][data-id="${id}"][data-k="${key}"]`);if(el){el.focus();const v=el.value;el.value='';el.value=v;}},420);}return;}
+ if(k==='gapSkill'){S.gapSkills[+t.dataset.i]=+t.value;save();clearTimeout(window.__gT);window.__gT=setTimeout(()=>render(),200);return;}
+});
+document.addEventListener('change',e=>{const t=e.target.closest('[data-input="gapRole"]');if(!t)return;S.gapRole=t.value;save();render();});
+
+/* ============ 启动 ============ */
+load();renderNav();renderGrade();
+$$('#roleSwitch button').forEach(b=>b.classList.toggle('on',b.dataset.role===S.role));
+document.addEventListener('click',e=>{
+ if(e.target.classList&&e.target.classList.contains('modal-mask')){closeModal();return;}
+ const nav=e.target.closest('[data-nav]');if(nav){go(nav.dataset.nav);return;}
+ const act=e.target.closest('[data-act]');if(act&&window['act_'+act.dataset.act])window['act_'+act.dataset.act](act,e);
+});
+$('#roleSwitch').addEventListener('click',e=>{const b=e.target.closest('[data-role]');if(!b)return;
+ S.role=b.dataset.role;save();$$('#roleSwitch button').forEach(x=>x.classList.toggle('on',x===b));
+ renderGrade();renderNav();go('home');toast(S.role==='high'?'已切换到高考志愿路径':'已切换到大学职业成长路径');});
+$('#gradeSwitch').addEventListener('click',e=>{const b=e.target.closest('[data-grade]');if(!b)return;
+ S.grade=+b.dataset.grade;save();renderGrade();render();toast('已切换到大'+['一','二','三','四'][S.grade-1]);});
+$('#btnExport').addEventListener('click',()=>{const data=JSON.stringify({exportedAt:new Date().toISOString(),data:S},null,2);
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type:'application/json'}));
+ a.download='知途工作台-我的数据.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);toast('数据已导出');});
+$('#btnReset').addEventListener('click',()=>openModal({title:'清空所有数据？',sub:'测评、方案、模拟记录与路线进度都会被重置。',
+ body:'<p class="muted" style="font-size:12.5px">建议先点击右上角导出按钮备份。</p>',
+ foot:'<button class="btn btn-ghost" data-act="closeModal">取消</button><button class="btn btn-primary" data-act="confirmReset">确认清空</button>'}));
+$('#btnManual').addEventListener('click',()=>go('manual'));
+window.act_confirmReset=()=>{S=JSON.parse(JSON.stringify(DEFAULT));save();closeModal();renderGrade();$$('#roleSwitch button').forEach(x=>x.classList.toggle('on',x.dataset.role===S.role));go('home');toast('已重置');};
+window.act_closeModal=closeModal;
+render();
+</script>
+</body>
+</html>
